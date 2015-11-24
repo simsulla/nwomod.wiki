@@ -2,4 +2,4 @@
 * [Download](https://github.com/simsulla/nwomod/wiki#download)
 * [Multiplayer](https://github.com/simsulla/nwomod/wiki#multiplayer)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
-* [Old](http://www.victoria2wiki.com/NWO)
+* [Old Wiki](http://www.victoria2wiki.com/NWO)
