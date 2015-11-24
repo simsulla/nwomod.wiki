@@ -1,1 +1,0 @@
-![New World Order NWO mod Victoria 2](https://github.com/simsulla/nwomod/wiki/logo_forum.png)
