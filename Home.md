@@ -2,11 +2,17 @@
 
 ### What is the New World Order mod?
 
-NWO is a mod Victoria 2 (Heart of Darkness) mod, for playing a game throughout the Cold War era and our present day and the near future. These are the major forces forming the period stretching from 1946 to 2092.
+NWO is a Victoria 2 (Heart of Darkness) mod for strategy game play throughout the Cold War era and the post Soviet fall New World Order of our present day. The mod strives to realistically model the world we live in and the forces forming it. 
 
+Major forces shaping history in the period stretching from 1946 to 2092. 
 * Decolonization - Devolution: End of colonialism and the breakup or nation states based on ethnic communities
 * Globalization: International organization potentially forming unitarian super states like the European Unions.
 * POP's is power, the rise of the populous asian nations vs. demographic collapse in initially Europe and Japan.
+
+**Start Dates**
+
+![1946 East vs West](https://github.com/simsulla/nwomod/wiki/start_dates_evw.png)
+![1992 New World Order](https://github.com/simsulla/nwomod/wiki/start_dates_nwo.png)
 
 ### Download
 
