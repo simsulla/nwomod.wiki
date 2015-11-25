@@ -32,9 +32,9 @@ Atomic bomb nations - Country modifier: has_the_atomic_bomb
 * US
 
 **Effects of having the Atomic bomb**
-_has_the_atomic_bomb:_ If you are at war with a neighboring country and more then a percentage of your provinces is occupied you may use the bomb. This is an reoccurring event that will casue critical disarray among your enemies troops.
+_has_the_atomic_bomb:_ If you are at war with a neighboring country and more then a percentage of your provinces is occupied you may use the bomb. This is an reoccurring event that will cause critical disarray among your enemies troops.
 
-![has_the_atomic_bomb.png](has_the_atomic_bomb)
+![has_the_atomic_bomb](has_the_atomic_bomb.png)
 
 _nuclear_power:_ If you are at war with any nation and more then a percentage of your provinces is occupied you may force status quo peace with all countries you are at war with. In case of US, China and Russia, this protection will extend to any allied nation (i.e. member of NATO, ANZUS, Warsaw Pact...).
 
