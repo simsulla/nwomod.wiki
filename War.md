@@ -16,6 +16,7 @@ There is a balance in-between long range heavy ships like carriers, and smaller 
 **Division**
 * 4 brigades = regiments tank 50% / mech 50%
 * 1 artillery regiment
+
 **Aviation Division**
 * 4 regiments
 * 1 motorized_infantry regiment
