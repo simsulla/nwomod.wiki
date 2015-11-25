@@ -1,7 +1,5 @@
 ###Military Units
 
-![carrier_battle_group](carrier_battle_group.png)
-
 The NWO military structure favors a ideal composition for navies and armies:
 **Carrier Battle Group**
 * 1 carrier
