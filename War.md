@@ -1,3 +1,36 @@
+###Military Units
+
+![carrier_battle_group](carrier_battle_group.png)
+
+The NWO military structure favors a ideal composition for navies and armies:
+**Carrier Battle Group**
+* 1 carrier
+* 2 cruiser
+* 2 destroyer
+* 2 frigate
+* 1 submarine
+* 2 transportship
+
+![navy_units](navy_units.png)
+
+There is a balance in-between long range heavy ships like carriers, and smaller torpedo ships like submarines, that are cheaper and may inflict massive damage on the large chips. Larger chips needs smaller vessels as screening units to protect them.
+
+**Division**
+* 4 brigades = regiments tank 50% / mech 50%
+* 1 artillery regiment
+**Aviation Division**
+* 4 regiments
+* 1 motorized_infantry regiment
+Army 4 div (narrow), 12 div (wide)
+
+![army_units](army_units.png)
+
+There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range. And first line troops with better defense. You needs to keep reserves to fill your first line as troops get depleted in battle. The number of units engaged in a battle depends on the battle with. In a wide battle a total of 12 div may be engaged at one time. If the battlefield is wide, and you do not have enough troops to cover the full front-line, you risk exposing second line troops to first line attack, and also opens flanking maneuver by your enemy. Motorized units have the ability to attack multiple facing tiles.
+
+This changing some what late game. For land battles is is largely dependent on width of the battle field, i.e. if the option to out flank your enemy with mobile units is possible. 
+
+![battle](battle.png)
+
 ###The Atomic Bomb
 In NWO being a "nuclear power" means having the full deterrent capability.
 
