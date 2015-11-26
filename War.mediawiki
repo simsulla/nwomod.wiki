@@ -84,3 +84,50 @@ The military protection of an alliance is the generic protection of being in a s
 There are several nation that has static border conflicts of minor territories. These tensions leads to a permanent state of potential military confrontation. The decision International Court of Justice removes the casus belli and facilitates better neighborly relations.
 
 [[https://github.com/simsulla/nwomod/wiki/international_court_of_justice.png]]
+
+'''CBs in New World Order:'''
+
+{| class="wikitable sortable" border="1" cellpadding="2" cellspacing="0" style="background-color:#DCDCDC;"
+|- style="text-align:center;background-color:#C0C0C0"
+! Action !! Time !! Maximum Infamy !! Requirements !! Effects on Loser
+|-
+| Acquire Core State || 12 || {{red|+11}} || Attacked must have more than 1 state and provinces with our core. Relations must be less than 0. || Cede selected territory to victor.
+|-
+| Acquire State || 12 || {{red|+11}} || Attacker not part of sphere. Attacked must have more than 1 state. Relations must be less than -100.|| Cede selected territory to victor.
+|-
+| Conquest || 12 || {{red|+22}} || Single state nations, relations less than -50 || Annexed by victor.
+|-
+| Cut Down to Size || 12 || {{red|+13}} || Attacker is not part of sphere || Loses 50% of its current armies, cannot build ships or train brigades for five years, gives 25% of its tax income to victor for five years.
+|-
+| Free People || 12 || {{red|+7.5}} || Target has cores of another nation that can be released || Cede selected state to nation.
+|-
+| Liberate Country || 12 || {{red|+11}} || Target has cores of another nation that can be released. Attacker must not be part of a sphere. || Give up cores on all territory also held as cores by other nation, and cede that territory to them.
+|-
+| Humiliate || 12 || {{red|+3}} || none || Lose 25 prestige, plus 10% of current prestige.
+|-
+| Make Puppet || 12 || {{red|+10}} || Target is not a Great Power or subject nation, has three or fewer states || Become a [[satellite]] of the victor.
+|-
+| Release Puppet || 12 || {{red|+2.5}} || Target has at least one satellite || Satellite nation is freed and joins victor's sphere of influence
+|-
+| Add to Sphere || 12 || {{red|+4}} || Target is not a Great Power. Relations must be less than 0 || Become part of victor's [[Influence|sphere of influence]].
+|-
+| Take from Sphere of Influence || 12 || {{red|+4}} || Must be a Great Power, target must be a Great Power, target has at least one nation sphered. || Selected nation joins victor's sphere of influence.
+|-
+| Install Democracy || 12 || {{red|+5}} || Must be a Democracy or HM's Government. Target must be a dictatorship. Neither may be vassal. || Removes current government type and changes it to democracy.
+|-
+| Install Sectarian Regime || 12 || {{red|+5}} || May only be used on some nations (AFG,BYE,BRN,RWA,SAR,SAL,SAF,SSU,YEM,SYR,TRI,UKR). Relations must be less than -50. Ruling party must not pursue pacifism. || Removes current government type and changes it to Sectarian Regime.
+|-
+| Install Populist Regime || 12 || {{red|+5}} || Relations must be less than -50. Target must not be populist regime. Ruling party must not pursue pacifism. || Removes current government type and changes it to Proletarian Dictatorship, and adds them to your sphere of influence.
+|-
+| Install Communist Government || 12 || {{red|+5}} || Must be a Great Power and Proletarian Dictatorship. Target must not be a Great Power, not have a Communist ruling party, and have 10% Communists || Removes current government type and changes it to Proletarian Dictatorship, and adds them to your sphere of influence.
+|-
+| Uninstall Communist Government || - || - || Must not have a Communist ruling party. Target must be a Proletarian Dictatorship. Must have fought against the war to install communism in target country. Expires after one year. || Removes Proletarian Dictatorship and replaces it with your government type, and adds them to your sphere of influence if you are a great power.
+|-
+| Become Independent || - || - || You must be a [[satellite]] of the target nation. || Loses declaring nation as a satellite.
+|-
+| Repay Debts || - || - || Automatically granted through event if a country goes bankrupt and owes you money. Not applicable on countries within a sphere or vassals || Force to continue to pay [[Loan#Interest|interest]].
+|-
+| Status Quo || - || - || Automatically granted when intervening in defensive war of nation that is Friendly towards you or in your sphere of influence. || White peace.
+|-
+| Sanctions || 12 || - || May be used by credit producing or Greater Power on any non-sphered and non great power. Relations must be less than -100.  || Immediate peace, leaving severe interest rate hike modifier for sanctioned nation.
+|}
