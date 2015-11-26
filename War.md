@@ -1,6 +1,7 @@
 ###Military Units
 
 The NWO military structure favors a ideal composition for navies and armies:
+
 **Carrier Battle Group**
 * 1 carrier
 * 2 cruiser
@@ -99,4 +100,5 @@ The military protection of an alliance is the generic protection of being in a s
 ###Casus Belli
 
 There are several nation that has static border conflicts of minor territories. These tensions leads to a permanent state of  potential military confrontation. The decision International Court of Justice removes the casus belli and facilitates better neighborly relations.
+
 ![international_court_of_justice](international_court_of_justice.png)
