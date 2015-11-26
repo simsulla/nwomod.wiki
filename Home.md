@@ -3,6 +3,7 @@
 ## Download
 
 [New World Order (select the link Source code (zip) to download)](https://github.com/simsulla/nwomod/releases/latest)
+Alternative download link: [NWO Current](https://goo.gl/qXfH5Q)
 
 Prerequisites: Victoria 2 Heart of Darkness 3.03
 
