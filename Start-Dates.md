@@ -12,4 +12,4 @@ This is the American Century.
 **New World Order Start Date 1992**: The second start date 1992 The New World Order, features history from the collapse of the Eastern bloc. In the beginning it appears like the United States is the sole remaining super but in the east that the populous nation are on the rice, China and India are waiting to assume the prime role in the world once their economies growth to their full potential. This is a time of globalization. Nations joins what initially are trade blocks, and eventually in some cases large centralized union states like the European Union, the South American Union and the African Union. The rise of political Islam looms around the corner.
 
  
-The mod features detailed ethnic map of the world. With the Middle East having Sunni, Christian and Shiia Arabs as different ethnic groups cultures. In Africa all major cultures are represented. In the new world north America and South America and Oceania culture is defined by race.
+
