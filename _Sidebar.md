@@ -2,6 +2,7 @@
 * [Download](https://github.com/simsulla/nwomod/wiki#download)
 * [Start Dates](https://github.com/simsulla/nwomod/wiki/Start-Dates)
 * [Military System](https://github.com/simsulla/nwomod/wiki/War)
+* [Globalization](https://github.com/simsulla/nwomod/wiki/Globalization)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
 * [Multiplayer](http://steamcommunity.com/groups/nwomutliplayer)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
