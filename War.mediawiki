@@ -4,7 +4,7 @@ Military units have been upgraded to reflect modern warfare.
 
 Army and Naval Units:
 
-[[File:sample_unit_strip.png|frame|none|alt=|caption Army and Naval Units]]
+[[File:sample_unit_strip.png]]
 
 === Military Units ===
 
