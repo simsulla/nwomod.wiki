@@ -3,7 +3,6 @@
 * [Start Dates](https://github.com/simsulla/nwomod/wiki/Start-Dates)
 * [Military System](https://github.com/simsulla/nwomod/wiki/War)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
-
 * [Multiplayer](https://github.com/simsulla/nwomod/wiki#multiplayer)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
 * [Developer] (https://github.com/simsulla/nwomod/wiki/Developer)
