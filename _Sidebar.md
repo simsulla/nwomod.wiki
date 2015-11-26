@@ -1,7 +1,7 @@
 * [Home](https://github.com/simsulla/nwomod/wiki)
 * [Download](https://github.com/simsulla/nwomod/wiki#download)
 * [Multiplayer](https://github.com/simsulla/nwomod/wiki#multiplayer)
-* [Start_Dates](https://github.com/simsulla/nwomod/wiki/Start_Dates)
+* [Start Dates](https://github.com/simsulla/nwomod/wiki/Start-Dates)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
 * [War](https://github.com/simsulla/nwomod/wiki/War)
 * [Developer] (https://github.com/simsulla/nwomod/wiki/Developer)
