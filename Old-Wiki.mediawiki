@@ -1,0 +1,110 @@
+==Industries and Goods==
+[[File:Sample good dep tree.png|thumbnail]]
+New World Order has a reworked production system. A number of raw materials has been added. As well as modern consumer goods. Pop needs has been changed to reflect modern consumption patterns. Energy in form of Oil and Gas now are key strategic commodities. Provinces has been updated to reflect modern production patterns. 
+
+Raw materials: [[File:Sample raw materials.png]]
+
+Industrial Goods: [[File:Sample industrial goods.png]]
+
+Consumer Goods: [[File:Sample consumer goods.png]]
+
+Military (and Consumer) Goods: [[File:Sample military goods.png]]
+
+The table below displays the industrial dependency tree for producing consumer goods. Level 1 goods, depends on availability of raw materials for production. Level 2 goods on level 1 goods. Level 3 goods on level 2, and finally the actual consumer goods required by the pops. 
+
+==Technologies==
+[[File:Sample_industry_tech.png|thumbnail]]
+<div class="tright" style="clear:none">[[File:Sample_technologies.jpg|none|thumbnail]]</div>
+The number of technologies has been increased from 5x5x6 to  5x5x10
+{{clear}}
+
+== Politics ==
+Vic2 politics revolves around two big desires among pops - the desire for security (social reforms - catered for primarily by socialists) and the desire for freedom (political reform - catered for by liberals), the industrialization and change of population structures drives the pop opinion in a reform direction. Rural populations (framers and aristocrats) in general tend do resist change (catered for by reactionaries, and to some extent conservatives). In the beginning of the game Conservative forces rules and the principal action is to resist or delay reform. If reformed are not preformed dictatorial extreme movements (like communists, fascists or anarchists) will push through the agenda.  
+
+These underlying desires among pops continue in the modern age of NWO. But the political response has matured, from resistance to a modern political pragmatism. The social-liberal progressive agenda now holds power - and adopts to opinion swings with regards to reform desire and pendulum in-between the desire for security and freedom. Politics is now formed by the balance in-between the social reform minded (socialist, progressive) republican block and freedom reform minded liberal (including conservatives) block. Green policies are caters for primarily by the  social reform minded block. The economy sets a cap on what reforms can be performed - power swings forth and back in-between the blocks - in democracies. 
+
+[[File:sample_reforms.png|thumbnail]]
+
+Divine absolute monarchies disappeared in Vic2 days, and fascism has descended in to the graveyard of history since World War 2. 
+In todays world, nationalists sentiments are caters for by populist parties - having a pragmatic view with regards to reforms - following the popular will.
+
+The democratic order may break down in sectarianism, where people starts voting by culture due to societal strain ( unemployment and revanchism, perceived or real discrimination). When a society becomes sectarian people tend to become populist/nationalist as part of the dominant majority. This opens up for an auctoritariant dictatorship - if the society gets under stress. 
+
+Communism has lost it position as a major solution for an economic system - and overall is a marginalized political force. 
+
+Surviving proletarian_dictatorship other are abolished or adopts market socialism. 
+
+
+1990, start date of NWO, islam is the sole world religion they significant following among pops makes a clear and religious based claim on formation of political world. This is mod:ed as pos having muslim religious faith, what else ware would have been conservative or populist becoming islamist. Islamists, just like the democratic proponents of Universal values of human rights, makes a universal claim for how governance and politics should be done. These two forces are on collision course.
+
+[[File:Sample ideologies.png]]
+
+== Devolusion - Decolonialization ==
+
+
+== Globalization ==
+
+Globalization is the process in a new democratic globalized world of diminish of the (culture based) national state. Whereupon countries gives ups their sovereignty in a series of steps - listed below, ending up as part of a superstate. The pathway to a union starts with the ambition to join a trade community. Once you are part of the trade block, integration continues, towards the ultimate goal of a union.
+
+=== An Open Market ===
+
+A sovereign non aligned nation starts by having an ambition to enter a into a mutually beneficial trade relation with a economically and for most politic ideological close democratic nations in a potential trade block. This is an election events where parts of the liberal political establishment express this free trade vision. [trade_block_ambition]
+
+A nation with such trade_block_ambition may then decide to realize this ambition to join a specific trade block, by initiating negotiations for a closer cooperation with potential partners. [xxx_ambition].  
+
+[[File:Sample_an_open_makret.png|trade_block_ambition]]
+
+=== Decisions ===
+Once you have an an open market and ambition to form a trade block you may embark on aching the prerequisites for strengthening the union. 
+Time till next ambitious plan may be proposed in the pathway to a union depends on level of technology and reforms. 
+
+These are the decisions that may be taken:
+
+# Single Market
+# Currency Union
+# Political pact	
+# Defense pact
+
+Possible decisions and prerequisites are visible in the decisions tab.
+
+[[File:Sample_pathway_to_union.png|decisions form a union]]
+
+What level different nations has reached in the pathway to the union is visible in the diplomacy window, and as modifiers visible in the capital province of the nation.
+
+[[File:Sample union progress.png|progress to form a union]]
+
+[[File:Sample union member.png|part of a union]]
+
+=== Key decisions ===
+* Currency Union, the country modifier xxx_currency_union, the chairmanship at the introduction of the Currency Union will in effect hold a permanent chairmanship - by the localisation of the central bank in the country's financial capital. Even thou on the surface the chairmanship is circulated among the members. 
+* Political pact, with the political pact all nations gets the union tag as core.
+* The defense pact is the last step 
+
+[[File:Sample xeu defence pact.png|xeu_defence_union]]
+
+== World Bank and the IMF ==
+The world economy needs a set amount of capital for turnover. In vanilla Vic2 money was added by gold mining. In NWO money is added by the IMF and the World Bank (WB). WB and IMF countries produces "credit" in their financial capitals (New York and Frankfurt.a.m). The City of London also produces credit. 
+
+All countries may by decision become member of the Buttonwoods institutions. This gives much reduced interest rates. 
+
+The IMF/WB may set global interest rates per government type if they agree on the policies. The World Bank may be taken over by a country achieving #1 rank. Any great nation may aspire to control the IMF.
+
+At game start 1992 WB is in the hands of the US, and IMF in the hand of Germany.  
+All countries has a possible decision to takeover the IMF when government has required amount of money and is a great power.
+If the IMF is taken over by a non European nation it will be renamed the New Development Bank.
+
+=== Sanctions: ===
+As a Bruttonwoods credit production nation or greater power you may perform economic warfare on your enemies, by a "Sanction War". 
+In order to generate as a Sanction casus belli you need to not be at war and have relations of less than '''-100''' with your foe. A "Sanctions War" will not result in direct military confrontation (any ongoing war between your countries will be ended), but instead it will remove the target counties access to Buttonwoods cheep credit, and cause a stock market crash. 
+
+[[File:Sample_imf_and_world_bank.png]]
+
+==National Values==
+''(work in progress)''
+#nv_liberty: Universal values of human rights, which inalienable fundamental rights "to which a person is inherently entitled simply because she or he is a human being,"  and which are "inherent in all human beings". Among these rights are Democracy and Freedom.
+#nv_equality: Universal values of human rights, which inalienable fundamental rights "to which a person is inherently entitled simply because she or he is a human being,"  and which are "inherent in all human beings". Among these rights are Social Justice and Equality.
+#nv_order: Cultures, values and nations history are unique. These unique values should be respected for a harmonious peaceful coexistence in-between nations to foster human development. The ideological stance towards universal values is formulated in "Document No. 9 Concerning the Situation in the Ideological Sphere" - rejecting universality - and thus justifying an alternative political system to democracy. 
+#nv_islamic: Sharia, the moral code and religious law of a prophetic religion shall guide nations.
+
+Dictatorships tend to have nv_order as value system, as being authoritarian, but not always and in most cases does not reject the founding principle of universal democratic values - more the timing of its implementation.
+
