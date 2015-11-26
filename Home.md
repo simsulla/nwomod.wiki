@@ -27,10 +27,6 @@ Major forces shaping history in the period stretching from 1946 to 2092.
 
 [NWO 1992](https://github.com/simsulla/nwomod/wiki/Start-Dates#new-world-order-start-date-1992)
 
-### Multiplayer
-
-[NWO multiplayer group](http://steamcommunity.com/groups/nwomutliplayer)
-
 ### Support
 
 * [Paradox Forum Thread](https://forum.paradoxplaza.com/forum/index.php?threads/new-world-order-mod.823674/)
