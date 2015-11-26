@@ -95,3 +95,8 @@ Military Alliances are in most cases continent bound - listed below. In order to
 ![alliances_nato](alliances_nato.png)
 
 The military protection of an alliance is the generic protection of being in a sphere. Or in case of two GP's by the direct alliance formed, by event.
+
+###Casus Belli
+
+There are several nation that has static border conflicts of minor territories. These tensions leads to a permanent state of  potential military confrontation. The decision International Court of Justice removes the casus belli and facilitates better neighborly relations.
+![international_court_of_justice](international_court_of_justice.png)
