@@ -3,6 +3,7 @@
 * [Multiplayer](https://github.com/simsulla/nwomod/wiki#multiplayer)
 * [Start Dates](https://github.com/simsulla/nwomod/wiki/Start-Dates)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
-* [War](https://github.com/simsulla/nwomod/wiki/War)
+* [Military System](https://github.com/simsulla/nwomod/wiki/War)
+* [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
 * [Developer] (https://github.com/simsulla/nwomod/wiki/Developer)
 * [Old Wiki](http://www.victoria2wiki.com/NWO)
