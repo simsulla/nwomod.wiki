@@ -1,3 +1,10 @@
+##Military System
+Military units have been upgraded to reflect modern warfare. 
+
+Army and Naval Units:
+
+![Army and Naval Units](sample_unit_strip.png)
+
 ###Military Units
 
 The NWO military structure favors a ideal composition for navies and armies:
