@@ -12,7 +12,12 @@ Major forces shaping history in the period stretching from 1946 to 2092.
 **Start Dates**
 
 ![1946 East vs West](https://github.com/simsulla/nwomod/wiki/start_dates_evw.png)
+
+[EvW 1946](https://github.com/simsulla/nwomod/wiki/Start-Dates#east-vs-west-start-date-1946)
+
 ![1992 New World Order](https://github.com/simsulla/nwomod/wiki/start_dates_nwo.png)
+
+[NWO 1992](https://github.com/simsulla/nwomod/wiki/Start-Dates#new-world-order-start-date-1992)
 
 ### Download
 
