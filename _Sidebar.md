@@ -2,6 +2,7 @@
 * [Download](https://github.com/simsulla/nwomod/wiki#download)
 * [Start Dates](https://github.com/simsulla/nwomod/wiki/Start-Dates)
 * [Military System](https://github.com/simsulla/nwomod/wiki/War)
+* [Dissolution of the Eastern Bloc](https://github.com/simsulla/nwomod/wiki/Dissolution-of-the-Eastern-Bloc)
 * [Globalization](https://github.com/simsulla/nwomod/wiki/Globalization)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
 * [Multiplayer](http://steamcommunity.com/groups/nwomutliplayer)
