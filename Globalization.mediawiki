@@ -38,3 +38,9 @@ What level different nations has reached in the pathway to the union is visible 
 * Political pact, with the political pact all nations gets the union tag as core.
 * The defense pact is the last step 
 
+Some superstates requires a democratic government, some allows for authoritarian rule.
+
+[[https://github.com/simsulla/nwomod/wiki/trade_block_super_states_prerequisites.png|trade_block_super_states_prerequisites]]
+
+
+
