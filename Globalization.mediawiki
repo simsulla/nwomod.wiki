@@ -2,6 +2,8 @@
 
 Globalization is the process in a new democratic globalized world of diminish of the (culture based) national state. Whereupon countries gives ups their sovereignty in a series of steps - listed below, ending up as part of a superstate. The pathway to a union starts with the ambition to join a trade community. Once you are part of the trade block, integration continues, towards the ultimate goal of a union.
 
+[[https://github.com/simsulla/nwomod/wiki/trade_block_super_states.png|trade_block_super_states]]
+
 === An Open Market ===
 
 A sovereign non aligned nation starts by having an ambition to enter a into a mutually beneficial trade relation with a economically and for most politic ideological close democratic nations in a potential trade block. This is an election events where parts of the liberal political establishment express this free trade vision. [trade_block_ambition]
