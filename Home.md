@@ -1,4 +1,4 @@
-![NWO New World Order mod for Victoria 2 1946-2092](https://github.com/simsulla/nwomod/wiki/logo.png)
+![NWO New World Order mod for Victoria 2 1946-2092](https://github.com/simsulla/nwomod/wiki/logo_forum.png)
 
 ## Download
 
