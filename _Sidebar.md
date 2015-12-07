@@ -9,7 +9,7 @@
 * [POPs](https://github.com/simsulla/nwomod/wiki#POPs)
 * [Industries and Goods](https://github.com/simsulla/nwomod/wiki#Industries_and_Goods)
 * [World Bank and IMF](https://github.com/simsulla/nwomod/wiki#World_Bank_and_the_IMF)
-* [Technologies](https://github.com/simsulla/nwomod/wiki#Technologies
+* [Technologies](https://github.com/simsulla/nwomod/wiki#Technologies)
 * [Multiplayer](https://github.com/simsulla/nwomod/wiki#Multiplayer)
 * [Support](https://github.com/simsulla/nwomod/wiki#Support)
 * [Developer] (https://github.com/simsulla/nwomod/wiki#Developer)
