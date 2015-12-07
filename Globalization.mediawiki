@@ -12,6 +12,10 @@ A nation with such trade_block_ambition may then decide to realize this ambition
 
 [[https://github.com/simsulla/nwomod/wiki/free_trade.png|trade_block_ambition]]
 
+You can find out the prerequisites for various steps by placing the pointer on the question singe of each decision
+
+[[https://github.com/simsulla/nwomod/wiki/trade_block_prerequisites.png|trade_block_prerequisites]]
+
 === Decisions ===
 Once you have an an open market and ambition to form a trade block you may embark on aching the prerequisites for strengthening the union. 
 Time till next ambitious plan may be proposed in the pathway to a union depends on level of technology and reforms. 
