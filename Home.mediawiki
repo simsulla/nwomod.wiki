@@ -1,6 +1,9 @@
+<!-- HOME --> 
+
 [[https://github.com/simsulla/nwomod/wiki/logo_forum.png|NWO New World Order mod for Victoria 2 1946-2092]]
 
 ==Download==
+'''New World Order - 1946, 1992''': 
 
 [https://github.com/simsulla/nwomod/releases/latest New World Order (select the link Source code (zip) to download)]
 
@@ -17,17 +20,361 @@ Major forces shaping history in the period stretching from 1946 to 2092.
 * Globalization: International organization potentially forming unitarian super states like the European Unions.
 * POP's is power, the rise of the populous asian nations vs. demographic collapse in initially Europe and Japan.
 
-==Start Dates==
+== Start Dates ==
 
-[[https://github.com/simsulla/nwomod/wiki/start_dates_evw.png|1946 East vs West]]
+Did mod features game play from 1946 to 2092. There to start dates 1946 and 1992. 
 
-[https://github.com/simsulla/nwomod/wiki/Start-Dates#east-vs-west-start-date-1946 EvW 1946]
+[[https://github.com/simsulla/nwomod/wiki/start_dates_evw.png]]
 
-[[https://github.com/simsulla/nwomod/wiki/start_dates_nwo.png|1992 New World Order]]
+===East vs West Start Date 1946===
 
-[https://github.com/simsulla/nwomod/wiki/Start-Dates#new-world-order-start-date-1992 NWO 1992]
+Playing the Cold War and decolonization. Germany is divided in between the victorious nations from World War 2, The United States the Soviet Union the UK and France. In south of Europe a power struggle in between columnists and governments is raging. Italy is balancing between Communism and a the Western Democratic from of government. In Greece a civil war is raging with communists in the north and government control in the south. The East Europe is under Stalin-Soviet control. In Asia Iran is struggling to regain control over the northern part of the county. China is engulfed in the Chinese Civil War in between the nationalists KMT and communists. Manchuria is Occupied by the Soviet Union and Korea is divided between the United States and the Russians. Japan is under American domination. The Vietminh has rebelled against their French colonial overlords. And in South East Asia the Dutch are struggling to maintain control over their empire. The British still rule there colonial realm, but Indian independence is around the corner. Besides south Africa then the African continent is still on the colonial rule. Most of the Americas are in the US sphere of infuence as well as large part of Europe and the Middle East. In Central Asia and East Europe the Soviets dominate. In Europe milions or of people that are on the move the Germans are being expelled from there ancestral lands in the East and Poles, Ukrainians, Belorussians are being exchanged across new postwar borders. In Palestine Jewish Zionists are working to establish a Jewish state.
+This is the American Century.
+
+[[https://github.com/simsulla/nwomod/wiki/start_dates_1946_europe.png]]
+[[https://github.com/simsulla/nwomod/wiki/start_dates_1946_asia.png]]
+
+[[https://github.com/simsulla/nwomod/wiki/start_dates_nwo.png]]
+
+===New World Order Start Date 1992===
+
+The second start date 1992 The New World Order, features history from the collapse of the Eastern bloc. In the beginning it appears like the United States is the sole remaining super but in the east that the populous nation are on the rice, China and India are waiting to assume the prime role in the world once their economies growth to their full potential. This is a time of globalization. Nations joins what initially are trade blocks, and eventually in some cases large centralized union states like the European Union, the South American Union and the African Union. The rise of political Islam looms around the corner.
+
+[[https://github.com/simsulla/nwomod/wiki/start_dates_1992_europe.png]]
+
+<!-- MILITARY SYSTEM--> 
+
+== Military System ==
+
+Military units have been upgraded to reflect modern warfare.
+
+Army and Naval Units:
+
+[[https://github.com/simsulla/nwomod/wiki/sample_unit_strip.png]]
+
+=== Military Units ===
+
+The NWO military structure favors a ideal composition for navies and armies:
+
+'''Carrier Battle Group''' * 1 carrier * 2 cruiser * 2 destroyer * 2 frigate * 1 submarine * 2 transportship
+
+[[https://github.com/simsulla/nwomod/wiki/navy_units.png]]
+
+There is a balance in-between long range heavy ships like carriers, and smaller torpedo ships like submarines, that are cheaper and may inflict massive damage on the large chips. Larger chips needs smaller vessels as screening units to protect them.
+
+'''Division''' * 4 brigades = regiments tank 50% / mech 50% * 1 artillery regiment
+
+'''Aviation Division''' * 4 regiments * 1 motorized_infantry regiment Army 4 div (narrow), 12 div (wide)
+
+[[https://github.com/simsulla/nwomod/wiki/army_units.png]]
+
+There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range. And first line troops with better defense. You needs to keep reserves to fill your first line as troops get depleted in battle. The number of units engaged in a battle depends on the battle with. In a wide battle a total of 12 div may be engaged at one time. If the battlefield is wide, and you do not have enough troops to cover the full front-line, you risk exposing second line troops to first line attack, and also opens flanking maneuver by your enemy. Motorized units have the ability to attack multiple facing tiles.
+
+This changing some what late game. For land battles is is largely dependent on width of the battle field, i.e. if the option to out flank your enemy with mobile units is possible.
+
+[[https://github.com/simsulla/nwomod/wiki/battle.png]]
+
+=== The Atomic Bomb ===
+
+In NWO being a “nuclear power” means having the full deterrent capability.
+
+Becoming a nuclear power is a process in several steps.
+
+Country has tech knowledge to make the bomb. Tech: cold war Country has the invention atomic bomb. Invention: the atomic bomb Once you have the invention, you may either join the non_proliferation_treaty (signed 1968), or reject it. Secondary and GP ai countries may reject the non_proliferation_treaty, depending in jingoism support in the nation. Non allied GP’s will reject it. If you rejected the non proliferation treaty, you may by decision start to develop the bomb if you are at least a secondary power. country modifier: and flag develop_atomic_bomb. It takes c.15 years to develop it. Once you have developed the bomb, you may by decision make it: Country modifier: has_the_atomic_bomb If you become a GP, you may decide to become a nuclear_power.
+
+[[https://github.com/simsulla/nwomod/wiki/nukes.png]]
+
+'''Real world 1992'''
+
+Nuclear Powers - with mutual destruction capability, the nuclear triad - Country modifier: nuclear_power * US * Russia * China * France * UK
+
+Atomic bomb nations - Country modifier: has_the_atomic_bomb * India * Israel * (South Africa)
+
+'''Real world 1946'''
+
+Atomic bomb nations - Country modifier: has_the_atomic_bomb * US
+
+'''Effects of having the Atomic bomb''' ''has_the_atomic_bomb:'' If you are at war with a neighboring country and more then a percentage of your provinces is occupied you may use the bomb. This is an reoccurring event that will cause critical disarray among your enemies troops.
+
+[[https://github.com/simsulla/nwomod/wiki/has_the_atomic_bomb.png]]
+
+''nuclear_power:'' If you are at war with any nation and more then a percentage of your provinces is occupied you may force status quo peace with all countries you are at war with. In case of US, China and Russia, this protection will extend to any allied nation (i.e. member of NATO, ANZUS, Warsaw Pact…).
+
+[[https://github.com/simsulla/nwomod/wiki/nuclear_peace.png]]
+
+=== Military Alliances ===
+
+There are two types of military pacts in NWO.
+
+Defense union: which is part of the trade block globalization, without direct military consequence. The capital province gets the modifier: defence_union
+
+[[https://github.com/simsulla/nwomod/wiki/defence_union.png]]
+
+Military Alliance: Military Alliances are in most cases continent bound - listed below. In order to be part of an alliance you need to be a GP or in a sphere of interest of a GP. A sphere member joining an alliance is by decision. A GP forming, joining or leaving an alliance is by event.
+
+'''Military Alliances:'''
+
+* NATO: Europe+Canada+US (democratic)
+* Inter-American Treaty of Reciprocal Assistance: North,South America+US (democratic)
+* Warsaw Pact: Europe+Soviet (proletarian dictatorship)
+* CSTO: Russia+non GP neighbors (any, not proletarian dictatorship)
+* ANZUS: Oceania+US (democratic)
+* SCO: Asia+Russia+China (any)
+
+[[https://github.com/simsulla/nwomod/wiki/alliances_nato.png]]
+
+The military protection of an alliance is the generic protection of being in a sphere. Or in case of two GP’s by the direct alliance formed, by event.
+
+=== Casus Belli ===
+
+There are several nation that has static border conflicts of minor territories. These tensions leads to a permanent state of potential military confrontation. The decision International Court of Justice removes the casus belli and facilitates better neighborly relations.
+
+[[https://github.com/simsulla/nwomod/wiki/international_court_of_justice.png]]
+
+<!-- DECOLONIALIZATION--> 
+
+== Decolonization ==
+
+There are two The Decolonization chain sets:
+
+'''Static chain'''
+
+Individual country event following real history pathway of devolution.
+
+'''Dynamic chain'''
+
+This Decolonization chain of events starts with a general discontent by non primary/accepted cultures - similar to vanilla Victoria 2 nationalist movement chain, only that in NWO that chain has been extended to include colonial provinces and vassal nations - where being colonial significantly strengthens the decolonization drive. 
+Consciousness and militancy makes colonial or other non-core provinces more likely to demand autonomy
+* Demand Autonomy
+The colonial authorities can then either deny or promise autonomy. If autonomy was promised the issue will come up again, when subjects demand fulfillment of that promise. 
+* Separatists demands freedom
+
+[[https://github.com/simsulla/nwomod/wiki/decolonization_promises.png]]
+
+As colonial master you may now, step back on your promise, or for fill it giving the colonial nation independence. 
+If the province is colonial and has been denied independence, the discontent will turn into colonial unrest. 
+* Colonial unrest in province..
+Once again you will be given the option to make promises or just out right deny the demands. The colonial unrest spread to neighboring provinces as well - including provinces of other nations. Unless you for fill the promises, it will eventual turn into colonial unrest with dire economic consequences. 
+Now only military confrontation remains - and the subjects will revolt! When a colonial_unrest is controlled by Rebels, you may once again enter into negotiations - for self-rule. If you opt for self rule the country will be released as a vassal in your realm.
+
+[[https://github.com/simsulla/nwomod/wiki/decolonization_independance.png]]
+
+'''Debt extortion'''
+
+If a colonial power (UK, Holland, France and Belgium) gets to the point of loosing some control to rebels, the US will get involved. The US has large WW2 direct and indirect debt demands on those nations, and is given the decision to demand immediate repayment. If the colonial nation can't cough up 1 mil gold, they will go bankrupt. Once in bankruptcy any colonial province with colonial_unrest lost to Rebels will force you to release them. 
+
+As a colonial power you can counter this by paying of the debt forhand.
+
+[[https://github.com/simsulla/nwomod/wiki/decolonization_war_debt.png]]
+
+<!-- FALL OF EASTERN BLOC--> 
+
+== Dissolution of the Eastern Bloc ==
+
+There are three mechanism for ending the eastern block:
+# Soviet goes bankrupt
+# Weakening the Eastern bloc by the Soviet communist regimes falling and the Soviet losing in confrontation with the west. Measured by the counter: soviet_control_cee
+# Militancy 8+
+
+Several events will make the soviet block weaker. Eventually it may collapse due to internal weakness. Events that might weaken the Soviet union are:
+* Any communist county leaves the eastern block (any county becoming communist strengths it).
+* Soviet fails to establish communist regimes in Greece and Italy in the aftermath of WW2.
+* Germany is divided.\n- Soviet/East Germany fails to gain control over Berlin in the Berlin Crisis
+* Yugoslavia, Czechoslovakia and Hungary manages to break out of Soviet sphere of vassals in the Stalin-Tiot split, Prague Spring / Hungarian Revolution
+* Soviet fails in asserting there position in the Cuban missile crisis.
+* South Korea remains free.
+* Soviet is unable to crush the Solidarity moment in Poland.
+
+The decision Dissolution of the Eastern Bloc displays the current level of soviet_control_cee:
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc.png]]
+
+'''These are the events for the Fall of the USSR'''
+
+Losing soviet_control_cee results in the event: "Structural Weaknesses of the Eastern Bloc".
+Which triggers the appointment of Mikhail Gorbachev. 
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc_perestroika.png]]
+
+Also the USSR going bankrupt will trigger the appointment of Mikhail Gorbachev. Gorbachev leads to increasing millitancy which eventually triggers "Regime bends under dissent". Also High militancy of other reasons will results in the event: "Regime bends under dissent"
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc_structural_weaknesses.png]]
+
+The "Regime bends under dissent" will set the flag autumn_of_nations, that sets in motion the democratization in eastern europe, and eventual dissolution of USSR. As USSR you may try and stem this development by supporting the "August Coup".
+
+The Fall of USSR is finalized with the Belavezha Accords.
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc_free.png]]
+
+<!-- GLOBALIZATION --> 
+
+== Globalization ==
+
+Globalization is the process in a new democratic globalized world of diminish of the (culture based) national state. Whereupon countries gives ups their sovereignty in a series of steps - listed below, ending up as part of a superstate. The pathway to a union starts with the ambition to join a trade community. Once you are part of the trade block, integration continues, towards the ultimate goal of a union.
+
+[[https://github.com/simsulla/nwomod/wiki/trade_block_super_states.png|trade_block_super_states]]
+
+=== An Open Market ===
+
+A sovereign non aligned nation starts by having an ambition to enter a into a mutually beneficial trade relation with a economically and for most politic ideological close democratic nations in a potential trade block. This is an election events where parts of the liberal political establishment express this free trade vision. [trade_block_ambition]
+
+A nation with such trade_block_ambition may then decide to realize this ambition to join a specific trade block, by initiating negotiations for a closer cooperation with potential partners. [xxx_ambition].  
+
+[[https://github.com/simsulla/nwomod/wiki/free_trade.png|trade_block_ambition]]
+
+You can find out the prerequisites for various steps by placing the pointer on the question singe of each decision
+
+[[https://github.com/simsulla/nwomod/wiki/trade_block_prerequisites.png|trade_block_prerequisites]]
+
+=== Decisions ===
+Once you have an an open market and ambition to form a trade block you may embark on aching the prerequisites for strengthening the union. 
+Time till next ambitious plan may be proposed in the pathway to a union depends on level of technology and reforms. 
+
+These are the decisions that may be taken:
+
+# Single Market
+# Currency Union
+# Political pact	
+# Defense pact
+
+Possible decisions and prerequisites are visible in the decisions tab.
+
+[[https://github.com/simsulla/nwomod/wiki/european_union.png|decisions form a union]]
+
+What level different nations has reached in the pathway to the union is visible in the diplomacy window, and as modifiers visible in the capital province of the nation.
+
+[[https://github.com/simsulla/nwomod/wiki/european_union_where_are_others.png|progress to form a union]]
+
+[[https://github.com/simsulla/nwomod/wiki/european_union_member.png|part of a union]]
+
+=== Key decisions ===
+* Currency Union, the country modifier xxx_currency_union, the chairmanship at the introduction of the Currency Union will in effect hold a permanent chairmanship - by the localisation of the central bank in the country's financial capital. Even thou on the surface the chairmanship is circulated among the members. 
+* Political pact, with the political pact all nations gets the union tag as core.
+* The defense pact is the last step 
+
+Some superstates requires a democratic government, some allows for authoritarian rule.
+
+[[https://github.com/simsulla/nwomod/wiki/trade_block_super_states_prerequisites.png|trade_block_super_states_prerequisites]]
+
+<!-- POLITICS --> 
+
+== Politics ==
+
+Vic2 politics revolves around two big desires among pops - the desire for security (social reforms - catered for primarily by socialists) and the desire for freedom (political reform - catered for by liberals), the industrialization and change of population structures drives the pop opinion in a reform direction. Rural populations (framers and aristocrats) in general tend do resist change (catered for by reactionaries, and to some extent conservatives). In the beginning of the game Conservative forces rules and the principal action is to resist or delay reform. If reformed are not preformed dictatorial extreme movements (like communists, fascists or anarchists) will push through the agenda.  
+
+These underlying desires among pops continue in the modern age of NWO. But the political response has matured, from resistance to a modern political pragmatism. The social-liberal progressive agenda now holds power - and adopts to opinion swings with regards to reform desire and pendulum in-between the desire for security and freedom. Politics is now formed by the balance in-between the social reform minded (socialist, progressive) republican block and freedom reform minded liberal (including conservatives) block. Green policies are caters for primarily by the  social reform minded block. The economy sets a cap on what reforms can be performed - power swings forth and back in-between the blocks - in democracies. 
+
+[[https://github.com/simsulla/nwomod/wiki/sample_reforms.png|thumbnail]]
+
+Divine absolute monarchies disappeared in Vic2 days, and fascism has descended in to the graveyard of history since World War 2. 
+In todays world, nationalists sentiments are caters for by populist parties - having a pragmatic view with regards to reforms - following the popular will.
+
+The democratic order may break down in sectarianism, where people starts voting by culture due to societal strain ( unemployment and revanchism, perceived or real discrimination). When a society becomes sectarian people tend to become populist/nationalist as part of the dominant majority. This opens up for an authoritarian dictatorship - if the society gets under stress. 
+
+Communism has lost it position as a major solution for an economic system - and overall is a marginalized political force. 
+
+Surviving proletarian_dictatorship other are abolished or adopts market socialism. 
+
+
+1990, start date of NWO, islam is the sole world religion they significant following among pops makes a clear and religious based claim on formation of political world. This is mod:ed as pos having muslim religious faith, what else ware would have been conservative or populist becoming traditionalis. Islamic traditionalists, just like the democratic proponents of Universal values of human rights, makes a universal claim for how governance and politics should be done. These two forces are on collision course.
+
+[[https://github.com/simsulla/nwomod/wiki/sample_ideologies.png]]
+
+<!-- POPS -->
+
+==POPs==
+The mod features detailed ethnic map of the world. Pops has been updated and modified to reflect 1946 and 1992 demographics and ethnic diversity. With the Middle East having Sunni, Christian and Shiia Arabs as different ethnic groups cultures. In Africa all major cultures are represented. In the new world north America and South America and Oceania culture is defined by race.
+
+[[https://github.com/simsulla/nwomod/wiki/ethnic_asia.png]]
+
+[[https://github.com/simsulla/nwomod/wiki/ethnic_europe.png]]
+
+[[https://github.com/simsulla/nwomod/wiki/ethnic_latin_america.png]]
+
+<!-- INDUSTRIES AND GOODS -->
+
+==Industries and Goods==
+
+New World Order has a reworked production system. A number of raw materials has been added. As well as modern consumer goods. Pop needs has been changed to reflect modern consumption patterns. Energy in form of Oil and Gas now are key strategic commodities. Provinces has been updated to reflect modern production patterns. 
+
+Raw materials: [[https://github.com/simsulla/nwomod/wiki/sample_raw_materials.png]]
+
+Industrial Goods: [[https://github.com/simsulla/nwomod/wiki/sample_industrial_goods.png]]
+
+Consumer Goods: [[https://github.com/simsulla/nwomod/wiki/sample_consumer_goods.png]]
+
+Military (and Consumer) Goods: [[https://github.com/simsulla/nwomod/wiki/sample_military_goods.png]]
+
+The picture below displays the trade window. 
+
+[[https://github.com/simsulla/nwomod/wiki/trade.png]]
+
+<!-- WORLD BANK AND IMF -->
+
+==World Bank and the IMF==
+
+The world economy needs a set amount of capital for turnover. In vanilla Vic2 money was added by gold mining. In NWO money is added by the IMF and the World Bank (WB). WB and IMF countries produces "credit" in their financial capitals (New York and Frankfurt.a.m). The City of London also produces credit. 
+
+[[https://github.com/simsulla/nwomod/wiki/credit_rgo.png]]
+
+All countries may by decision become member of the Buttonwoods institutions. This gives much reduced interest rates. 
+
+The IMF/WB may set global interest rates per government type if they agree on the policies. The World Bank may be taken over by a country achieving #1 rank. Any great nation may aspire to control the IMF.
+
+At game start 1992 WB is in the hands of the US, and IMF in the hand of Germany.  
+All countries has a possible decision to takeover the IMF when government has required amount of money and is a great power, by initiating a "Financial Attack".
+
+[[https://github.com/simsulla/nwomod/wiki/finacial_attack.png]]
+
+If the IMF is taken over by a non European nation it will be renamed the New Development Bank.
+
+[[https://github.com/simsulla/nwomod/wiki/imf_and_world_bank.png]]
+
+
+'''Sanctions'''
+
+As a Bruttonwoods credit production nation or greater power you may perform economic warfare on your enemies, by a "Sanction War". 
+In order to generate as a Sanction casus belli you need to not be at war and have relations of less than '''-100''' with your foe. A "Sanctions War" will not result in direct military confrontation (any ongoing war between your countries will be ended), but instead it will remove the target counties access to Buttonwoods cheep credit, and cause a stock market crash. 
+
+<!-- TECHNOLOGIES -->
+
+==Technologies==
+
+[[https://github.com/simsulla/nwomod/wiki/industry_technologies.png|none|thumbnail]]
+<div class="tright" style="clear:none">[[https://github.com/simsulla/nwomod/wiki/commerce_technologies.png|none|thumbnail]]</div>
+The number of technologies has been increased from 5x5x6 to  5x5x10
+
+<!-- MULTIPLAYER -->
+
+==Multiplayer==
+See the github wiki: https://github.com/simsulla/nwomod/wiki#multiplayer
+
+<!-- SUPPORT -->
 
 ==Support==
 
 * [https://forum.paradoxplaza.com/forum/index.php?threads/new-world-order-mod.823674/ Paradox Forum Thread]
 * [https://github.com/simsulla/nwomod/issues Report issues and bugs or request functionallity] 
+
+<!-- DEVELOPER -->
+
+==Developer==
+
+The mod code is hosted at github.
+
+Clone the repository https://github.com/simsulla/nwomod.git in your "Victoria 2" installation directory. You may use any git client (like GitHub for Windows).
+
+You will now have a nwo directory; C:\...\Victoria 2\nwomod
+
+Copy the nwomdo\NWO.mod fiile to the mod directory
+
+C:\...\Victoria 2\mod\NWO.mod
+
+Edit the NWO.mod in notepad++ (or some other text editor) so that the path indicate nwomod in NWO.mod
+
+    path = "nwomod/NWO"
+
+Check that the nwomod\NWO\map\default.map has 
+
+    definitions = "../nwomod/NWO/map/definition.csv"
+
