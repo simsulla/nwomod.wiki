@@ -7,6 +7,7 @@
 * [Globalization](https://github.com/simsulla/nwomod/wiki/Globalization)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
 * [Industries and Goods](https://github.com/simsulla/nwomod/wiki/Industries-and-Goods)
+* [Technologies](https://github.com/simsulla/nwomod/wiki/Technologies)
 * [Multiplayer](http://steamcommunity.com/groups/nwomutliplayer)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
 * [Developer] (https://github.com/simsulla/nwomod/wiki/Developer)
