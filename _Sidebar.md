@@ -5,6 +5,7 @@
 * [Decolonization](https://github.com/simsulla/nwomod/wiki/Decolonization)
 * [Dissolution of the Eastern Bloc](https://github.com/simsulla/nwomod/wiki/Dissolution-of-the-Eastern-Bloc)
 * [Globalization](https://github.com/simsulla/nwomod/wiki/Globalization)
+* [Politics](https://github.com/simsulla/nwomod/wiki/Politics)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
 * [Industries and Goods](https://github.com/simsulla/nwomod/wiki/Industries-and-Goods)
 * [Technologies](https://github.com/simsulla/nwomod/wiki/Technologies)
