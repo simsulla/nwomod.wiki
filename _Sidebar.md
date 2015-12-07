@@ -8,6 +8,7 @@
 * [Politics](https://github.com/simsulla/nwomod/wiki/Politics)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
 * [Industries and Goods](https://github.com/simsulla/nwomod/wiki/Industries-and-Goods)
+* [WB and INF](https://github.com/simsulla/nwomod/wiki/World-Bank-and-the-IMF)
 * [Technologies](https://github.com/simsulla/nwomod/wiki/Technologies)
 * [Multiplayer](http://steamcommunity.com/groups/nwomutliplayer)
 * [Support](https://github.com/simsulla/nwomod/wiki#support)
