@@ -1,6 +1,0 @@
-==Technologies==
-
-[[https://github.com/simsulla/nwomod/wiki/industry_technologies.png|none|thumbnail]]
-<div class="tright" style="clear:none">[[https://github.com/simsulla/nwomod/wiki/commerce_technologies.png|none|thumbnail]]</div>
-The number of technologies has been increased from 5x5x6 to  5x5x10
-
