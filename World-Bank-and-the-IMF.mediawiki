@@ -1,3 +1,5 @@
+==World Bank and the IMF==
+
 The world economy needs a set amount of capital for turnover. In vanilla Vic2 money was added by gold mining. In NWO money is added by the IMF and the World Bank (WB). WB and IMF countries produces "credit" in their financial capitals (New York and Frankfurt.a.m). The City of London also produces credit. 
 
 [[https://github.com/simsulla/nwomod/wiki/credit_rgo.png]]

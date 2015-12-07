@@ -1,3 +1,5 @@
+== Dissolution of the Eastern Bloc ==
+
 There are three mechanism for ending the eastern block:
 # Soviet goes bankrupt
 # Weakening the Eastern bloc by the Soviet communist regimes falling and the Soviet losing in confrontation with the west. Measured by the counter: soviet_control_cee

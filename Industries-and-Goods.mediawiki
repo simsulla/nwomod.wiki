@@ -1,3 +1,5 @@
+==Industries and Goods==
+
 New World Order has a reworked production system. A number of raw materials has been added. As well as modern consumer goods. Pop needs has been changed to reflect modern consumption patterns. Energy in form of Oil and Gas now are key strategic commodities. Provinces has been updated to reflect modern production patterns. 
 
 Raw materials: [[https://github.com/simsulla/nwomod/wiki/sample_raw_materials.png]]

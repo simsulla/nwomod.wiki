@@ -1,3 +1,5 @@
+==Developer==
+
 The mod code is hosted at github.
 
 Clone the repository https://github.com/simsulla/nwomod.git in your "Victoria 2" installation directory. You may use any git client (like GitHub for Windows).
