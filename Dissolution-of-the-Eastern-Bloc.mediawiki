@@ -1,6 +1,7 @@
-There are two mechanism for ending the eastern block:
+There are three mechanism for ending the eastern block:
 # Soviet goes bankrupt
-# Weakening the Eastern bloc by the Soviet communist regimes falling and the Soviet losing in confrontation with the west. 
+# Weakening the Eastern bloc by the Soviet communist regimes falling and the Soviet losing in confrontation with the west. Measured by the counter: soviet_control_cee
+# Militancy 8+
 
 Several events will make the soviet block weaker. Eventually it may collapse due to internal weakness. Events that might weaken the Soviet union are:
 * Any communist county leaves the eastern block (any county becoming communist strengths it).
@@ -11,7 +12,24 @@ Several events will make the soviet block weaker. Eventually it may collapse due
 * South Korea remains free.
 * Soviet is unable to crush the Solidarity moment in Poland.
 
-The decision Dissolution of the Eastern Bloc displays the cafeterias:
+The decision Dissolution of the Eastern Bloc displays the current level of soviet_control_cee:
 
 [[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc.png]]
+
+'''These are the events for the Fall of the USSR'''
+
+Losing soviet_control_cee results in the event: "Structural Weaknesses of the Eastern Bloc".
+Which triggers the appointment of Mikhail Gorbachev. 
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc_perestroika.png]]
+
+Also the USSR going bankrupt will trigger the appointment of Mikhail Gorbachev. Gorbachev leads to increasing millitancy which eventually triggers "Regime bends under dissent". Also High militancy of other reasons will results in the event: "Regime bends under dissent"
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc_structural_weaknesses.png]]
+
+The "Regime bends under dissent" will set the flag autumn_of_nations, that sets in motion the democratization in eastern europe, and eventual dissolution of USSR. As USSR you may try and stem this development by supporting the "August Coup".
+
+The Fall of USSR is finalized with the Belavezha Accords.
+
+[[https://github.com/simsulla/nwomod/wiki/dissolution_of_the_eastern_bloc_free.png]]
 
