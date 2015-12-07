@@ -3,7 +3,7 @@
 * [Start Dates](https://github.com/simsulla/nwomod/wiki/Start-Dates)
 * [Military System](https://github.com/simsulla/nwomod/wiki/War)
 * [Decolonization](https://github.com/simsulla/nwomod/wiki/Decolonization)
-* [Dissolution of the Eastern Bloc](https://github.com/simsulla/nwomod/wiki/Dissolution-of-the-Eastern-Bloc)
+* [Fall of Eastern Bloc](https://github.com/simsulla/nwomod/wiki/Dissolution-of-the-Eastern-Bloc)
 * [Globalization](https://github.com/simsulla/nwomod/wiki/Globalization)
 * [Politics](https://github.com/simsulla/nwomod/wiki/Politics)
 * [POPs](https://github.com/simsulla/nwomod/wiki/POPs)
