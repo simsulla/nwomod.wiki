@@ -243,7 +243,7 @@
 1103;Siyazen;AZB;AZB;490;Azerbaijani 100%;Quba-Khachmaz;fruit;35;"europe"
 1104;Sheki;AZB;AZB;1550;Azerbaijani 100%;Shaki-Zaqatala, Daghlig Shirvan;grain;35;"europe"
 1105;Ganja;AZB;AZB;550;Azerbaijani 100%;Ganja-Qazakh;wool;35;"europe"
-1106;Agdam;NAK;AZB,NAK;400;armenian 30%, azerbaijani 70%;Nagorno-Karabakh, Kalbajar-Lachin;copper;35;"europe"
+1106;Agdam;AZB,ARM;AZB,NAK;400;armenian 30%, azerbaijani 70%;Nagorno-Karabakh, Kalbajar-Lachin;copper;35;"europe"
 1107;Lankaran;AZB;AZB;1490;Azerbaijani 100%;Lankaran, Aran;oil_seeds;35;"europe"
 #TOT;Azerbaijan;AZB;;0;Azerbaijani 97.4%, Russian 1.3%, Armenian 1.3% ;9494;;;
 2219;Bahamas;BAH;BAH;319;black_anglo 90.6%, white_anglo 4.7%, mestizo 4.7%;Bahamas;oil_seeds;35;"north_america"
@@ -1480,7 +1480,7 @@
 1396;Api;MSY;MSY,PHI;1874;kalimatan 29%, chinese 6%, malay 27%, indonesian 30%, filipino 2%, asian_minor 6%;Api;timber;15;"asia"
 1397;Sandakan;MSY;MSY,PHI;1246;kalimatan 29%, chinese 6%, malay 27%, indonesian 30%, filipino 2%, asian_minor 6%;Sandakan;timber;15;"asia"
 2575;Ipoh;MSY;MSY;2258;chinese 32%, indian 14%, malay 54%;Perak;petroleum;30;"asia"
-2576;Natuna;KMT;KMT, CHI, MSY, PHI, DAI, IDO, BRU;1;chinese 100%;South China Sea;petroleum;30;"asia"
+2576;Natuna;KMT;KMT, CHI, MSY, PHI, DAI, IDO, BRU;1;malay 100%;Spratly Islands;petroleum;30;"asia"
 #TOT;Malaysia;MSY;;27388;Malay 53.7%, Chinese 22.6%, kalimatan 8.2%, tamil 6.7%, filipino 1%, indonesian 7.8%;;;;
 908;Amman;JOR;JOR;3585;Circassians 4%, christian_arab 11%, sunni_arab 87%;Amman;oil_seeds;35;"asia"
 909;Jerash;JOR;JOR;1476;christian_arab 4%, sunni_arab 96%;Jerash;fruit;35;"asia"
