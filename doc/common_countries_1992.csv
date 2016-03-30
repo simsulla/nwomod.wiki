@@ -248,7 +248,7 @@ SAA;Saudi Arabia;16061;sunni_arab;Riyadh;4.00%;sunni;absolute_monarchy;22.40%;0,
 SAL;Saarland;;german:french;Saarbrucken;62.00%;secularism;democracy;46.30%;2,55528;2,2;73,9;
 SCO;Scotland;;scottish;Edinburgh;45.00%;secularism;democracy;58.00%;0,363476;7;82,4;
 SEN;Senegalia;7348;black_french,wolof;Dakar;3.00%;secularism;democracy;3.70%;-1,04957;1;42,5;
-SER;Serbia;7786;serb;Belgrade;45.00%;secularism;democracy;38.00%;0,5;3,8;56,4;119-136-153,  communist 153-50-204
+SER;Serbia;7786;serb;Belgrade;45.00%;secularism;proletarian_dictatorship;38.00%;0,5;3,8;56,4;119-136-153,  communist 153-50-204
 SEY;Seychelles;71;black_french;Seychelles;8.00%;secularism;democracy;9.80%;0;2,3;53,6;
 SHA;Shan;;shan;Lashio;3.00%;secularism;presidential_dictatorship;2.70%;-1;8,4;33;255-250-205
 SCI;Sicily;;italian;Palermo;30.00%;secularism;democracy;49.00%;1,47886;3;68,4;
@@ -404,3 +404,4 @@ DYA;Dyak;;kalimatan;Sintang;1.00%;secularism;democracy;13.60%;-0,583769;1,2;50,7
 EID;East Indonesia;;bali,ambon_timor,moluccan;Makassar;1.00%;secularism;democracy;13.60%;-0,583769;1,2;50,7;
 UGR;Provincial Democratic Greece;0;greek;Florina;24.00%;secularism;proletarian_dictatorship;42.30%;0,352587;13,4;61,4;
 UCS;Congo Stanleyville;0;swahili,luba,african_minor;Kisangani;5.00%;secularism;proletarian_dictatorship;4.90%;-1;4,8;34,3;139-119-101
+IMP;Imperial Federation;;white_anglo,english;London;59.00%;secularism;democracy;18.15%;0,44247;4,4;92,5;135-206-250
