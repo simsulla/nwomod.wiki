@@ -52,18 +52,24 @@ Army and Naval Units:
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_sample_unit_strip.png]]
 
-=== Military Units ===
-
-The NWO military structure favors a ideal composition for navies and armies:
-
-'''Carrier Battle Group''' * 1 carrier * 2 cruiser * 2 destroyer * 2 frigate * 1 submarine * 2 transportship
-
-[[https://github.com/simsulla/nwomod/wiki/NWO_navy_units.png]]
+=== Navy System ===
 
 There is a balance in-between long range heavy ships like carriers, and smaller torpedo ships like submarines, that are cheaper and may inflict massive damage on the large chips. Larger chips needs smaller vessels as screening units to protect them.
 
+[[https://github.com/simsulla/nwomod/wiki/NWO_navy_units.png]]
+
+'''Carrier Battle Group''' 
+
+* 1 carrier 
+* 2 cruiser 
+* 2 destroyer 
+* 2 frigate 
+* 1 submarine 
+* 2 transportship
+
 === Army System ===
-==== The Battle Field === 
+
+==== The Battle Field ====
 
 '''Lines'''
 
@@ -72,15 +78,15 @@ Two armes facing eachpther in Victora 2 are placed in two lines. 1:st line driec
 '''Width'''
 
 Width is the number of regiments that can be placed besides each other. In Vic2 widest possible is 30 regiments. The width is reduced depending on terrain. 
-
 As illustrated below
+
 [[https://github.com/simsulla/nwomod/wiki/NWO_battle.png]]
 
 '''Flanks'''
 
 A unit engage units immediately in-front of them. If you are unable to fill the full width of the battle field; at the edge of your 1:st line your troops are exposed to flank attack by mobile units. See figure above.
 
-=== Battle Abilities ===
+==== Battle Abilities ====
 
 In core Victoria 2 army units have the principal properties
 
@@ -88,7 +94,7 @@ In core Victoria 2 army units have the principal properties
 # Range - ability as 2:nd line regiment engage the enemy.
 # Mobility - ability to flank attack exposed enemy flank troops.
 
-==== Army Units ====
+==== Army Units =====
 There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range being able to engage the enemy protected in the second line. And first line troops with better defense. 
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_army_units.png]]
