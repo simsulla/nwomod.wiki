@@ -62,17 +62,53 @@ The NWO military structure favors a ideal composition for navies and armies:
 
 There is a balance in-between long range heavy ships like carriers, and smaller torpedo ships like submarines, that are cheaper and may inflict massive damage on the large chips. Larger chips needs smaller vessels as screening units to protect them.
 
-'''Division''' * 4 brigades = regiments tank 50% / mech 50% * 1 artillery regiment
+=== Army System ===
+==== The Battle Field === 
 
-'''Aviation Division''' * 4 regiments * 1 motorized_infantry regiment Army 4 div (narrow), 12 div (wide)
+'''Lines'''
+
+Two armes facing eachpther in Victora 2 are placed in two lines. 1:st line driectly engaging enemy troops. 2:nd line providing support. As your first line troops gets destroued, they are refilled by second line troops.
+
+'''Width'''
+
+Width is the number of regiments that can be placed besides each other. In Vic2 widest possible is 30 regiments. The width is reduced depending on terrain. 
+
+As illustrated below
+[[https://github.com/simsulla/nwomod/wiki/NWO_battle.png]]
+
+'''Flanks'''
+
+A unit engage units immediately in-front of them. If you are unable to fill the full width of the battle field; at the edge of your 1:st line your troops are exposed to flank attack by mobile units. See figure above.
+
+=== Battle Abilities ===
+
+In core Victoria 2 army units have the principal properties
+
+# Attack/defence
+# Range - ability as 2:nd line regiment engage the enemy.
+# Mobility - ability to flank attack exposed enemy flank troops.
+
+==== Army Units ====
+There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range being able to engage the enemy protected in the second line. And first line troops with better defense. 
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_army_units.png]]
 
-There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range. And first line troops with better defense. You needs to keep reserves to fill your first line as troops get depleted in battle. The number of units engaged in a battle depends on the battle with. In a wide battle a total of 12 div may be engaged at one time. If the battlefield is wide, and you do not have enough troops to cover the full front-line, you risk exposing second line troops to first line attack, and also opens flanking maneuver by your enemy. Motorized units have the ability to attack multiple facing tiles.
+You needs to keep reserves to fill your first line as troops get depleted in battle. The number of units engaged in a battle depends on the battle width. In a wide battle a total of 60 regiments(12 div) may be engaged at one time. If the battlefield is wide, and you do not have enough troops to cover the full front-line, you risk exposing second line troops to first line attack, and also opens flanking maneuver by your enemy. Motorized units have the ability to attack multiple facing tiles. As the game progresses units with bth defence and mobility becomes available. 
 
-This changing some what late game. For land battles is is largely dependent on width of the battle field, i.e. if the option to out flank your enemy with mobile units is possible.
+==== Divisions ====
+Balanced units with attack/defence, range and mobility are divisions of 5 regiments each;
 
-[[https://github.com/simsulla/nwomod/wiki/NWO_battle.png]]
+'''Division''' 
+
+* 4 regiments = regiments tank 50% / mech 50% 
+* 1 artillery regiment
+
+'''Aviation Division''' 
+
+* 4 regiments 
+* 1 motorized_infantry regiment 
+
+An Army expected to fight narrow battles need only be 4 div larg. An Army expected to fight wide battles needs to be 12 div large.
 
 === The Atomic Bomb ===
 
