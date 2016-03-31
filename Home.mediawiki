@@ -89,12 +89,11 @@ A unit engage units immediately in-front of them. If you are unable to fill the 
 ==== Battle Abilities ====
 
 In core Victoria 2 army units have the principal properties
-
 # Attack/defence
 # Range - ability as 2:nd line regiment engage the enemy.
 # Mobility - ability to flank attack exposed enemy flank troops.
 
-==== Army Units =====
+==== Army Units ====
 There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range being able to engage the enemy protected in the second line. And first line troops with better defense. 
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_army_units.png]]
@@ -102,15 +101,13 @@ There are two principal types of units. Support units (air and artillery) that a
 You needs to keep reserves to fill your first line as troops get depleted in battle. The number of units engaged in a battle depends on the battle width. In a wide battle a total of 60 regiments(12 div) may be engaged at one time. If the battlefield is wide, and you do not have enough troops to cover the full front-line, you risk exposing second line troops to first line attack, and also opens flanking maneuver by your enemy. Motorized units have the ability to attack multiple facing tiles. As the game progresses units with bth defence and mobility becomes available. 
 
 ==== Divisions ====
-Balanced units with attack/defence, range and mobility are divisions of 5 regiments each;
+A Division is a balanced group of 5 regiments with regards to attack/defence, range and mobility;
 
 '''Division''' 
-
 * 4 regiments = regiments tank 50% / mech 50% 
 * 1 artillery regiment
 
 '''Aviation Division''' 
-
 * 4 regiments 
 * 1 motorized_infantry regiment 
 
