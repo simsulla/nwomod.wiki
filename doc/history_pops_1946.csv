@@ -1891,7 +1891,7 @@
 681;Kustrin;POL;POL;1064;polish 2%, german 98%;Kustrin;grain;35;"europe"
 682;Breslau;POL;POL;1534;polish 2%, german 98%;Breslau;grain;35;"europe"
 683;Liegnitz;POL;POL;1208;polish 2%, german 98%;Liegnitz;fruit;35;"europe"
-684;Oppeln;POL;POL;975;german 80%, Silesians 20%;Oppeln;coal;35;"europe"
+684;Oppeln;POL;POL;975;german 57%, polish 23%, Silesians 20%;Oppeln;coal;35;"europe"
 685;Kattowitz;POL;POL;3733;Silesians 8%, polish 88%, german 4%;Kattowitz;coal;35;"europe"
 690;Danzig;POL;POL,DZG;1333;polish 5%, german 95%;Danzig;cattle;35;"europe"
 691;Tuchel;POL;POL;536;polish 90%, german 10%;Tuchel;cattle;35;"europe"
