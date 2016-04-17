@@ -5,11 +5,9 @@
 ==Download==
 '''New World Order - 1946, 1992''': 
 
-[https://github.com/simsulla/nwomod/releases/latest New World Order (select the link Source code (zip) to download)]
+[http://simsulla.org/index.html#download New World Order 1.05 2016-03-31 ]
 
-Alternative download link: [https://goo.gl/DSmCeh NWO Current]
-
-Prerequisites: Victoria 2 Heart of Darkness 3.03
+Prerequisites: Victoria 2 Heart of Darkness 3.03 or 3.04
 
 ==What is the New World Order mod?==
 
