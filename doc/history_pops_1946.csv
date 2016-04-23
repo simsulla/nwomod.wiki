@@ -1830,7 +1830,7 @@
 1120;Khoramabad;PER;PER;1754;persian 100%;Khoramabad;cotton;35;"asia"
 1121;Tehran;PER;PER;14595;kurdish 5%, azerbaijani 34%, persian 61%;Tehran;cotton;35;"asia"
 1122;Hamadan;PER;PER;1758;kurdish 8%, persian 92%;Hamadan;fruit;35;"asia"
-1123;Zanjan;AZB;PER;1015;azerbaijani 100%;Zanjan;cattle;35;"asia"
+1123;Zanjan;AZB;PER,AZB;1015;azerbaijani 100%;Zanjan;cattle;35;"asia"
 1124;Qazvin;PER;PER;1201;persian 100%;Qazvin;cattle;35;"asia"
 1125;Qom;PER;PER;1151;persian 100%;Qom;oil_seeds;35;"asia"
 1126;Semnan;PER;PER;631;persian 100%;Semnan;cotton;35;"asia"
@@ -2464,7 +2464,7 @@
 906;Suwayda;SYR;SYR;770;druze 91%, sunni_arab 9%;Suwayda;wool;35;"asia"
 907;Palmyra;SYR;SYR;1239;sunni_arab 100%;Palmyra;grain;35;"asia"
 #TOT;Syria;SYR;;0;sunni_Arab 61.5%, christian_arab 9.4%, druze 3%, shia_arab 13%, circassians 0.6%, turkish 2.9%, Kurdish 9%, armenian 0.6%;23279;;;
-1485;Taibei;KMT;KMT, CHI;15137;chinese_hakka 18%, chinese_hokkien 61%, chinese 21%;Taibei;other_minerals;35;"asia"
+1485;Taibei;KMT;KMT, CHI;12137;chinese_hakka 23%, chinese_hokkien 76%, chinese 1%;Taibei;other_minerals;35;"asia"
 2562;Tainan;KMT;KMT, CHI;8237;asian_minor 6%, chinese_hakka 9%, chinese_hokkien 79%, chinese 6%;Tainan;rice;35;"asia"
 #TOT;Taiwan;KMT;;0;84%, Chinese 98%, asian_minor 2%;23374;;;
 1201;Khojand;RUS;TAJ;2233;tajik 82%, uzbek 16%, kirgiz 2%;Khojand;bauxite;35;"asia"
