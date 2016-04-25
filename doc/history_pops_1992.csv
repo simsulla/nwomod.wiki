@@ -2168,7 +2168,7 @@
 2677;Dotkon;RUS;RUS;350;buryat 4%, russian 96%;Dotkon;coal;35;"europe"
 2680;Dudinka;BNG;BNG,MIZ;1423;bengali 41%, asian_minor 55%, bengali_hindu 2%;Chittagong Hill Tracts;timber;15;"asia"
 2681;Kikkiakki;CHI;CHI,KWA;18000;chinese_cantonese 95%, chinese_hakka 5%;Shenzhen;timber;15;"asia"
-2682;Aksarka;CHI;CHI;10000;zhuang 4%, chinese_cantonese 65%, chinese 10%, chinese_hakka 20%, vietnamese 1%;Qinzhou;fish;15;"asia"
+2682;Aksarka;CHI;CHI,KWA;10000;zhuang 4%, chinese_cantonese 65%, chinese 10%, chinese_hakka 20%, vietnamese 1%;Qinzhou;fish;15;"asia"
 2683;Bakchar;RUS;RUS;355;russian 79%, ukrainian 12%, tatar 8%, asian_minor 1%;Kurgan;coal;35;"europe"
 2684;Yar Sale;CHI;CHI,KMT;6000;chinese 100%;Pingdingshan;tobacco;15;"asia"
 2685;Muzhi;CHI;CHI,KMT;10000;chinese 100%;Xuchang;timber;35;"asia"
