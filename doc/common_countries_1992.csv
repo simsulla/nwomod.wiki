@@ -131,7 +131,7 @@ IMN;Inner Mongolia;;mongol;Guihua Tumed;82.00%;secularism;democracy;7.10%;0,2644
 IRQ;Iraq;18140;shia_arab:sunni_arab;Baghdad;15.00%;secularism;nationalist_dictatorship;18.60%;0,5;9,4;66,5;240-230-140,fascist139-125-107
 IRE;Ireland;3508;irish;Dublin;53.00%;secularism;democracy;47.50%;1,57258;2,1;62,2;143-188-143
 IOM;Isle of Man;69;white_anglo;Isle of Man;76.00%;secularism;hms_government;47.50%;1,96008;3,1;79,6;
-ISR;Israel;4478;jewish;Jerusalem;54.00%;secularism;democracy;52.70%;1,25126;22,2;91,9;
+ISR;Israel;4478;jewish,haredim_jewish;Jerusalem;54.00%;secularism;democracy;52.70%;1,25126;22,2;91,9;
 ITA;Italy;56713;italian;Rome;60.00%;secularism;democracy;54.90%;1,57;3;68,4;
 ITU;Ituri;;nyakole;Mungbane;5.00%;secularism;presidential_dictatorship;0.80%;-1;48,5;34,3;
 IVC;Ivory Coast;12491;akan;Bouake;12.00%;secularism;presidential_dictatorship;3.20%;-1,19945;2,1;53,7;238-233-233
