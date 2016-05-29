@@ -115,7 +115,7 @@ GRN;Greenland;56;danish;Nuuk;62.00%;secularism;hms_government;48.70%;0,5;2;84,7;
 GRD;Grenada;94;black_anglo;Grenada;24.00%;secularism;democracy;16.00%;0,5;2;39,1;
 GGX;Guangxi;;chinese;Nanning;82.00%;secularism;democracy;7.10%;0,26445;1,7;9;153-50-204,communist255-160-0
 GUA;Guatemala;8966;white_spanish;Guatemala;10.00%;secularism;democracy;8.40%;-0,985698;1,1;49,8;0-206-209
-GUI;Guinea;6118;black_anglo;Boffa;2.00%;secularism;democracy;1.20%;-1,39932;1,2;35,4;
+GUI;Guinea;6118;black_french;Boffa;2.00%;secularism;democracy;1.20%;-1,39932;1,2;35,4;
 GUB;Guinea Bissau;996;black_portuguese;Bissau;4.00%;secularism;presidential_dictatorship;0.40%;-1,5;2,9;43,9;
 GUY;Guyana;772;black_anglo;Georgetown;11.00%;secularism;democracy;9.80%;-1,5;1,5;28,4;
 HAI;Haiti;6798;black_french;Port Au Prince;8.00%;secularism;democracy;14.90%;-1,5;2;53,4;
@@ -242,7 +242,7 @@ RWA;Rwanda;6999;hutu;Kigali;5.00%;secularism;populist_dictatorship;1.70%;-1,5;3,
 RYK;Ryukyu;;japanese;Okinawa;71.00%;secularism;hms_government;47.70%;2,35193;1,9;91,3;
 SPM;Saint Pierre and Miquelon;6;white_french;St Pierre & Miquelon;74.00%;secularism;democracy;25.00%;1,6592;3,4;85,8;
 SAM;Samoa;163;polynesian;Apia;8.00%;secularism;democracy;10.90%;-1;2;19,9;
-STP;Sao Tome And Principe;116;black_anglo;Sao Tome;19.00%;secularism;democracy;2.90%;-1,5;1;63;
+STP;Sao Tome And Principe;116;black_portuguese;Sao Tome;19.00%;secularism;democracy;2.90%;-1,5;1;63;
 SAR;Sardinia;;sardinian:italian;Cagliari;30.00%;secularism;democracy;49.00%;1,47886;3;68,4;
 SAA;Saudi Arabia;16061;sunni_arab;Riyadh;4.00%;sunni;absolute_monarchy;22.40%;0,242398;8,1;82,3;60-179-113
 SAL;Saarland;;german:french;Saarbrucken;62.00%;secularism;democracy;46.30%;2,55528;2,2;73,9;
