@@ -1,4 +1,5 @@
 * [Home](https://github.com/simsulla/nwomod/wiki)
+* [Português] (https://github.com/simsulla/nwomod/wiki/Portuguese)![Português](https://github.com/simsulla/nwomod/wiki/Portuguese.png)
 * [Download](https://github.com/simsulla/nwomod/wiki#Download)
 * [Start Dates](https://github.com/simsulla/nwomod/wiki#Start_Dates)
 * [Military System](https://github.com/simsulla/nwomod/wiki#Military_System)
