@@ -2,41 +2,41 @@
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_logo_forum.png|NWO New World Order mod for Victoria 2 1946-2092]]
 
-==Download==
-'''New World Order - 1946, 1992''': 
+==下载==
+'''世界新秩序- 1946年，1992年 ：''': 
 
-[http://simsulla.org/index.html#download New World Order NWO ]
+[http://simsulla.org/index.html#download 世界新秩序NWO ]
 
-Prerequisites: Victoria 2 Heart of Darkness 3.03 or 3.04
+先决条件：维多利亚2黑暗之心3.03或3.04的
 
-==What is the New World Order mod?==
+== 什么是新的世界秩序国防部？==
 
-NWO is a Victoria 2 (Heart of Darkness) mod for strategy game play throughout the Cold War era and the post Soviet fall New World Order of our present day. The mod strives to realistically model the world we live in and the forces forming it. 
+NWO是在整个冷战时期的战略游戏和后苏联的秋天我们今天的世界新秩序维多利亚2（黑暗之心）国防部。 国防部努力，我们生活的世界，并形成它的势力真实模拟。
 
-Major forces shaping history in the period stretching from 1946 to 2092. 
-* Decolonization - Devolution: End of colonialism and the breakup or nation states based on ethnic communities
-* Globalization: International organization potentially forming unitarian super states like the European Unions.
-* POP's is power, the rise of the populous asian nations vs. demographic collapse in initially Europe and Japan.
+各大势力的延伸1946年至2092年期间创造历史。
 
-== Start Dates ==
+* 非殖民化 - 权力下放：基于族裔社区和殖民主义的解体或民族国家的终结
+* 全球化：国际组织有可能形成像欧洲联盟的一神论的超级状态。
+* POP的就是力量，人口稠密的亚洲国家对人口崩溃的初期欧洲和日本的崛起。
 
-The mod features game play from 1946 to 2092. There to start dates 1946 and 1992. 
+== 开课日期 ==
+
+国防部特点的游戏，从1946年到2092有开始日期1946年，1992年
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_evw.png]]
 
-===East vs West Start Date 1946===
+===东方VS西方开始日期1946年===
 
-Playing the Cold War and decolonization. Germany is divided in between the victorious nations from World War 2, The United States the Soviet Union the UK and France. In south of Europe a power struggle in between columnists and governments is raging. Italy is balancing between Communism and a the Western Democratic from of government. In Greece a civil war is raging with communists in the north and government control in the south. The East Europe is under Stalin-Soviet control. In Asia Iran is struggling to regain control over the northern part of the county. China is engulfed in the Chinese Civil War in between the nationalists KMT and communists. Manchuria is Occupied by the Soviet Union and Korea is divided between the United States and the Russians. Japan is under American domination. The Vietminh has rebelled against their French colonial overlords. And in South East Asia the Dutch are struggling to maintain control over their empire. The British still rule there colonial realm, but Indian independence is around the corner. Besides south Africa then the African continent is still on the colonial rule. Most of the Americas are in the US sphere of infuence as well as large part of Europe and the Middle East. In Central Asia and East Europe the Soviets dominate. In Europe milions or of people that are on the move the Germans are being expelled from there ancestral lands in the East and Poles, Ukrainians, Belorussians are being exchanged across new postwar borders. In Palestine Jewish Zionists are working to establish a Jewish state.
-This is the American Century.
+打冷战和非殖民化。 德国从第二次世界大战，美国，苏联，英国和法国在战胜国之间分配英寸 在欧洲南部的专栏作家和政府之间的权力斗争正在激烈进行。 意大利政府的共产主义和西方的民主之间的平衡。 在希腊内战与在北部和南部的政府控制共产党人肆虐。 在东欧是斯大林 - 苏联的控制之下。 在亚洲，伊朗正在努力恢复对县城北部的部分控制权。 中国正在吞噬了中国内战的国民党民族主义者和共产主义者之间。 满洲里是由苏联占领，韩国，美国和俄罗斯之间的分歧。 日本是美国的支配下。 越盟背叛了他们的法国殖民统治者。 而在东南亚荷兰人都在努力保持对他们的帝国的控制。 英国仍然统治殖民地的存在境界，但印度独立指日可待。 除了南非则是非洲大陆仍然在殖民统治。 大多数美洲都在影响，积极挖掘的美国球以及欧洲和中东地区的很大一部分。 在中亚和东欧苏联占据主导地位。 在欧洲milions或人是在德国正在从东部和波兰人，乌克兰人有祖先的土地上驱逐的举动，白俄罗斯人正在新跨越国界战后交换。 在巴勒斯坦的犹太人复国主义者正在努力建立一个犹太国家。 这是美国世纪。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1946_europe.png]]
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1946_asia.png]]
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_nwo.png]]
 
-===New World Order Start Date 1992===
+===世界新秩序的开始日期1992年===
 
-The second start date 1992 The New World Order, features history from the collapse of the Eastern bloc. In the beginning it appears like the United States is the sole remaining super but in the east that the populous nation are on the rice, China and India are waiting to assume the prime role in the world once their economies growth to their full potential. This is a time of globalization. Nations joins what initially are trade blocks, and eventually in some cases large centralized union states like the European Union, the South American Union and the African Union. The rise of political Islam looms around the corner.
+第二起始日期1992年世界新秩序，从东方集团的崩溃特征的历史。 在开始的时候会出现像美国是唯一的剩余超，但在东部地区的人口最多的国家是对水稻，中国和印度正在等待在世界上承担一旦他们的经济体的增长，以充分发挥其潜力的首要作​​用。 这是全球化的时代。 国加入什么最初是贸易集团，并最终在某些情况下，大型集中式联盟国家，如欧盟，南美洲国家联盟和非洲联盟。 政治伊斯兰的崛起织机指日可待。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1992_europe.png]]
 
