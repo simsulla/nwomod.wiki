@@ -1,0 +1,419 @@
+<!-- HOME --> 
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_logo_forum.png|NWO New World Order mod for Victoria 2 1946-2092]]
+
+==Download==
+'''Nova Ordem Mundial - De 1946, 1992:''': 
+
+[http://simsulla.org/index.html#download Nova Ordem Mundial NWO ]
+
+Pré-requisitos: Victoria 2 o Coração das Trevas, 3.04 3.03 ou
+
+==O que é a Nova Ordem Mundial mod?==
+
+A NWO é uma Victoria 2 (Coração das Trevas) mod para o jogo de estratégia de jogo durante todo o período da Guerra Fria e do pós-Soviética cair Nova Ordem Mundial de nossos dias. O mod se esforça para modelo realista do mundo em que vivemos e as forças de conformação.
+
+Principais forças escrevendo uma história no período compreendido entre 1946 a 2092.
+* Descolonização - Devolução: Fim do colonialismo e a dissolução ou estados-nação com base em comunidades étnicas
+* Globalização: organização Internacional potencialmente formação unitária de super-estados, como a união Europeia.
+* POP é o poder, a ascensão do populosas nações asiáticas vs. colapso demográfico em, inicialmente, a Europa e o Japão.
+
+== Datas De Início ==
+
+Fiz o mod características de jogo a partir de 1946, para 2092. Lá para as datas de início de 1946 a 1992.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_evw.png]]
+
+===Oriente vs West Data de Início de 1946===
+
+Jogar a Guerra Fria e a descolonização. A alemanha é dividida entre os vitoriosos nações da 2 Guerra Mundial, Os Estados Unidos, União Soviética, reino UNIDO e França. No sul da Europa uma luta de poder entre os colunistas e os governos é iminente. Itália é o equilíbrio entre o Comunismo e o Democrático Ocidental a partir do governo. Na Grécia, uma guerra civil é iminente com os comunistas ao norte e ao controle do governo, no sul. O Leste da Europa sob Stalin-o controle Soviético. Na Ásia, o Irã está lutando para recuperar o controle sobre a parte norte do condado.A China está mergulhada na Guerra Civil Chinesa entre os nacionalistas do KMT e comunistas. Manchúria é Ocupada pela União Soviética e a Coreia é dividida entre os Estados Unidos e os Russos. O japão está sob dominação Americana. O Vietminh tem se rebelaram contra seus francês governantes coloniais. E no sudeste Asiático, os holandeses estão lutando para manter o controle sobre o seu império. O Britânico ainda regra há colonial reino, mas a independência da índia, é em torno do canto. Além de África do sul, em seguida, o continente Africano é ainda no período colonial.A maior parte das Américas NOS estados unidos esfera de influência, bem como grande parte da Europa e do Médio Oriente. Na Ásia Central e Europa Oriental, os Soviéticos dominar. Na Europa, milhões ou de pessoas que estão em movimento, os Alemães estão sendo expulso de lá terras ancestrais no Oriente e Poloneses, Ucranianos, Belorussians estão sendo trocados em novas fronteiras do pós-guerra. Na Palestina, Judeus Sionistas estão trabalhando para estabelecer um estado Judeu. Este é o Século Americano.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1946_europe.png]]
+[[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1946_asia.png]]
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_nwo.png]]
+
+===Nova Ordem Mundial Data De Início De 1992===
+
+A segunda data de início de 1992, A Nova Ordem Mundial, apresenta a história do colapso do bloco de Leste. No início, ele aparece como o Estados Unidos é o único remanescente super, mas no oriente que o populosa nação são o arroz, a China e a Índia estão esperando para assumir o papel principal no mundo, uma vez que as suas economias de crescimento para o seu pleno potencial. Este é um tempo de globalização. Nações junta-se o que são, inicialmente, blocos comerciais, e, eventualmente, em alguns casos, grandes centralizado estados da união, como a União Europeia, a União Sul-Americana e a União Africana.A ascensão do Islamismo político paira em torno do canto.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1992_europe.png]]
+
+<!-- MILITARY SYSTEM--> 
+
+== Sistema Militar ==
+
+Unidades militares foram atualizados para refletir a modern warfare.
+
+Exército e Unidades Navais:
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_sample_unit_strip.png]]
+
+=== Marinha Do Sistema ===
+
+Há um equilíbrio entre os de longo alcance de navios grossos como o de transportadoras, e menor torpedo enviado, como os submarinos, que são mais baratos e podem infligir enormes danos no grande fichas. Cavacos maiores necessidades de pequenas embarcações como unidades de triagem para protegê-los.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_navy_units.png]]
+
+'''Carrier Battle Group''' 
+
+* 1 transportador
+* 2 cruiser
+* 2 destruidor
+* 2 fragata
+* 1 submarino
+* 2 transportship
+
+=== Exército Do Sistema ===
+
+==== O Campo De Batalha ====
+
+'''Linhas'''
+
+Dois armes de frente para eachpther em Victora 2 são colocados em duas linhas. 1:st linha driectly envolver as tropas inimigas. 2:ª linha de fornecer suporte. Como sua primeira linha de tropas fica destroued, eles são recarregados por tropas de segunda linha.
+
+'''Largura'''
+
+A largura é o número de regimentos que pode ser colocado além de uns com os outros. Em Vic2 mais ampla possível é de 30 regimentos. A largura é reduzida dependendo do terreno. Como ilustrado abaixo
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_battle.png]]
+
+'''Flancos'''
+
+Uma unidade de envolver unidades imediatamente na frente deles. Se você não conseguir preencher a largura total do campo de batalha; na borda de sua 1:st linha de suas tropas estão expostos ao ataque de flanco através de unidades móveis. Veja a figura acima.
+
+==== Batalha De Habilidades ====
+
+No núcleo de Victoria 2 unidades do exército, ter as principais propriedades
+# Ataque/defesa
+# Gama - capacidade 2:nd linha regimento de envolver o inimigo.
+# Mobilidade - capacidade de ataque de flanco exposto inimigo flanco tropas.
+
+==== Unidades Do Exército ====
+Existem dois tipos principais de unidades. Unidades de apoio (aéreos e de artilharia) que são de segunda linha, fraco na defesa, mas com poder de fogo e alcance de ser capaz de envolver o inimigo protegido na segunda linha. E a primeira linha tropas com a melhor defesa. 
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_army_units.png]]
+
+Você precisa manter reservas para preencher a sua primeira linha de tropas esgotados na batalha. O número de unidades envolvidas em uma batalha depende da batalha de largura. Em uma grande batalha com um total de 60 regimentos(12 div) podem ser contratados de uma só vez. Se o campo de batalha é grande, e você não tem tropas suficientes para cobrir toda a linha de frente, você corre o risco de expor segunda linha de tropas para a primeira linha de ataque, e também abre acompanhamento manobra de seu inimigo. Motorizado unidades têm a capacidade para atacar vários voltado para telhas. Como o jogo progride em unidades com vista a defesa e a mobilidade se torna disponível.
+
+==== Divisões ====
+Uma Divisão é um grupo equilibrado de 5 regimentos com relação ao ataque/defesa, o alcance e mobilidade;
+
+'''Divisão''' 
+* 4 regimentos = regimentos tanque de 50% / mech 50%
+* 1 regimento de artilharia
+
+'''Aviação Divisão''' 
+* 4 regimentos
+* 1 motorized_infantry regimento
+
+Um Exército esperado para lutar estreitas batalhas só precisa ser de 4 div larg. Um Exército esperado para lutar ampla batalhas precisa ser 12 div grande.
+
+=== A Bomba Atômica ===
+
+Na NWO, sendo uma "energia nuclear" significa ter a plena capacidade de dissuasão.
+
+Tornar-se uma potência nuclear é um processo em várias etapas.
+
+País tem tecnologia de conhecimento para fazer a bomba. Tech: a guerra fria, o País tem a invenção da bomba atômica. Invenção: a bomba atômica, uma Vez que você tenha a invenção, você pode se juntar a non_proliferation_treaty (assinado 1968), ou rejeitá-lo. Secundário e GP ai países pode rejeitar a non_proliferation_treaty, dependendo do ufanismo de apoio no país. Não aliados GP irá rejeitá-lo. Se você rejeitou o tratado de não proliferação, você pode, por decisão de começar a desenvolver a bomba se você tem pelo menos uma energia secundária. país modificador: e a bandeira develop_atomic_bomb. Leva-c.De 15 anos para se desenvolver.Depois de ter desenvolvido a bomba, você pode, por decisão de fazer: País modificador: has_the_atomic_bomb se você Se tornar um GP, você pode decidir se tornar um nuclear_power.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_nukes.png]]
+
+'''Mundo Real de 1992'''
+
+Potências nucleares - com capacidade de destruição mútua, a tríade nuclear do País modificador: nuclear_power  
+* Rússia 
+* China 
+* França 
+* US
+
+Bomba atômica das nações - País modificador: has_the_atomic_bomb 
+* Índia 
+* Israel 
+* (África do Sul)
+
+'''Mundo Real 1946'''
+
+Bomba atômica das nações - País modificador: has_the_atomic_bomb 
+* US
+
+'''Efeitos de ter a bomba Atômica''' ''has_the_atomic_bomb:'' Se você estiver em guerra com um país vizinho e, em seguida, mais um percentual de suas províncias está ocupado, você pode usar a bomba. Esta é uma ocorrência de evento que irá provocar críticas desordem entre seus inimigos tropas.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_has_the_atomic_bomb.png]]
+
+''nuclear_power:'' Se você estiver em guerra com qualquer nação e, em seguida, mais um percentual de suas províncias está ocupado, você pode forçar o status quo paz com todos os países que estão em guerra. No caso dos EUA, a China e a Rússia, esta proteção estende-se a qualquer aliado da nação (i.e. membro da OTAN, ANZUS, o Pacto de Varsóvia...).
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_nuclear_peace.png]]
+
+=== Alianças Militares ===
+
+Existem dois tipos de pactos militares na NWO.
+
+Defesa da união: o que é parte do comércio do bloco de globalização, sem militar directa consequência. A capital da província recebe o modificador: defence_union.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_defence_union.png]]
+
+Aliança militar: Alianças Militares são, na maioria dos casos continente dependente listados abaixo. A fim de ser parte de uma aliança que você precisa para ser um médico de família ou em uma esfera de interesse de um GP. Uma esfera membro adesão a uma aliança é através de uma decisão. Um GP formando, ingressar ou sair de uma aliança é por evento.
+
+'''Alianças Militares:'''
+
+* NATO: Europa+Canadá+EUA (democrática)
+* Tratado interamericano de Assistência Recíproca: américa do Norte,América do Sul+US (democrática)
+* Do Pacto de varsóvia: Europa+Soviética (ditadura do proletariado)
+* CSTO: Rússia+não GP vizinhos (qualquer, não a ditadura do proletariado)
+* ANZUS: Oceania+US (democrática)
+* SCO: Ásia+Rússia+China (qualquer)
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_alliances_nato.png]]
+
+A proteção militar de uma aliança é o genérico de protecção de estar em uma esfera. Ou, no caso de duas GP pela aliança formada, por evento.
+
+=== Casus Belli ===
+
+Existem vários nação que tem estático conflitos de fronteira de pequenos territórios. Essas tensões que leva a um estado permanente de potencial de confronto militar. A decisão do Tribunal Internacional de Justiça remove o casus belli e facilita a melhor vizinhança.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_international_court_of_justice.png]]
+
+<!-- DECOLONIALIZATION--> 
+
+== A descolonização ==
+
+Há dois A Descolonização da cadeia de conjuntos:
+
+'''Estática cadeia'''
+
+País do evento seguinte história real, um caminho de devolução.
+
+'''Dinâmica da cadeia de'''
+
+Este Descolonização cadeia de eventos que começa com o descontentamento geral não primário/aceito culturas - semelhante a baunilha Victoria 2 movimento nacionalista cadeia, só que na NWO, que a cadeia tem sido estendido para incluir colonial províncias e vassalo das nações - onde está sendo colonial reforça significativamente a descolonização da unidade. Consciência e militância faz colonial ou outras não-core províncias mais provável para a demanda de autonomia
+
+* A Demanda De Autonomia
+
+As autoridades coloniais, em seguida, pode negar ou promessa de autonomia. Se a autonomia foi prometido o problema virá novamente, quando sujeitos a demanda do cumprimento dessa promessa.
+
+* Separatistas demandas liberdade
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_decolonization_promises.png]]
+
+Como colonial master você pode agora, dê um passo atrás em sua promessa, ou para preenchê-lo, dando-colonial nação independência. Se a província colonial e foi negado independência, o descontentamento vai se transformar em agitação colonial.
+
+* Colonial agitação na província..
+
+Mais uma vez você vai ser dada a opção de fazer promessas ou apenas direito de negar as demandas. A agitação colonial se espalhar para as províncias vizinhas, bem como - incluindo as províncias de outras nações. A menos que você para preencher as promessas, ele vai eventual transformar-se em agitação colonial com terríveis consequências econômicas. Agora só confronto militar continua - e os assuntos revolta! Quando um colonial_unrest é controlada por Rebeldes, você pode voltar a entrar em negociações para a auto-regra. Se você optar pela auto governar o país será lançado como um vassalo em seu reino.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_decolonization_independance.png]]
+
+'''Dívida extorsão'''
+
+Se a potência colonial (reino UNIDO, Holanda, França e Bélgica), chega ao ponto de perder alguns de controle para os rebeldes, a GENTE vai se envolver. Os EUA tem grande WW2 direta e indireta da dívida demandas sobre as nações, e é dada a decisão de exigir o reembolso imediato. Se o colonial nação não pode tossir 1 mil de ouro, eles vão à falência. Uma vez, em caso de falência de qualquer província colonial com colonial_unrest perdido para os Rebeldes irá forçar você para libertá-los.
+
+Como uma potência colonial que você pode lutar contra isso através do pagamento da dívida forhand.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_decolonization_war_debt.png]]
+
+<!-- FALL OF EASTERN BLOC--> 
+
+== A dissolução do Bloco de Leste ==
+
+Há três mecanismo para acabar com o bloco oriental:
+# Soviética vai à falência
+# O enfraquecimento do bloco Oriental pelos Soviéticos regimes comunistas caindo e a união Soviética perder no confronto com o ocidente. Medido pelo contador: soviet_control_cee
+# Militância 8+
+
+Vários eventos vai fazer o bloco soviético mais fraco. Eventualmente, ele pode colapso, devido à fraqueza interna. Eventos que podem enfraquecer a união Soviética são:
+* Qualquer comunista condado deixa o bloco oriental (condado de qualquer tornando-se comunista pontos fortes).
+* Soviética não consegue estabelecer regimes comunistas em Itália e na Grécia, no rescaldo da 2ª guerra mundial.
+* A alemanha é dividida.\n -/Soviética Alemanha Oriental não ganha controle sobre Berlim, a Crise de Berlim
+* A iugoslávia, Tchecoslováquia e Hungria consegue sair da esfera Soviética de vassalos de Stalin-Tiot de divisão, da Primavera de Praga / Revolução húngara
+* Soviética falha em afirmar a posição na crise dos mísseis de cuba.
+* A Coreia do sul permanece livre.
+* Soviética é incapaz de esmagar a Solidariedade momento na Polónia.
+
+A decisão de Dissolução do Bloco de Leste exibe o nível atual de soviet_control_cee:
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc.png]]
+
+'''Esses são os eventos para a Queda da URSS'''
+
+Perder soviet_control_cee resultados no evento: "Debilidades Estruturais do " Bloco de Leste". O que dispara o compromisso de Mikhail Gorbachev.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc_perestroika.png]]
+
+Também URSS falência irá acionar o compromisso de Mikhail Gorbachev. Gorbachev leva ao aumento millitancy que, eventualmente, dispara "Regime de curvas sob a dissidência". Também Alta militância de outras razões, resulta no evento: "o Regime de curvas sob a dissidência"
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc_structural_weaknesses.png]]
+
+O "Regime de curvas sob a dissidência" irá definir o sinalizador de autumn_of_nations, que põe em movimento a democratização na europa oriental, e da eventual dissolução da URSS. Como a URSS, você pode tentar conter esta de desenvolvimento, apoiando o "agosto de Golpe de estado".
+
+A Queda da URSS é finalizada com o Belavezha Acordos.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc_free.png]]
+
+<!-- GLOBALIZATION --> 
+
+== Globalização ==
+
+A globalização é o processo de uma nova e democrática mundo globalizado de diminuir (cultura) com base no estado nacional. Sobre que os países dá-ups a sua soberania em uma série de passos listados abaixo, terminando como parte de um superstate. O caminho para uma união começa com a ambição de participar de uma comunidade de comércio. Uma vez que você faz parte do bloco comercial, integração continua, para o objetivo final de uma união.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_trade_block_super_states.png|trade_block_super_states]]
+
+=== Um Mercado Aberto ===
+
+Um soberano não alinhados nação começa por ter uma ambição de entrar em um comércio mutuamente benéfico relação com economicamente e mais político-ideológico fechar nações democráticas em um potencial de comércio do bloco. Esta é uma eleição eventos onde partes da política liberal estabelecimento expresso de livre comércio visão. [trade_block_ambition]
+
+Uma nação com trade_block_ambition pode, então, decidir realizar esta ambição para participar de um comercial específico bloco, iniciando as negociações para uma cooperação mais estreita com parceiros em potencial. [xxx_ambition].
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_free_trade.png|trade_block_ambition]]
+
+Você pode encontrar os pré-requisitos para várias etapas, colocando o ponteiro sobre a questão singe de cada decisão
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_trade_block_prerequisites.png|trade_block_prerequisites]]
+
+=== Decisões ===
+Uma vez que você tem um mercado aberto e ambição para formar um bloco comercial que você pode embarcar em doendo os pré-requisitos para o fortalecimento da união. Tempo até a próxima ambicioso plano pode ser proposta no caminho de uma união depende do nível de tecnologia e reformas.
+
+Estas são as decisões que podem ser tomadas:
+
+# Mercado Único
+# União Monetária
+# Política pacto
+# Defesa do pacto de
+
+Decisões possíveis e pré-requisitos são visíveis nas decisões guia.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_european_union.png|decisions form a union]]
+
+Que nível de diferentes nações tem alcançado no caminho para a união é visível na diplomacia janela, e como modificadores visível no capital da província da nação.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_european_union_where_are_others.png|progress to form a union]]
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_european_union_member.png|part of a union]]
+
+=== Principais decisões ===
+* A moeda da União, o país modificador xxx_currency_union, a presidência com a introdução da Moeda da União em vigor, manter um permanente presidência - a localização do banco central do país, o capital financeiro. Tu mesmo, na superfície, a presidência é circulou entre os membros.
+* Política pacto com a política do pacto de todas as nações fica a união tag como núcleo.
+* A defesa do pacto é a última etapa
+
+Alguns superstates requer um governo democrático, algumas permite o regime autoritário.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_trade_block_super_states_prerequisites.png|trade_block_super_states_prerequisites]]
+
+<!-- POLITICS --> 
+
+== Política ==
+
+Vic2 política gira em torno de dois grandes desejos entre pops - o desejo de segurança social (reformas servidos principalmente por socialistas) e o desejo de liberdade (reforma política servidos por liberais), a industrialização e a mudança de estruturas populacionais unidades de pop opinião em uma reforma direção. População Rural (autores e aristocratas), em geral, tendem a fazer resistir à mudança (servidos por reacionários e, em certa medida conservadores). No início do jogo de forças Conservadoras regras e a principal ação é a de resistir ou de atraso da reforma.Se reformada não são pré-formados ditatorial de extrema movimentos (como comunistas, fascistas ou anarquistas) vai avançar com a agenda.
+
+Estes subjacente desejos entre pops continuar na idade moderna da NWO. Mas, a resposta política foi amadurecendo, a partir da resistência de uma moderna pragmatismo político. O social-liberal agenda progressista agora detém o poder - e adota a opinião de oscilações com relação à reforma do desejo e do pêndulo entre o desejo de segurança e liberdade. A política agora é formado pelo equilíbrio entre a reforma social e de mentalidade socialista, progressista) bloco republicano e a liberdade reforma mente liberal (incluindo conservadores) bloco. As políticas verdes são atende, principalmente, pela reforma social e de espírito de bloco.A economia define um limite para o que as reformas podem ser realizadas potência oscila para frente e para trás entre os blocos - nas democracias.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_sample_reforms.png|thumbnail]]
+
+Divina monarquias absolutas desapareceu em Vic2 dias, e o fascismo tem descido para o cemitério da história desde a 2 Guerra Mundial. No mundo de hoje, nacionalistas sentimentos são atende por partidos populistas - ter uma visão pragmática com relação a reformas - seguir a vontade popular.
+
+A ordem democrática pode quebrar em sectarismo, onde as pessoas começa a votação pela cultura, devido à tensão social ( desemprego e o revanchismo, real ou percebida, discriminação). Quando uma sociedade se torna sectário, as pessoas tendem a se populista/nacionalista como parte da maioria dominante. Isso abre para um autoritário da ditadura - se a sociedade fica sob tensão.
+
+O comunismo tem perdido posição como uma grande solução para um sistema econômico - e em geral é um marginalizados força política.
+
+Sobrevivendo proletarian_dictatorship outros são suprimidos ou adota o socialismo de mercado.
+
+De 1990, data de início da NWO, o islã é a única religião do mundo que significativa entre pops faz uma clara e religiosas reclamação sobre a formação do mundo político. Este é o mod:ed como pos ter muçulmano fé religiosa, o que mais ware teria sido conservador ou populista se tornando traditionalis. Islâmica tradicionalistas, como o democrático defensores dos valores Universais dos direitos humanos, faz uma pretensão universal de como a governança e a política deve ser feito. Estas duas forças estão em curso de colisão.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_sample_ideologies.png]]
+
+<!-- POPS -->
+
+==POPs==
+O mod características detalhadas étnica mapa do mundo. Pops foi atualizado e modificado para refletir 1946 e, em 1992, a demografia e a diversidade étnica. Com o Oriente Médio ter Sunitas, Cristãos e Shiia Árabes como grupos étnicos diferentes culturas. Na África todas as principais culturas são representadas. No novo mundo, a América do norte e América do Sul e Oceania cultura é definida pela corrida.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_ethnic_asia.png]]
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_ethnic_europe.png]]
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_ethnic_latin_america.png]]
+
+<!-- INDUSTRIES AND GOODS -->
+
+==Indústrias e Bens==
+
+Nova Ordem Mundial tem um reformulado sistema de produção. Uma série de matérias-primas foi adicionado. Bem como modernas de bens de consumo. Pop necessidades foi alterada para refletir modernos padrões de consumo. Energia em forma de Óleo e Gás são os principais matérias-primas estratégicas. Províncias foi atualizado para refletir modernos padrões de produção.
+
+Matérias-primas: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_raw_materials.png]]
+
+Bens Industriais: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_industrial_goods.png]]
+
+Bens De Consumo: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_consumer_goods.png]]
+
+Militar (e de Consumo) Mercadorias: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_military_goods.png]]
+
+A imagem abaixo mostra a janela de comércio.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_trade.png]]
+
+<!-- WORLD BANK AND IMF -->
+
+==O Banco mundial e o FMI==
+
+A economia mundial precisa de uma quantidade definida de capital para o volume de negócios. Em baunilha Vic2 dinheiro foi adicionado pela mineração de ouro. Na NWO, o dinheiro é adicionado pelo FMI e o Banco Mundial (BM). BM e FMI países produz "crédito" em suas capitais financeiras (Nova Iorque e Frankfurt.um.m). A Cidade de Londres também produz crédito.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_credit_rgo.png]]
+
+Todos os países podem, por decisão de tornar-se membro do Buttonwoods instituições. Isso dá muito taxas de juro reduzidas.
+
+O FMI/BM / pode definir taxas de juros globais por tipo de governo se eles concordam sobre as políticas. O Banco Mundial pode ser tomado por um país alcançar a #1 posição. Qualquer grande nação pode aspirar a controlar o FMI.
+
+Em jogo de início de 1992, a WB está nas mãos dos EUA e do FMI no lado da Alemanha. Todos os países tem uma possível decisão de aquisição do FMI, quando o governo tem a quantidade de dinheiro necessária e é um grande poder, iniciando uma "Financeira de Ataque".
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_finacial_attack.png]]
+
+Se o FMI é tomado por um não Europeu nação que ele será alterado para o Novo Banco de Desenvolvimento.
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_imf_and_world_bank.png]]
+
+
+'''Sanções'''
+
+Como um Bruttonwoods de crédito, de produção nacional ou de um poder maior que você pode executar a economia de guerra em seus inimigos, por uma "Sanção de Guerra". A fim de gerar uma Sanção casus belli que você precisa para não estar em guerra e que têm relações de inferior a -100 com seu inimigo. Um "Sanções Guerra" não vai resultar em direto confronto militar (qualquer guerra em curso entre os seus países será terminou), mas em vez disso, ele irá remover o destino municípios de acesso para Buttonwoods cheep de crédito, e causar um colapso do mercado de ações.
+
+<!-- TECHNOLOGIES -->
+
+==Tecnologias==
+
+[[https://github.com/simsulla/nwomod/wiki/NWO_industry_technologies.png|none|thumbnail]]
+<div class="tright" style="clear:none">[[https://github.com/simsulla/nwomod/wiki/NWO_commerce_technologies.png|none|thumbnail]]</div>
+O número de tecnologias tem sido aumentado de 5x5x6 para 5x5x10
+
+<!-- MULTIPLAYER -->
+
+==Multiplayer==
+Ver a wiki no github:  https://github.com/simsulla/nwomod/wiki#multiplayer
+
+<!-- SUPPORT -->
+
+==Support==
+
+* [https://forum.paradoxplaza.com/forum/index.php?threads/new-world-order-mod.823674/ Paradoxo Tópico Do Fórum]
+* [https://github.com/simsulla/nwomod/issues Relatório de problemas e bugs ou solicitar functionallity] 
+
+<!-- DEVELOPER -->
+
+==Do desenvolvedor==
+
+O mod código está hospedado no github.
+
+Clone o repositório https://github.com/simsulla/nwomod.git em seu "Victoria 2" diretório de instalação. Você pode usar qualquer cliente git (como o GitHub for Windows).
+
+Agora você vai ter um nwo diretório; C:\...\Victoria 2\nwomod
+
+Copie o nwomdo\NWO.mod fiile para o mod directory
+
+C:\...\Victoria 2\mod\NWO.mod
+
+Editar a NWO.mod no notepad++ (ou qualquer outro editor de texto), de modo que o caminho indicar nwomod na NWO.mod
+
+    path = "nwomod/NWO"
+
+Verifique que o nwomod\AGORA\map\default.mapa
+
+    definitions = "../nwomod/NWO/map/definition.csv"
+
