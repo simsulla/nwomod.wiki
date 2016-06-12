@@ -1,5 +1,7 @@
 * [Home](https://github.com/simsulla/nwomod/wiki)
-* [Português] (https://github.com/simsulla/nwomod/wiki/Portuguese)![Português](https://github.com/simsulla/nwomod/wiki/Portuguese.png)
+* ![中文](https://github.com/simsulla/nwomod/wiki/Chinese.png)[中文] (https://github.com/simsulla/nwomod/wiki/Chinese)
+* ![Español](https://github.com/simsulla/nwomod/wiki/Spanish.png)[Español] (https://github.com/simsulla/nwomod/wiki/Spanish)
+* ![Português](https://github.com/simsulla/nwomod/wiki/Portuguese.png)[Português] (https://github.com/simsulla/nwomod/wiki/Portuguese)
 * [Download](https://github.com/simsulla/nwomod/wiki#Download)
 * [Start Dates](https://github.com/simsulla/nwomod/wiki#Start_Dates)
 * [Military System](https://github.com/simsulla/nwomod/wiki#Military_System)
