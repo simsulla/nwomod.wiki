@@ -42,285 +42,285 @@ NWO是在整个冷战时期的战略游戏和后苏联的秋天我们今天的�
 
 <!-- MILITARY SYSTEM--> 
 
-== Military System ==
+==军事系统==
 
-Military units have been upgraded to reflect modern warfare.
+军事单位已经升级，以反映现代战争。
 
-Army and Naval Units:
+陆军和海军单位：
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_sample_unit_strip.png]]
 
-=== Navy System ===
+===海军的系统===
 
-There is a balance in-between long range heavy ships like carriers, and smaller torpedo ships like submarines, that are cheaper and may inflict massive damage on the large chips. Larger chips needs smaller vessels as screening units to protect them.
+有一个平衡之间的长期范围内的重型船舶等运载体和较小的鱼雷的舰艇就像潜艇，这是更便宜，并可能造成大规模破坏大片。 大片的需要较小的船只作为筛查单位，以保护他们。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_navy_units.png]]
 
-'''Carrier Battle Group''' 
+'''航母战斗群''' 
 
-* 1 carrier 
-* 2 cruiser 
-* 2 destroyer 
-* 2 frigate 
-* 1 submarine 
+* 1 载体
+* 2 巡洋舰
+* 2 驱逐舰
+* 2 护卫舰
+* 1 潜艇
 * 2 transportship
 
-=== Army System ===
+===军队系统===
 
-==== The Battle Field ====
+====战场====
 
-'''Lines'''
+'''线'''
 
-Two armes facing eachpther in Victora 2 are placed in two lines. 1:st line driectly engaging enemy troops. 2:nd line providing support. As your first line troops gets destroued, they are refilled by second line troops.
+两个armes面临eachpther在Victora2放在两条线路。 1：st符合早跟敌人的部队。 2：nd线提供支持。 作为你第一线的部队得到destroued，他们补充由第二线的部队。
 
-'''Width'''
+'''宽'''
 
-Width is the number of regiments that can be placed besides each other. In Vic2 widest possible is 30 regiments. The width is reduced depending on terrain. 
-As illustrated below
+宽的数量团可以放置不管。 在Vic2尽可能广泛的30军团。 宽减少取决于地形。 如下图所示
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_battle.png]]
 
-'''Flanks'''
+'''侧翼'''
 
-A unit engage units immediately in-front of them. If you are unable to fill the full width of the battle field; at the edge of your 1:st line your troops are exposed to flank attack by mobile units. See figure above.
+一个单位参与单位立即在他们面前。 如果你无法填满全宽度的战场；在边缘1：st行你的部队暴露于侧的攻击，通过移动单位。 看到图上。
 
-==== Battle Abilities ====
+====战斗的能力====
 
-In core Victoria 2 army units have the principal properties
-# Attack/defence
-# Range - ability as 2:nd line regiment engage the enemy.
-# Mobility - ability to flank attack exposed enemy flank troops.
+在核心维多利亚2的军队单位的主要性质
 
-==== Army Units ====
-There are two principal types of units. Support units (air and artillery) that are second line, weak in defense but with firepower and range being able to engage the enemy protected in the second line. And first line troops with better defense. 
+# 攻击/防御
+# 范围-能力为2：nd行团的参与敌人。
+# 行动的能力，侧袭击暴露的敌人的侧面部队。
+
+====军队单位====
+有两种主要类型的单位。 支助单位(空和火炮)，是第二行，弱国防，但与火力和范围能够从事敌人的保护在第二行。 和第一线的部队有更好的防御。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_army_units.png]]
 
-You needs to keep reserves to fill your first line as troops get depleted in battle. The number of units engaged in a battle depends on the battle width. In a wide battle a total of 60 regiments(12 div) may be engaged at one time. If the battlefield is wide, and you do not have enough troops to cover the full front-line, you risk exposing second line troops to first line attack, and also opens flanking maneuver by your enemy. Motorized units have the ability to attack multiple facing tiles. As the game progresses units with bth defence and mobility becomes available. 
+有两种主要类型的单位。 支助单位(空和火炮)，是第二行，弱国防，但与火力和范围能够从事敌人的保护在第二行。 和第一线的部队有更好的防御。
 
-==== Divisions ====
-A Division is a balanced group of 5 regiments with regards to attack/defence, range and mobility;
+==== 司 ====
+一个部门是一个平衡的组5团关于攻击/防、范围和流动性；
 
-'''Division''' 
-* 4 regiments = regiments tank 50% / mech 50% 
-* 1 artillery regiment
+'''司''' 
+* 4 团=团箱的50%/机械50%
+* 1 炮兵团
 
-'''Aviation Division''' 
-* 4 regiments 
-* 1 motorized_infantry regiment 
+'''航空司''' 
+* 4 团 
+* 1 motorized_infantry 团 
 
-An Army expected to fight narrow battles need only be 4 div larg. An Army expected to fight wide battles needs to be 12 div large.
+军队预计要争取狭窄的战斗仅需要4div。的。 军队预计要争取广泛的战斗需要12div大。
 
-=== The Atomic Bomb ===
+===原子弹===
 
-In NWO being a “nuclear power” means having the full deterrent capability.
+在荷兰科学研究组织是一个"核能"是指具有充分的威慑能力。
 
-Becoming a nuclear power is a process in several steps.
+成为核电是一个进程在几个步骤。
 
-Country has tech knowledge to make the bomb. Tech: cold war Country has the invention atomic bomb. Invention: the atomic bomb Once you have the invention, you may either join the non_proliferation_treaty (signed 1968), or reject it. Secondary and GP ai countries may reject the non_proliferation_treaty, depending in jingoism support in the nation. Non allied GP’s will reject it. If you rejected the non proliferation treaty, you may by decision start to develop the bomb if you are at least a secondary power. country modifier: and flag develop_atomic_bomb. It takes c.15 years to develop it. Once you have developed the bomb, you may by decision make it: Country modifier: has_the_atomic_bomb If you become a GP, you may decide to become a nuclear_power.
+国家拥有技术知识来做炸弹。 技术：冷战的国家具有发明的的原子弹。 明：原子弹一旦你们发明的，你可以加入non_proliferation_treaty(1968年签署)，或者拒绝它。 二级和GP ai国家可以拒绝non_proliferation_treaty，取决于沙文主义支助的国家。 不结盟GP的将拒绝。 如果你拒绝不扩散条约》，可能通过的决定开始开发炸弹如果你至少一个二级权力。 国家调节剂:和标志develop_atomic_bomb的。 它需要c。15年来发展。一旦你已经开发了这炸弹，可能通过决定的作出：国家调节剂:has_the_atomic_bomb如果你变得全科医生，你可以决定要成为一个nuclear_power的。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_nukes.png]]
 
-'''Real world 1992'''
+'''现实世界1992年'''
 
-Nuclear Powers - with mutual destruction capability, the nuclear triad - Country modifier: nuclear_power * US * Russia * China * France * UK
+核大国与相互毁灭的能力，核三国调节剂:nuclear_power**俄罗斯中国**法国*英国
 
-Atomic bomb nations - Country modifier: has_the_atomic_bomb * India * Israel * (South Africa)
+原子弹爆炸的联合国调节剂:has_the_atomic_bomb*印度*以色列*(南非)
 
-'''Real world 1946'''
+'''现实世界1946年'''
 
-Atomic bomb nations - Country modifier: has_the_atomic_bomb * US
+原子弹爆炸的联合国调节剂:has_the_atomic_bomb*我们
 
-'''Effects of having the Atomic bomb''' ''has_the_atomic_bomb:'' If you are at war with a neighboring country and more then a percentage of your provinces is occupied you may use the bomb. This is an reoccurring event that will cause critical disarray among your enemies troops.
+'''效果的具有原子弹''' ''has_the_atomic_bomb:'' 如果你是在战争与邻近国家和更多的然后一定比例的省份是占有你可以使用的炸弹。 这是一再发生的事件，将会造成严重混乱之中你的敌人的部队。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_has_the_atomic_bomb.png]]
 
-''nuclear_power:'' If you are at war with any nation and more then a percentage of your provinces is occupied you may force status quo peace with all countries you are at war with. In case of US, China and Russia, this protection will extend to any allied nation (i.e. member of NATO, ANZUS, Warsaw Pact…).
+''nuclear_power:''  如果你是在战争中与任何国家的和更多的然后一定比例的省份是被占领的你能力的现状与所有国家和平相处你是在战争。 在美国，中国和俄罗斯的，这种保护将会延长任结盟的国家(即北约成员，澳新美时，华沙条约等)。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_nuclear_peace.png]]
 
-=== Military Alliances ===
+===军事联盟===
 
-There are two types of military pacts in NWO.
+有两种类型的军事协定在荷兰科学研究组织的。
 
-Defense union: which is part of the trade block globalization, without direct military consequence. The capital province gets the modifier: defence_union
+防御的联盟：其一部分的贸易全球化，而没有直接的军事后果。 首都的省份取得的调节剂:defence_union
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_defence_union.png]]
 
-Military Alliance: Military Alliances are in most cases continent bound - listed below. In order to be part of an alliance you need to be a GP or in a sphere of interest of a GP. A sphere member joining an alliance is by decision. A GP forming, joining or leaving an alliance is by event.
+军事联盟军事联盟在大多数情况下非洲大陆开列如下。 为了应联盟的一部分，你需要一个全科医生或一领域感兴趣的一个GP。 一领域的会员加入联盟通过的决定。 GP形成，加入或离开一个联盟是由的事件。
 
-'''Military Alliances:'''
+'''军事联盟：'''
 
-* NATO: Europe+Canada+US (democratic)
-* Inter-American Treaty of Reciprocal Assistance: North,South America+US (democratic)
-* Warsaw Pact: Europe+Soviet (proletarian dictatorship)
-* CSTO: Russia+non GP neighbors (any, not proletarian dictatorship)
-* ANZUS: Oceania+US (democratic)
-* SCO: Asia+Russia+China (any)
+* 北约：欧洲+加拿大+美国(民主)
+* 美洲国家间互助条约》：北、南美洲+美国(民主)
+* 华沙条约组织：欧洲+苏联(无产阶级专政)
+* 集体安全条约组织：俄罗斯+不GP邻国(任，不无产阶级专政)
+* 澳新美:大洋洲+美国(民主)
+* 上海合作组织：亚洲+俄罗斯+中国(任何)
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_alliances_nato.png]]
 
-The military protection of an alliance is the generic protection of being in a sphere. Or in case of two GP’s by the direct alliance formed, by event.
+军队保护的一个联盟是一般性保护的一个领域。 或者在情况下的两个GP是通过直接的联盟形成的，由事件。
 
-=== Casus Belli ===
+=== 交战理由 ===
 
-There are several nation that has static border conflicts of minor territories. These tensions leads to a permanent state of potential military confrontation. The decision International Court of Justice removes the casus belli and facilitates better neighborly relations.
+有几个国家，有静态的边界冲突的小领土。 这些紧张关系导致一个永久性状态的潜在的军事对抗。 决定国际法院的公正中删除的交战理由，并促进更好的睦邻关系。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_international_court_of_justice.png]]
 
 <!-- DECOLONIALIZATION--> 
 
-== Decolonization ==
+== 非殖民化 ==
 
-There are two The Decolonization chain sets:
+有两个非殖民化链集：
 
-'''Static chain'''
+'''静态链'''
 
-Individual country event following real history pathway of devolution.
+个别国家以下事件的真实历史的途径传递。
 
-'''Dynamic chain'''
+'''动态链'''
 
-This Decolonization chain of events starts with a general discontent by non primary/accepted cultures - similar to vanilla Victoria 2 nationalist movement chain, only that in NWO that chain has been extended to include colonial provinces and vassal nations - where being colonial significantly strengthens the decolonization drive. 
-Consciousness and militancy makes colonial or other non-core provinces more likely to demand autonomy
-* Demand Autonomy
-The colonial authorities can then either deny or promise autonomy. If autonomy was promised the issue will come up again, when subjects demand fulfillment of that promise. 
-* Separatists demands freedom
+这种非殖民化链的事件开始与一般的不满通过非主/接受的文化类似于香草的维多利亚2的民族主义运动的链条，只有在荷兰科学研究组织这一链条已经扩展到包括殖民地的省份及附庸国家--那里正在殖民地显着加强了非殖民化的驱动。 意识，战斗，使得殖民主义或其他非核心省的多个可能会要求的自主权
+* 要求自治
+
+殖民当局可以那么无论拒绝或承诺的自主权。 如果自治承诺的问题将再次出现，当科目的要求履行这一承诺。
+* 分离主义分子的要求的自由
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_decolonization_promises.png]]
 
-As colonial master you may now, step back on your promise, or for fill it giving the colonial nation independence. 
-If the province is colonial and has been denied independence, the discontent will turn into colonial unrest. 
-* Colonial unrest in province..
-Once again you will be given the option to make promises or just out right deny the demands. The colonial unrest spread to neighboring provinces as well - including provinces of other nations. Unless you for fill the promises, it will eventual turn into colonial unrest with dire economic consequences. 
-Now only military confrontation remains - and the subjects will revolt! When a colonial_unrest is controlled by Rebels, you may once again enter into negotiations - for self-rule. If you opt for self rule the country will be released as a vassal in your realm.
+作为殖民地的主人，你可以现在的步骤回到你的承诺，或者为了填补它给予殖民地国家独立。 如果该省是殖民地，并被剥夺独立性，不满情绪将会变成殖民地的动荡。
+
+* 殖民地动荡的省份..
+
+再一次你可以选择做出的承诺，或者只是出正确的否认的需求。 殖民动乱蔓延到邻近各省以及包括各省的其他国家。 除非你用于填写的承诺，它将最终变成殖民地的动荡带来严重的经济后果。 现在唯一的军事对抗仍然存和科目将反抗的！ 当colonial_unrest的控制是通过反叛分子，你可能再次进入谈判-为自治。 如果你选择自我治理国家将被释放的附庸，在您的领域。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_decolonization_independance.png]]
 
-'''Debt extortion'''
+'''债务的敲诈勒索'''
 
-If a colonial power (UK, Holland, France and Belgium) gets to the point of loosing some control to rebels, the US will get involved. The US has large WW2 direct and indirect debt demands on those nations, and is given the decision to demand immediate repayment. If the colonial nation can't cough up 1 mil gold, they will go bankrupt. Once in bankruptcy any colonial province with colonial_unrest lost to Rebels will force you to release them. 
+如果一个殖民国家(英国、荷兰、法国和比利时)获取点失去一些控制为反叛分子，我们会得到涉及。 美国已经大WW2直接和间接的债务的要求在那些国家，被赋予决定要求立即偿还。 如果殖民地国家不能咳嗽了1英里的黄金，他们就会破产。 一旦破产的任何殖民地的省colonial_unrest失去叛乱分子将武力，你将他们释放。
 
-As a colonial power you can counter this by paying of the debt forhand.
+作为一个殖民地的权力，你可以对付这种通过支付的债务forhand的。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_decolonization_war_debt.png]]
 
 <!-- FALL OF EASTERN BLOC--> 
 
-== Dissolution of the Eastern Bloc ==
+== 溶解的东欧集团 ==
 
-There are three mechanism for ending the eastern block:
-# Soviet goes bankrupt
-# Weakening the Eastern bloc by the Soviet communist regimes falling and the Soviet losing in confrontation with the west. Measured by the counter: soviet_control_cee
-# Militancy 8+
+有三个机构为结束东部块：
 
-Several events will make the soviet block weaker. Eventually it may collapse due to internal weakness. Events that might weaken the Soviet union are:
-* Any communist county leaves the eastern block (any county becoming communist strengths it).
-* Soviet fails to establish communist regimes in Greece and Italy in the aftermath of WW2.
-* Germany is divided.\n- Soviet/East Germany fails to gain control over Berlin in the Berlin Crisis
-* Yugoslavia, Czechoslovakia and Hungary manages to break out of Soviet sphere of vassals in the Stalin-Tiot split, Prague Spring / Hungarian Revolution
-* Soviet fails in asserting there position in the Cuban missile crisis.
-* South Korea remains free.
-* Soviet is unable to crush the Solidarity moment in Poland.
+# 苏联的破产
+# 削弱的东欧集团通过苏联的共产主义制度下降和失去苏联在与西方对抗的。 通过测量计数器：soviet_control_cee
+# 战斗8+
 
-The decision Dissolution of the Eastern Bloc displays the current level of soviet_control_cee:
+一些事件会使苏联的框弱。 它最终可能崩溃，由于内部的弱点。 事件，可能会削弱苏维埃联盟是：
+
+* 任何共叶县的东方块(任何县成为共产主义的长处)。
+* 苏联失败，建立共产主义政权在希腊和意大利之后WW2的。
+* 德国被分割。\n-苏联/东德的失败，对其进行控制柏林在柏林危机
+* 南斯拉夫、捷克斯洛伐克和匈牙利管理的脱离苏联的领域的附庸在斯大林Tiot分裂，布拉格之春/匈牙利革命
+* 苏联失败在维护有的位置在古巴导弹危机。
+* 韩国仍然是免费的。
+* 苏联是无法粉碎团结的时刻，在波兰。
+
+决定解散的东欧集团显示目前的水平soviet_control_cee:
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc.png]]
 
-'''These are the events for the Fall of the USSR'''
+'''这些活动对于落的苏联'''
 
-Losing soviet_control_cee results in the event: "Structural Weaknesses of the Eastern Bloc".
-Which triggers the appointment of Mikhail Gorbachev. 
+失去soviet_control_cee结果的活动："结构性弱点的东欧集团的"。 而触发的任命米哈伊尔*戈尔巴乔夫。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc_perestroika.png]]
 
-Also the USSR going bankrupt will trigger the appointment of Mikhail Gorbachev. Gorbachev leads to increasing millitancy which eventually triggers "Regime bends under dissent". Also High militancy of other reasons will results in the event: "Regime bends under dissent"
+还是苏联的破产都会触发任命米哈伊尔*戈尔巴乔夫。 戈尔巴乔夫导致增加millitancy最终会触发"机制弯下的不同意见"的。 也高战斗的其他原因结果将在活动："制度弯下的不同意见"
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc_structural_weaknesses.png]]
 
-The "Regime bends under dissent" will set the flag autumn_of_nations, that sets in motion the democratization in eastern europe, and eventual dissolution of USSR. As USSR you may try and stem this development by supporting the "August Coup".
+"制度弯下的不同意见"，将设置标志autumn_of_nations，设定在运动民主化在东欧，并最终解散苏联。 作为苏联你可以尝试阻止这种发展通过支持"八月的政变"的。
 
-The Fall of USSR is finalized with the Belavezha Accords.
+秋天是苏联最后确定与Belavezha协定》。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_dissolution_of_the_eastern_bloc_free.png]]
 
 <!-- GLOBALIZATION --> 
 
-== Globalization ==
+== 全球化 ==
 
-Globalization is the process in a new democratic globalized world of diminish of the (culture based) national state. Whereupon countries gives ups their sovereignty in a series of steps - listed below, ending up as part of a superstate. The pathway to a union starts with the ambition to join a trade community. Once you are part of the trade block, integration continues, towards the ultimate goal of a union.
+全球化的过程是在一个新的民主全球化的世界的减少(文化)的国家状态。 于是国家给予ups其主权中的一系列步骤-下面列出的，结束了作为部分的一个超级大国的。 通往一个联盟开始的雄心，参加一个贸易社区。 一旦你们部分的贸易、一体化的继续，朝最终目标的联盟。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_trade_block_super_states.png|trade_block_super_states]]
 
-=== An Open Market ===
+===一个开放的市场===
 
-A sovereign non aligned nation starts by having an ambition to enter a into a mutually beneficial trade relation with a economically and for most politic ideological close democratic nations in a potential trade block. This is an election events where parts of the liberal political establishment express this free trade vision. [trade_block_ambition]
+一个主权的不结盟国家开始通过具有雄心，以输入进一个互惠互利的贸易关系与经济和大部分政治意识形态的接近民主国家在一个潜在的贸易块。 这是选举活动部分的自由建立政治表达自由贸易的愿景。 [trade_block_ambition]
 
-A nation with such trade_block_ambition may then decide to realize this ambition to join a specific trade block, by initiating negotiations for a closer cooperation with potential partners. [xxx_ambition].  
+一个国家有这样的trade_block_ambition然后可以决定实现这一目标加入一个具体的贸易块，通过发起的谈判进行更密切的合作，与潜在的合作伙伴。 [xxx_ambition].
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_free_trade.png|trade_block_ambition]]
 
-You can find out the prerequisites for various steps by placing the pointer on the question singe of each decision
+你可以找到的先决条件的各种步骤通过把指针对问题单的每个决定
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_trade_block_prerequisites.png|trade_block_prerequisites]]
 
-=== Decisions ===
-Once you have an an open market and ambition to form a trade block you may embark on aching the prerequisites for strengthening the union. 
-Time till next ambitious plan may be proposed in the pathway to a union depends on level of technology and reforms. 
+=== 决定 ===
 
-These are the decisions that may be taken:
+一旦你有一个开放的市场和野心以形成一个贸易块你可以踏上痛苦的先决条件，加强联盟。 时间到下一个雄心勃勃的计划中可能提出的途径一个工会取决于技术水平和改革。
 
-# Single Market
-# Currency Union
-# Political pact	
-# Defense pact
+这些决定可以采取的：
 
-Possible decisions and prerequisites are visible in the decisions tab.
+# 单一市场
+# 货币联盟
+# 政治协定
+# 防御协定
+
+可能作出的决定和先决条件是可见的，在决定选项。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_european_union.png|decisions form a union]]
 
-What level different nations has reached in the pathway to the union is visible in the diplomacy window, and as modifiers visible in the capital province of the nation.
+什么水平不同的国家已达到在途径向联盟可以在外交窗口，作为调节剂可见，在首都的省份的国家。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_european_union_where_are_others.png|progress to form a union]]
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_european_union_member.png|part of a union]]
 
-=== Key decisions ===
-* Currency Union, the country modifier xxx_currency_union, the chairmanship at the introduction of the Currency Union will in effect hold a permanent chairmanship - by the localisation of the central bank in the country's financial capital. Even thou on the surface the chairmanship is circulated among the members. 
-* Political pact, with the political pact all nations gets the union tag as core.
-* The defense pact is the last step 
+=== 关键的决定 ===
 
-Some superstates requires a democratic government, some allows for authoritarian rule.
+* 货币联盟、全国改良剂xxx_currency_union，主席在介绍货币联盟将于效果持有永久主持通过本地化的中央银行在该国的金融资本。 即使你的表面上的主持是分发给各成员。
+* 政治协定，政治协定》的所有联合国得到欧盟标作为核心。
+* 防御条约》是最后的步骤
+
+一些superstates需要一个民主政府，某些允许极权统治。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_trade_block_super_states_prerequisites.png|trade_block_super_states_prerequisites]]
 
 <!-- POLITICS --> 
 
-== Politics ==
+== 政治 ==
 
-Vic2 politics revolves around two big desires among pops - the desire for security (social reforms - catered for primarily by socialists) and the desire for freedom (political reform - catered for by liberals), the industrialization and change of population structures drives the pop opinion in a reform direction. Rural populations (framers and aristocrats) in general tend do resist change (catered for by reactionaries, and to some extent conservatives). In the beginning of the game Conservative forces rules and the principal action is to resist or delay reform. If reformed are not preformed dictatorial extreme movements (like communists, fascists or anarchists) will push through the agenda.  
+Vic2政围绕着两个大的欲望之中的持久性有机污染物的愿望对安全性(社会改革照顾主要是通过社会主义工人党)和对自由的渴望(政治改革满足通过自由党)，该工业化和改变的人口结构驱动该流行的意见在改革方向。 农村人口(制定者和贵族)的一般倾向于做抵制变革(照顾的反动派，并且在某种程度上保守党). 在游戏开始时，保守力量的规则和主要行动是抵制或推迟改革。如果改革不是预制独裁的极端运动(喜欢共产党人，法西斯主义者或无政府主义者)将推动通过议程。
 
-These underlying desires among pops continue in the modern age of NWO. But the political response has matured, from resistance to a modern political pragmatism. The social-liberal progressive agenda now holds power - and adopts to opinion swings with regards to reform desire and pendulum in-between the desire for security and freedom. Politics is now formed by the balance in-between the social reform minded (socialist, progressive) republican block and freedom reform minded liberal (including conservatives) block. Green policies are caters for primarily by the  social reform minded block. The economy sets a cap on what reforms can be performed - power swings forth and back in-between the blocks - in democracies. 
+这些基本愿望之间的持久污染物，继续在现代社会的荷兰科学研究组织的。 但是，政治反应已经成熟，从阻为一个现代化的政治实用主义。 社会自由主义的渐进的议程现在拥有权力和采取意见的波动与关于改革的愿望和摆在的愿望之间为安全和自由。 政治是现在形成的平衡之间的社会改革(社会主义、进步)的共和党块和自由改革思想的自由(包括保守派)块。 绿色的政策是迎合主要是通过社会改革块。经济设置一个上限是什么改革可以进行功率波动来回在块之间在民主国家。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_sample_reforms.png|thumbnail]]
 
-Divine absolute monarchies disappeared in Vic2 days, and fascism has descended in to the graveyard of history since World War 2. 
-In todays world, nationalists sentiments are caters for by populist parties - having a pragmatic view with regards to reforms - following the popular will.
+神圣的绝对君主制国家消失在Vic2天，而法西斯主义已经降临到坟墓的历史，因为世界大战2. 在今天的世界上，民族主义情绪可供通过的民粹党具有务实的看关于改革--以下的流行。
 
-The democratic order may break down in sectarianism, where people starts voting by culture due to societal strain ( unemployment and revanchism, perceived or real discrimination). When a society becomes sectarian people tend to become populist/nationalist as part of the dominant majority. This opens up for an authoritarian dictatorship - if the society gets under stress. 
+民主秩序可以打破在宗派主义，那里的人们开始投票通过的文化由于社会的应变(失业率和复仇主义，认为或实际歧视的)。 当一个社会变得教派的人往往成为民粹民族主义的一部分作为占主导地位的大多数。 此开辟了一个专制独裁-如果社会得到的压力之下。
 
-Communism has lost it position as a major solution for an economic system - and overall is a marginalized political force. 
+共产主义已经失去了它的位置作为一个主要的解决方案的一个经济系统和总是被边缘化的政治力量。
 
-Surviving proletarian_dictatorship other are abolished or adopts market socialism. 
+幸存proletarian_dictatorship其他被废除，或采用市场社会主义。
 
-
-1990, start date of NWO, islam is the sole world religion they significant following among pops makes a clear and religious based claim on formation of political world. This is mod:ed as pos having muslim religious faith, what else ware would have been conservative or populist becoming traditionalis. Islamic traditionalists, just like the democratic proponents of Universal values of human rights, makes a universal claim for how governance and politics should be done. These two forces are on collision course.
+1990年，开始日期的荷兰科学研究组织、伊斯兰教是唯一的世界宗教他们明显的下列之间的持久污染物使得一个清晰和宗教的基础上形成的政治世界。 这是国防部：为pos具有穆斯林宗教信仰，还有什么具会有保守派或民粹主义成为traditionalis的。 伊斯兰传统，就像民主主义支持者的普遍的人权价值观，使得一个普遍的要求对于如何治理和政治，应该这样做。 这两种力量是在碰撞过程。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_sample_ideologies.png]]
 
 <!-- POPS -->
 
 ==POPs==
-The mod features detailed ethnic map of the world. Pops has been updated and modified to reflect 1946 and 1992 demographics and ethnic diversity. With the Middle East having Sunni, Christian and Shiia Arabs as different ethnic groups cultures. In Africa all major cultures are represented. In the new world north America and South America and Oceania culture is defined by race.
+国防部提供详细的民族的世界地图。 弹已经更新和修改，以反映1946年和1992年的人口统计和族裔的多样性。 与中东具有的逊尼派、基督教和Shiia阿拉伯人作为不同的族裔群体的文化。 在非洲所有主要文化的代表。 在新的世界，北美洲和南美洲和大洋洲文化的定义是种族。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_ethnic_asia.png]]
 
@@ -330,88 +330,87 @@ The mod features detailed ethnic map of the world. Pops has been updated and mod
 
 <!-- INDUSTRIES AND GOODS -->
 
-==Industries and Goods==
+==工业和商品==
 
-New World Order has a reworked production system. A number of raw materials has been added. As well as modern consumer goods. Pop needs has been changed to reflect modern consumption patterns. Energy in form of Oil and Gas now are key strategic commodities. Provinces has been updated to reflect modern production patterns. 
+新的世界秩序有一个经过改进生产系统。 一些原材料已经增加。 以及现代化的消费品。 Pop的需要已经改变，以反映现代化的消费模式。 能量形式的石油和天然气的现在是关键的战略商品。 省份已经更新，以反映现代生产模式。
 
-Raw materials: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_raw_materials.png]]
+原始材料： [[https://github.com/simsulla/nwomod/wiki/NWO_sample_raw_materials.png]]
 
-Industrial Goods: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_industrial_goods.png]]
+工业商品： [[https://github.com/simsulla/nwomod/wiki/NWO_sample_industrial_goods.png]]
 
-Consumer Goods: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_consumer_goods.png]]
+消费品： [[https://github.com/simsulla/nwomod/wiki/NWO_sample_consumer_goods.png]]
 
-Military (and Consumer) Goods: [[https://github.com/simsulla/nwomod/wiki/NWO_sample_military_goods.png]]
+军事(和消费者的)商品： [[https://github.com/simsulla/nwomod/wiki/NWO_sample_military_goods.png]]
 
-The picture below displays the trade window. 
+下面的图片显示的贸易窗口。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_trade.png]]
 
 <!-- WORLD BANK AND IMF -->
 
-==World Bank and the IMF==
+==世界银行和国际货币基金组织（IMF）==
 
-The world economy needs a set amount of capital for turnover. In vanilla Vic2 money was added by gold mining. In NWO money is added by the IMF and the World Bank (WB). WB and IMF countries produces "credit" in their financial capitals (New York and Frankfurt.a.m). The City of London also produces credit. 
+世界经济需要一定数量的资金用于营业额。 在香草Vic2钱被加入金矿开采。 在NWO钱是通过加入国际货币基金组织和世界银行(WB)。 世界银行和国际货币基金组织国家产生了"信贷"，在他们的金融中心(纽约和法兰克福。a.m)。 伦敦市也产生信贷。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_credit_rgo.png]]
 
-All countries may by decision become member of the Buttonwoods institutions. This gives much reduced interest rates. 
+所有国家可以通过决定成为成员的Buttonwoods机构。 这给很多，减少利率。
 
-The IMF/WB may set global interest rates per government type if they agree on the policies. The World Bank may be taken over by a country achieving #1 rank. Any great nation may aspire to control the IMF.
+货币基金组织/世界银行可以设定全球利率每政府类型，如果他们同意该政策。 世界银行可采取由一个国家实现#1的排名。 任何伟大的国家可能希望控制国际货币基金组织。
 
-At game start 1992 WB is in the hands of the US, and IMF in the hand of Germany.  
-All countries has a possible decision to takeover the IMF when government has required amount of money and is a great power, by initiating a "Financial Attack".
+在游戏开始1992年世界银行手中的我们，和国际货币基金组织手中的德国。 所有国家有可能决定要接管的货币基金组织时，政府已要求数额的金钱，是一个伟大的权力，通过发起一个"财务攻击"。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_finacial_attack.png]]
 
-If the IMF is taken over by a non European nation it will be renamed the New Development Bank.
+如果货币基金组织是一个非欧洲国家，它将被更名为新的开发银行。
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_imf_and_world_bank.png]]
 
 
-'''Sanctions'''
+'''制裁'''
 
-As a Bruttonwoods credit production nation or greater power you may perform economic warfare on your enemies, by a "Sanction War". 
-In order to generate as a Sanction casus belli you need to not be at war and have relations of less than '''-100''' with your foe. A "Sanctions War" will not result in direct military confrontation (any ongoing war between your countries will be ended), but instead it will remove the target counties access to Buttonwoods cheep credit, and cause a stock market crash. 
+作为一个Bruttonwoods信用生产的国家或者更大的权力可能执行经济战的对你的敌人，通过"制裁的战争"。 为了产生作为制裁交战理由需要不会在战争和有关的不到 -100 与你的敌人。 "制裁的战争"不会导致直接的军事对抗的(任何正在进行的战争之间的国家将结束)，但是它将消除目标县的访问Buttonwoods吱信贷，因为一个股票市场崩溃。
 
 <!-- TECHNOLOGIES -->
 
-==Technologies==
+==技术==
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_industry_technologies.png|none|thumbnail]]
 <div class="tright" style="clear:none">[[https://github.com/simsulla/nwomod/wiki/NWO_commerce_technologies.png|none|thumbnail]]</div>
-The number of technologies has been increased from 5x5x6 to  5x5x10
+
+这些技术已增加从5x5x6到5x5x10
 
 <!-- MULTIPLAYER -->
 
-==Multiplayer==
-See the github wiki: https://github.com/simsulla/nwomod/wiki#multiplayer
+==多人==
+见。 wiki: https://github.com/simsulla/nwomod/wiki#multiplayer
 
 <!-- SUPPORT -->
 
-==Support==
+==持==
 
-* [https://forum.paradoxplaza.com/forum/index.php?threads/new-world-order-mod.823674/ Paradox Forum Thread]
-* [https://github.com/simsulla/nwomod/issues Report issues and bugs or request functionallity] 
+* [https://forum.paradoxplaza.com/forum/index.php?threads/new-world-order-mod.823674/ 矛盾的论坛线]
+* [https://github.com/simsulla/nwomod/issues 报告的问题和错误或请求functionallity] 
 
 <!-- DEVELOPER -->
 
-==Developer==
+==开发商==
 
-The mod code is hosted at github.
+国防部的代码是主办在审查中。
 
-Clone the repository https://github.com/simsulla/nwomod.git in your "Victoria 2" installation directory. You may use any git client (like GitHub for Windows).
+克隆的仓库 https://github.com/simsulla/nwomod.git 在你的"维多利亚2"的安装目录。 你可以使用的任何长(如审查用于Windows)。
 
-You will now have a nwo directory; C:\...\Victoria 2\nwomod
+现在你将拥有一个荷兰科学研究组织目录；C:\...\Victoria 2\nwomod
 
-Copy the nwomdo\NWO.mod fiile to the mod directory
+复制nwomdo\NWO的。国防部fiile国防部目录
 
-C:\...\Victoria 2\mod\NWO.mod
+C:\...\Victoria 2\国防部\NWO的。国防部
 
-Edit the NWO.mod in notepad++ (or some other text editor) so that the path indicate nwomod in NWO.mod
+编辑NWO的。国防部在记事本++(或一些其他文字编辑)，这样的路径表示nwomod在荷兰科学研究组织的。国防部
 
     path = "nwomod/NWO"
 
-Check that the nwomod\NWO\map\default.map has 
+检查nwomod\NWO\地图\默认。地图上有
 
     definitions = "../nwomod/NWO/map/definition.csv"
 
