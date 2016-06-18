@@ -3,38 +3,38 @@
 [[https://github.com/simsulla/nwomod/wiki/NWO_logo_forum.png|NWO New World Order mod for Victoria 2 1946-2092]]
 
 ==Descargar==
-'''Nuevo Orden Mundial - 1946, 1992:''': 
+'''New World Order - 1946, 1992:''': 
 
-[http://simsulla.org/index.html#download NWO nuevo orden mundial ]
+[http://simsulla.org/index.html#download NWO New World Order ]
 
-Requisitos previos: Victoria 2 Corazón de la Oscuridad 3.03 o 3.04
+Requisitos: Victoria 2 Heart of Darkness 3.03 o 3.04
 
-==¿Cuál es el mod Nuevo Orden Mundial?==
+==¿Qué es el mod, New World Order?==
 
-NOW es un mod Victoria 2 (Corazón de la Oscuridad) para el juego de estrategia de juego durante todo el período de la Guerra Fría y la caída posterior Soviética nuevo orden mundial de nuestros días. Los esfuerza mod para modelar de forma realista el mundo en que vivimos y las fuerzas que lo componen.
+NWO es un mod Victoria 2 (Heart of Darkness) para jugar de estrategia durante todo el período entre la Guerra Fría y la caída de la Unión Soviética, y sin embargo al nuevo orden mundial de nuestros días. El mod intenta modelar de forma realista el mundo en que vivimos y las fuerzas que lo forman.
 
-Las principales fuerzas que configuran la historia en el período que se extiende desde 1946 hasta 2092.
+Las principales fuerzas que forman la historia en el período que se extiende desde 1946 hasta 2092.
 
-* Descolonización - Devolución: Fin del colonialismo y la ruptura o nación estados sobre la base de las comunidades étnicas
+* Descolonización - Devolución: El fin del colonialismo y la ruptura de los estados-naciones sobre la base de las comunidades étnicas
 * La globalización: Organización Internacional potencialmente la formación de los estados súper unitarios como los sindicatos europeos.
-* POP es poder, el aumento de Naciones del Asia vs colapso demográfico poblada inicialmente Europa y Japón.
+* Población es poder, el aumento de las naciones del Asia vs. el colapso demográfico inicialmente en Europa y Japón.
 
-== Fechas de inicio ==
+== Fechas del inicio ==
 
-El juego de características mod juego de 1946 a 2092. Hay para iniciar las fechas de 1946 y 1992.
+El mod incluye juego de 1946 hasta 2092. Hay fechas de inicio de 1946 y 1992.
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_evw.png]]
 
-===Medio vs West Fecha de Inicio 1946===
+===East vs. West Fecha de Inicio 1946===
 
-Reproducción de la Guerra Fría y la descolonización. Alemania se divide entre las naciones vencedoras de la Primera Guerra Mundial 2, los Estados Unidos a la Unión Soviética el Reino Unido y Francia. En el sur de Europa en una lucha de poder entre los columnistas y los gobiernos se está librando. Italia es el equilibrio entre el comunismo y el occidental desde Democrática del gobierno. En Grecia, una guerra civil se está librando con los comunistas en el control del norte y del gobierno en el sur. La Europa del Este está bajo el control de Stalin y la Unión Soviética. En Asia Irán está luchando por recuperar el control de la parte norte de la comarca. China está envuelto en la guerra civil china entre el KMT y los comunistas nacionalistas. Manchuria está ocupada por la Unión Soviética y Corea se divide entre los Estados Unidos y los rusos. Japón está bajo el dominio estadounidense. El Vietminh se ha rebelado contra sus amos coloniales franceses. Y en el sudeste asiático los holandeses están luchando para mantener el control sobre su imperio. Los británicos todavía gobiernan allí reino colonial, pero la independencia de la India es de alrededor de la esquina. Además de África al sur del continente africano a continuación, todavía está en el dominio colonial. La mayoría de las Américas se encuentran en la esfera de infuencia de EE.UU., así como gran parte de Europa y Oriente Medio. En Asia Central y Europa del Este los soviéticos a dominar. En milions Europa o de las personas que están en movimiento los alemanes están siendo expulsados ​​de allí tierras ancestrales en el Este y polacos, ucranianos, bielorrusos se intercambian a través de las nuevas fronteras de la posguerra. En Palestina los judíos sionistas están trabajando para establecer un estado judío. Este es el siglo americano.
+Reproducción de la Guerra Fría y la descolonización. Alemania se divide entre las naciones vencedores de la Segunda Guerra Mundial, los Estados Unidos, la Unión Soviética, el Reino Unido y Francia. Al sur de Europa es una lucha de poder entre los comunistas y los gobiernos se son liberados. Italia está equilibrando entre el comunismo y la democracia liberal. En Grecia, una guerra civil está estallando entre los comunistas en el norte y el gobierno parlamentario al sur. Europa Oriental está bajo del control Soviético. En Asia, Irán está luchando por recuperar el control de la parte norte del país. China está envuelto en la Guerra Civil China entre los nacionalistas del Kuomintang y los comunistas del PCCh. Manchuria está ocupada por la Unión Soviética y Corea se divide entre los Estados Unidos y los rusos. Japón está bajo de la dominación estadounidense. El Vietminh se ha rebelado contra sus amos coloniales franceses. Y en el Sudeste Asiático los holandeses están luchando para mantener el control sobre su imperio. Los británicos todavía gobiernan sus posesiones coloniales, pero la independencia de la India se está acercando rápidamente. Además de Sudáfrica, el continente africano todavía está bajo del dominio colonial. La mayoría de las Américas se encuentran en la esfera de infuencia de EE.UU, así como un gran parte de Europa y el Oriente Medio. En Asia Central y Europa del Este los soviéticos dominan. En Europa, milliones de las personas que están en movimiento. Los alemanes están siendo expulsados ​​de sus tierras ancestrales en el Este, y polacos, ucranianos, bielorrusos se intercambian a través de las nuevas fronteras posguerras. En Palestina los judíos sionistas están trabajando para establecer un estado judío. Este es el Siglo Estadounidense.
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1946_europe.png]]
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1946_asia.png]]
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_nwo.png]]
 
-===Nuevo Orden Mundial de la Fecha de Inicio 1992===
+===New World Order Fecha de Inicio 1992===
 
 La segunda fecha de inicio de 1992 El Nuevo Orden Mundial, cuenta la historia de la caída del bloque del Este. Al principio aparece como Estados Unidos es la única superpotencia restante, pero en el este de que la nación populosa están en el arroz, China e India están a la espera para asumir el papel primordial en el mundo una vez que su crecimiento las economías en todo su potencial. Esta es una época de la globalización. Naciones se une a lo que inicialmente son bloques comerciales, y, finalmente, en algunos casos grandes estados de la Unión centralizadas, como la Unión Europea, la Unión de América del Sur y la Unión Africana. El ascenso del Islam político se cierne alrededor de la esquina.
 
