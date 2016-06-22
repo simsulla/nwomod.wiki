@@ -11,7 +11,7 @@ Requisitos: Victoria 2 Heart of Darkness 3.03 o 3.04
 
 ==¿Qué es el mod, New World Order?==
 
-NWO es un mod Victoria 2 (Heart of Darkness) para jugar de estrategia durante todo el período entre la Guerra Fría y la caída de la Unión Soviética, y sin embargo al nuevo orden mundial de nuestros días. El mod intenta modelar de forma realista el mundo en que vivimos y las fuerzas que lo forman.
+NWO es un mod de Victoria 2 (Heart of Darkness) para jugar de estrategia durante todo el período entre la Guerra Fría y la caída de la Unión Soviética, y sin embargo al nuevo orden mundial de nuestros días. El mod intenta modelar de forma realista el mundo en que vivimos y las fuerzas que lo forman.
 
 Las principales fuerzas que forman la historia en el período que se extiende desde 1946 hasta 2092.
 
@@ -36,7 +36,7 @@ Reproducción de la Guerra Fría y la descolonización. Alemania se divide entre
 
 ===New World Order Fecha de Inicio 1992===
 
-La segunda fecha de inicio de 1992 El Nuevo Orden Mundial, cuenta la historia de la caída del bloque del Este. Al principio aparece como Estados Unidos es la única superpotencia restante, pero en el este de que la nación populosa están en el arroz, China e India están a la espera para asumir el papel primordial en el mundo una vez que su crecimiento las economías en todo su potencial. Esta es una época de la globalización. Naciones se une a lo que inicialmente son bloques comerciales, y, finalmente, en algunos casos grandes estados de la Unión centralizadas, como la Unión Europea, la Unión de América del Sur y la Unión Africana. El ascenso del Islam político se cierne alrededor de la esquina.
+La segunda fecha de inicio es 1992 Nuevo Orden Mundial, cuenta la historia de la caída del bloque del Este. Al principio se aparece que Estados Unidos es la única superpotencia restante, pero en el este las naciones populosas están en aumento, China e India están arreglandose para asumir el papel primordial en el mundo cuando sus economías crecen a todos sus potenciales. Esta es una época de la globalización. Naciones se unen a que son inicialmente bloques comerciales, y, finalmente en algunos casos grandes estados centralizados como la Unión Europea, la Unión de Sudamérica y la Unión Africana. El ascenso del Islam político también pasará de moda.
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_start_dates_1992_europe.png]]
 
@@ -46,50 +46,50 @@ La segunda fecha de inicio de 1992 El Nuevo Orden Mundial, cuenta la historia de
 
 Las unidades militares se han actualizado para reflejar la guerra moderna.
 
-Unidades del Ejército y la Armada:
+Unidades del Ejército y Naval:
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_sample_unit_strip.png]]
 
-=== Sistema de la marina de guerra ===
+=== Sistema de la guerra marina ===
 
-Hay un equilibrio en el medio de largo alcance barcos pesados ​​como portadores, y barcos de torpedos más pequeños como submarinos, que son más baratos y pueden infligir daños masivos en los chips más grandes. los chips más grandes necesidades de los buques más pequeños como el cribado unidades para protegerlos.
+Hay un equilibrio entre los barcos pesados que tienen un largo alcance ​​como portadores, y barcos de torpedos más pequeños como submarinos, que son más baratos y pueden infligir daños masivos en los barcos más grandes. Los barcos más grandes necesitan los buques más pequeños para protegerlos.
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_navy_units.png]]
 
-'''Carrier Grupo de Batalla''' 
+'''Grupo de Batalla del Portaviones''' 
 
-* 1 portadora
+* 1 portaviones
 * 2 crucero
 * 2 destructor
 * 2 fragata
 * 1 submarino
-* 2 transportship
+* 2 barco de transporte
 
-=== Sistema ejército ===
+=== Sistema del ejército ===
 
 ==== El campo de batalla ====
 
-'''Líneas'''
+'''Líneas de batalla'''
 
-Dos armes enfrenta eachpther en Victora 2 se colocan en dos líneas. 1: Línea st driectly tropas enemigas de acoplamiento. 2: nd línea de proporcionar apoyo. A medida que sus primeras tropas de línea se hace destroued, que son rellenados por las tropas de segunda línea.
+Los dos ejercitos que se combaten en Victora 2 se colocan en dos líneas. La línea primera directamente combatirá tropas enemigas. La línea seguna suministra apoyo a la primera, y entonces rellena a la primera cuando es destruido.
 
 '''Anchura'''
 
-El ancho es el número de regimientos que se pueden colocar además de uno a. En VIC2 más amplia posible es de 30 regimientos. La anchura se reduce en función del terreno. Como se ilustra a continuación
+La anchura es el número de regimientos que se pueden estar al lado de los otros. En VIC2 la anchura más grande que es posible es de 30 regimientos. La anchura se reduce en relación al terreno. Como se ilustra por debajo
 
 [[https://github.com/simsulla/nwomod/wiki/NWO_battle.png]]
 
-'''flancos'''
+'''Flancos'''
 
-Una unidad de participar unidades inmediatamente en frente de ellos. Si no puede llenar todo el ancho del campo de batalla; en el borde de la línea 1: st sus tropas están expuestos al ataque de flanco por las unidades móviles. Consulte la figura anterior.
+Una unidad combate sólo a las unidades que están en el frente. Si no puede llenar todo el ancho del campo de batalla; en el borde de la línea primera sus tropas están expuestos al ataque de flanco por las unidades móviles. Consulte la figura al arriba.
 
 ==== Habilidades de batalla ====
 
-En el núcleo Victoria 2 unidades del ejército tienen las propiedades principales
+En el núcleo de Victoria 2 las unidades del ejército tienen las propiedades principales
 
 # Ataque / Defensa
 # Rango - habilidad como 2do regimiento de línea de atacar al enemigo.
-# Movilidad - capacidad de flanco de ataque expuestos tropas enemigas flanco.
+# Movilidad - capacidad atacar los flancos expuestos de las tropas enemigas.
 
 ==== Unidades del ejército ====
 Hay dos tipos principales de unidades. unidades de apoyo (aéreos y de artillería) que son segunda línea, débiles en defensa pero con la potencia de fuego y van siendo capaces de enfrentarse al enemigo protegida en la segunda línea. Y las tropas de primera línea con una mejor defensa.
