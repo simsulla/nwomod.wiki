@@ -3144,35 +3144,35 @@ SID_1254;1070;BGD;Bangladesh;Sylhet;Hobiganj;;
 SID_1254;1070;BGD;Bangladesh;Sylhet;Moulvibazar;;
 SID_1254;1070;BGD;Bangladesh;Sylhet;Sun Amgonj;;
 SID_1254;1070;BGD;Bangladesh;Sylhet;Sylhet;;
-;;BGR;Bulgaria;Blagoevgrad;;Благоевград;
-;;BGR;Bulgaria;Blagoevgrad;Bansko;;Банско
-;;BGR;Bulgaria;Blagoevgrad;Belitsa;;Белица
-;;BGR;Bulgaria;Blagoevgrad;Blagoevgrad;;Благоевград
-;;BGR;Bulgaria;Blagoevgrad;Garmen;;Гърмен
-;;BGR;Bulgaria;Blagoevgrad;Gotse Delchev;;Гоце Делчев
-;;BGR;Bulgaria;Blagoevgrad;Hadzhidimovo;;Хаджидимово
-;;BGR;Bulgaria;Blagoevgrad;Kresna;;Кресна
-;;BGR;Bulgaria;Blagoevgrad;Petrich;;Петрич
-;;BGR;Bulgaria;Blagoevgrad;Razlog;;Разлог
-;;BGR;Bulgaria;Blagoevgrad;Sandanski;;Сандански
-;;BGR;Bulgaria;Blagoevgrad;Satovcha;;Сатовча
-;;BGR;Bulgaria;Blagoevgrad;Simitli;;Симитли
-;;BGR;Bulgaria;Blagoevgrad;Strumyani;;
-;;BGR;Bulgaria;Blagoevgrad;Yakoruda;;Якоруда
-;;BGR;Bulgaria;Burgas;;Бургас;
-;;BGR;Bulgaria;Burgas;Aitos;;Айтос
-;;BGR;Bulgaria;Burgas;Burgas;;Бургас
-;;BGR;Bulgaria;Burgas;Kameno;;
-;;BGR;Bulgaria;Burgas;Karnobat;;Карнобат
-;;BGR;Bulgaria;Burgas;Malko Tarnovo;;Малко Търново
-;;BGR;Bulgaria;Burgas;Nesebar;;Несебър
-;;BGR;Bulgaria;Burgas;Pomorie;;Поморие
-;;BGR;Bulgaria;Burgas;Primorsko;;
-;;BGR;Bulgaria;Burgas;Ruen;;
-;;BGR;Bulgaria;Burgas;Sozopol;;Созопол
-;;BGR;Bulgaria;Burgas;Sredets;;Средец
-;;BGR;Bulgaria;Burgas;Sungurlare;;
-;;BGR;Bulgaria;Burgas;Tsarevo;;Царево
+SID_818;808;BGR;Bulgaria;Blagoevgrad;;Благоевград;
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Bansko;;Банско
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Belitsa;;Белица
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Blagoevgrad;;Благоевград
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Garmen;;Гърмен
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Gotse Delchev;;Гоце Делчев
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Hadzhidimovo;;Хаджидимово
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Kresna;;Кресна
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Petrich;;Петрич
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Razlog;;Разлог
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Sandanski;;Сандански
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Satovcha;;Сатовча
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Simitli;;Симитли
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Strumyani;;
+SID_818;808;BGR;Bulgaria;Blagoevgrad;Yakoruda;;Якоруда
+SID_818;817;BGR;Bulgaria;Burgas;;Бургас;
+SID_818;817;BGR;Bulgaria;Burgas;Aitos;;Айтос
+SID_818;817;BGR;Bulgaria;Burgas;Burgas;;Бургас
+SID_818;817;BGR;Bulgaria;Burgas;Kameno;;
+SID_818;817;BGR;Bulgaria;Burgas;Karnobat;;Карнобат
+SID_818;817;BGR;Bulgaria;Burgas;Malko Tarnovo;;Малко Търново
+SID_818;817;BGR;Bulgaria;Burgas;Nesebar;;Несебър
+SID_818;817;BGR;Bulgaria;Burgas;Pomorie;;Поморие
+SID_818;817;BGR;Bulgaria;Burgas;Primorsko;;
+SID_818;817;BGR;Bulgaria;Burgas;Ruen;;
+SID_818;817;BGR;Bulgaria;Burgas;Sozopol;;Созопол
+SID_818;817;BGR;Bulgaria;Burgas;Sredets;;Средец
+SID_818;817;BGR;Bulgaria;Burgas;Sungurlare;;
+SID_818;817;BGR;Bulgaria;Burgas;Tsarevo;;Царево
 ;;BGR;Bulgaria;Dobrich;;Добрич;
 ;;BGR;Bulgaria;Dobrich;Balchik;;Балчик
 ;;BGR;Bulgaria;Dobrich;Dobrich-selska;;
@@ -3182,25 +3182,25 @@ SID_1254;1070;BGD;Bangladesh;Sylhet;Sylhet;;
 ;;BGR;Bulgaria;Dobrich;Krushari;;
 ;;BGR;Bulgaria;Dobrich;Shabla;;Шабла
 ;;BGR;Bulgaria;Dobrich;Tervel;;Тервел
-;;BGR;Bulgaria;Gabrovo;;Габрово;
-;;BGR;Bulgaria;Gabrovo;Dryanovo;;Дряново
-;;BGR;Bulgaria;Gabrovo;Gabrovo;;Габрово
-;;BGR;Bulgaria;Gabrovo;Sevlievo;;Севлиево
-;;BGR;Bulgaria;Gabrovo;Tryavna;;Трявна
+SID_818;812;BGR;Bulgaria;Gabrovo;;Габрово;
+SID_818;812;BGR;Bulgaria;Gabrovo;Dryanovo;;Дряново
+SID_818;812;BGR;Bulgaria;Gabrovo;Gabrovo;;Габрово
+SID_818;812;BGR;Bulgaria;Gabrovo;Sevlievo;;Севлиево
+SID_818;812;BGR;Bulgaria;Gabrovo;Tryavna;;Трявна
 ;;BGR;Bulgaria;Grad Sofiya;;София-град;
 ;;BGR;Bulgaria;Grad Sofiya;Stolichna;;
-;;BGR;Bulgaria;Haskovo;;Хасково;
-;;BGR;Bulgaria;Haskovo;Dimitrovgrad;;Димитровград
-;;BGR;Bulgaria;Haskovo;Harmanli;;Харманли
-;;BGR;Bulgaria;Haskovo;Haskovo;;Хасково
-;;BGR;Bulgaria;Haskovo;Ivaylovgrad;;Ивайловград
-;;BGR;Bulgaria;Haskovo;Lyubimets;;Любимец
-;;BGR;Bulgaria;Haskovo;Madzharovo;;Маджарово
-;;BGR;Bulgaria;Haskovo;Mineralni Bani;;
-;;BGR;Bulgaria;Haskovo;Simeonovgrad;;Симеоновград
-;;BGR;Bulgaria;Haskovo;Stambolovo;;
-;;BGR;Bulgaria;Haskovo;Svilengrad;;Свиленград
-;;BGR;Bulgaria;Haskovo;Topolovgrad;;Тополовград
+SID_818;816;BGR;Bulgaria;Haskovo;;Хасково;
+SID_818;816;BGR;Bulgaria;Haskovo;Dimitrovgrad;;Димитровград
+SID_818;816;BGR;Bulgaria;Haskovo;Harmanli;;Харманли
+SID_818;816;BGR;Bulgaria;Haskovo;Haskovo;;Хасково
+SID_818;816;BGR;Bulgaria;Haskovo;Ivaylovgrad;;Ивайловград
+SID_818;816;BGR;Bulgaria;Haskovo;Lyubimets;;Любимец
+SID_818;816;BGR;Bulgaria;Haskovo;Madzharovo;;Маджарово
+SID_818;816;BGR;Bulgaria;Haskovo;Mineralni Bani;;
+SID_818;816;BGR;Bulgaria;Haskovo;Simeonovgrad;;Симеоновград
+SID_818;816;BGR;Bulgaria;Haskovo;Stambolovo;;
+SID_818;816;BGR;Bulgaria;Haskovo;Svilengrad;;Свиленград
+SID_818;816;BGR;Bulgaria;Haskovo;Topolovgrad;;Тополовград
 ;;BGR;Bulgaria;Kardzhali;;Кърджалийска;
 ;;BGR;Bulgaria;Kardzhali;Ardino;;Ардино
 ;;BGR;Bulgaria;Kardzhali;Chernoochene;;
@@ -3220,221 +3220,221 @@ SID_1254;1070;BGD;Bangladesh;Sylhet;Sylhet;;
 ;;BGR;Bulgaria;Kyustendil;Rila;;
 ;;BGR;Bulgaria;Kyustendil;Sapareva Banya;;Сапарева баня
 ;;BGR;Bulgaria;Kyustendil;Treklyano;;
-;;BGR;Bulgaria;Lovech;;Ловеч;
-;;BGR;Bulgaria;Lovech;Apriltsi;;Априлци
-;;BGR;Bulgaria;Lovech;Letnitsa;;
-;;BGR;Bulgaria;Lovech;Loukovit;;Луковит
-;;BGR;Bulgaria;Lovech;Lovech;;Ловеч
-;;BGR;Bulgaria;Lovech;Teteven;;Тетевен
-;;BGR;Bulgaria;Lovech;Troyan;;Троян
-;;BGR;Bulgaria;Lovech;Ugarchin;;Угърчин
-;;BGR;Bulgaria;Lovech;Yablanitsa;;Ябланица
-;;BGR;Bulgaria;Montana;;Монтана;
-;;BGR;Bulgaria;Montana;Berkovitsa;;Берковица
-;;BGR;Bulgaria;Montana;Boichinovtsi;;Бойчиновци
-;;BGR;Bulgaria;Montana;Brusartsi;;Брусарци
-;;BGR;Bulgaria;Montana;Chiprovtsi;;Чипровци
-;;BGR;Bulgaria;Montana;Georgy Damyanovo;;
-;;BGR;Bulgaria;Montana;Lom;;Лом
-;;BGR;Bulgaria;Montana;Medkovets;;
-;;BGR;Bulgaria;Montana;Montana;;Монтана
-;;BGR;Bulgaria;Montana;Valchedram;;
-;;BGR;Bulgaria;Montana;Varshets;;Вършец
-;;BGR;Bulgaria;Montana;Yakimovo;;
-;;BGR;Bulgaria;Pazardzhik;;Пазарджик;
-;;BGR;Bulgaria;Pazardzhik;Batak;;Батак
-;;BGR;Bulgaria;Pazardzhik;Belovo;;Белово
-;;BGR;Bulgaria;Pazardzhik;Bratsigovo;;Брацигово
-;;BGR;Bulgaria;Pazardzhik;Lesichevo;;
-;;BGR;Bulgaria;Pazardzhik;Panagyurishte;;Панагюрище
-;;BGR;Bulgaria;Pazardzhik;Pazardzhik;;Пазарджик|
-;;BGR;Bulgaria;Pazardzhik;Peshtera;;Пещера
-;;BGR;Bulgaria;Pazardzhik;Rakitovo;;Ракитово
-;;BGR;Bulgaria;Pazardzhik;Septemvri;;Септември
-;;BGR;Bulgaria;Pazardzhik;Strelcha;;Стрелча
-;;BGR;Bulgaria;Pazardzhik;Velingrad;;Велинград
-;;BGR;Bulgaria;Pernik;;Перник;
-;;BGR;Bulgaria;Pernik;Breznik;;Брезник
-;;BGR;Bulgaria;Pernik;Kovachevtsi;;
-;;BGR;Bulgaria;Pernik;Pernik;;Перник
-;;BGR;Bulgaria;Pernik;Radomir;;Радомир
-;;BGR;Bulgaria;Pernik;Tran;;Трън
-;;BGR;Bulgaria;Pernik;Zemen;;Земен
-;;BGR;Bulgaria;Pleven;;Плевенска;
-;;BGR;Bulgaria;Pleven;Belene;;Белене
-;;BGR;Bulgaria;Pleven;Cherven Bryag;;Червен бряг
-;;BGR;Bulgaria;Pleven;Dolna Mitropoliya;;
-;;BGR;Bulgaria;Pleven;Dolni Dabnik;;Долни Дъбник
-;;BGR;Bulgaria;Pleven;Gulyantsi;;
-;;BGR;Bulgaria;Pleven;Iskar;;
-;;BGR;Bulgaria;Pleven;Knezha;;Кнежа)
-;;BGR;Bulgaria;Pleven;Levski;;Левски
-;;BGR;Bulgaria;Pleven;Nikopol;;Никопол
-;;BGR;Bulgaria;Pleven;Pleven;;Плевенска
-;;BGR;Bulgaria;Pleven;Pordim;;
-;;BGR;Bulgaria;Plovdiv;;Пловдив;
-;;BGR;Bulgaria;Plovdiv;Asenovgrad;;Асеновград
-;;BGR;Bulgaria;Plovdiv;Brezovo;;Брезово
-;;BGR;Bulgaria;Plovdiv;Hisar;;Хисаря
-;;BGR;Bulgaria;Plovdiv;Kaloyanovo;;Калояново
-;;BGR;Bulgaria;Plovdiv;Karlovo;;Карлово
-;;BGR;Bulgaria;Plovdiv;Krichim;;Кричим
-;;BGR;Bulgaria;Plovdiv;Laki;;Лъки
-;;BGR;Bulgaria;Plovdiv;Maritsa;;
-;;BGR;Bulgaria;Plovdiv;Parvomay;;
-;;BGR;Bulgaria;Plovdiv;Perushtitsa;;Перущица
-;;BGR;Bulgaria;Plovdiv;Plovdiv;;Пловдив
-;;BGR;Bulgaria;Plovdiv;Rakovski;;Раковски
-;;BGR;Bulgaria;Plovdiv;Rodopi;;
-;;BGR;Bulgaria;Plovdiv;Sadovo;;Садово
-;;BGR;Bulgaria;Plovdiv;Saedinenie;;Община Съединение
-;;BGR;Bulgaria;Plovdiv;Stamboliyski;;Стамболийски
-;;BGR;Bulgaria;Razgrad;;Разград;
-;;BGR;Bulgaria;Razgrad;Isperih;;Исперих
-;;BGR;Bulgaria;Razgrad;Kubrat;;Кубрат
-;;BGR;Bulgaria;Razgrad;Loznitsa;;
-;;BGR;Bulgaria;Razgrad;Razgrad;;Разград
-;;BGR;Bulgaria;Razgrad;Samuil;;
-;;BGR;Bulgaria;Razgrad;Tsar Kaloyan;;Цар Калоян
-;;BGR;Bulgaria;Razgrad;Zavet;;Завет
-;;BGR;Bulgaria;Ruse;;Русенска;
-;;BGR;Bulgaria;Ruse;Borovo;;Борово
-;;BGR;Bulgaria;Ruse;Byala;;Бяла
-;;BGR;Bulgaria;Ruse;Dve Mogili;;
-;;BGR;Bulgaria;Ruse;Ivanovo;;Ива́ново
-;;BGR;Bulgaria;Ruse;Rousse;;Русенска
-;;BGR;Bulgaria;Ruse;Slivo Pole;;
-;;BGR;Bulgaria;Ruse;Tsenovo;;
-;;BGR;Bulgaria;Ruse;Vetovo;;
-;;BGR;Bulgaria;Shumen;;Шумен;
-;;BGR;Bulgaria;Shumen;Gara Hitrino;;
-;;BGR;Bulgaria;Shumen;Kaolinovo;;
-;;BGR;Bulgaria;Shumen;Kaspichan;;Каспичан
-;;BGR;Bulgaria;Shumen;Nikola Kozlevo;;
-;;BGR;Bulgaria;Shumen;Novi Pazar;;Нови пазар
-;;BGR;Bulgaria;Shumen;Preslav;;Преслав
-;;BGR;Bulgaria;Shumen;Shumen;;Шумен
-;;BGR;Bulgaria;Shumen;Smyadovo;;
-;;BGR;Bulgaria;Shumen;Varbitsa;;Върбица
-;;BGR;Bulgaria;Shumen;Venets;;
-;;BGR;Bulgaria;Silistra;;Силистра;
-;;BGR;Bulgaria;Silistra;Alfatar;;Алфатар
-;;BGR;Bulgaria;Silistra;Dulovo;;Дулово
-;;BGR;Bulgaria;Silistra;Glavinitsa;;
-;;BGR;Bulgaria;Silistra;Kainardzha;;
-;;BGR;Bulgaria;Silistra;Silistra;;Силистра
-;;BGR;Bulgaria;Silistra;Sitovo;;
-;;BGR;Bulgaria;Silistra;Tutrakan;;Тутракан
-;;BGR;Bulgaria;Sliven;;Сливен;
-;;BGR;Bulgaria;Sliven;Kotel;;Котел
-;;BGR;Bulgaria;Sliven;Nova Zagora;;Нова Загора
-;;BGR;Bulgaria;Sliven;Sliven;;Сливен
-;;BGR;Bulgaria;Sliven;Tvarditsa;;Твърдица
-;;BGR;Bulgaria;Smolyan;;Смолян;
-;;BGR;Bulgaria;Smolyan;Banite;;Баните
-;;BGR;Bulgaria;Smolyan;Borino;;
-;;BGR;Bulgaria;Smolyan;Chepelare;;Чепеларе
-;;BGR;Bulgaria;Smolyan;Devin;;Девин
-;;BGR;Bulgaria;Smolyan;Dospat;;Доспат
-;;BGR;Bulgaria;Smolyan;Madan;;Мадан
-;;BGR;Bulgaria;Smolyan;Nedelino;;Неделино
-;;BGR;Bulgaria;Smolyan;Rudozem;;Рудозем
-;;BGR;Bulgaria;Smolyan;Smolyan;;Смолян
-;;BGR;Bulgaria;Smolyan;Zlatograd;;Златоград
-;;BGR;Bulgaria;Sofia;;Sofija;
-;;BGR;Bulgaria;Sofia;Anton;;
-;;BGR;Bulgaria;Sofia;Botevgrad;;Ботевград
-;;BGR;Bulgaria;Sofia;Bozhurishte;;Божурище
-;;BGR;Bulgaria;Sofia;Chavdar;;Чавдар
-;;BGR;Bulgaria;Sofia;Chelopech;;Челопеч
-;;BGR;Bulgaria;Sofia;Dolna Banya;;
-;;BGR;Bulgaria;Sofia;Dragoman;;
-;;BGR;Bulgaria;Sofia;Elin Pelin;;Елин Пелин
-;;BGR;Bulgaria;Sofia;Etropole;;Етрополе
-;;BGR;Bulgaria;Sofia;Godech;;Годеч
-;;BGR;Bulgaria;Sofia;Gorna Malina;;
-;;BGR;Bulgaria;Sofia;Ihtiman;;Ихтиман
-;;BGR;Bulgaria;Sofia;Koprivshtitsa;;Копривщица
-;;BGR;Bulgaria;Sofia;Kostenets;;Костенец
-;;BGR;Bulgaria;Sofia;Kostinbrod;;Костинброд
-;;BGR;Bulgaria;Sofia;Mirkovo;;
-;;BGR;Bulgaria;Sofia;Pirdop;;
-;;BGR;Bulgaria;Sofia;Pravets;;Правец
-;;BGR;Bulgaria;Sofia;Samokov;;Самоков
-;;BGR;Bulgaria;Sofia;Slivnitsa;;Сливница
-;;BGR;Bulgaria;Sofia;Svoge;;Своге
-;;BGR;Bulgaria;Sofia;Zlatitsa;;Златица
-;;BGR;Bulgaria;Stara Zagora;;Стара Загора;
-;;BGR;Bulgaria;Stara Zagora;Bratya Daskalovi;;
-;;BGR;Bulgaria;Stara Zagora;Chirpan;;Чирпан
-;;BGR;Bulgaria;Stara Zagora;Galabovo;;Гълъбово
-;;BGR;Bulgaria;Stara Zagora;Gurkovo;;Гурково
-;;BGR;Bulgaria;Stara Zagora;Kazanlak;;Казанлък
-;;BGR;Bulgaria;Stara Zagora;Maglizh;;Мъглиж
-;;BGR;Bulgaria;Stara Zagora;Nikolaevo;;Николаево
-;;BGR;Bulgaria;Stara Zagora;Opan;;
-;;BGR;Bulgaria;Stara Zagora;Pavel Banya;;Павел Баня
-;;BGR;Bulgaria;Stara Zagora;Radnevo;;Раднево
-;;BGR;Bulgaria;Stara Zagora;Stara Zagora;;Стара Загора
-;;BGR;Bulgaria;Targovishte;;Търговищка;
-;;BGR;Bulgaria;Targovishte;Antonovo;;Антоново
-;;BGR;Bulgaria;Targovishte;Omurtag;;Омуртаг
-;;BGR;Bulgaria;Targovishte;Opaka;;Опака
-;;BGR;Bulgaria;Targovishte;Popovo;;Попово
-;;BGR;Bulgaria;Targovishte;Targovishte;;Търговищка област
-;;BGR;Bulgaria;Varna;;Варна;
-;;BGR;Bulgaria;Varna;Aksakovo;;Аксаково
-;;BGR;Bulgaria;Varna;Avren;;
-;;BGR;Bulgaria;Varna;Beloslav;;Белослав
-;;BGR;Bulgaria;Varna;Byala;;Бяла
-;;BGR;Bulgaria;Varna;Dalgopol;;
-;;BGR;Bulgaria;Varna;Devnya;;Девня
-;;BGR;Bulgaria;Varna;Dolni Chiflik;;Долни чифлик
-;;BGR;Bulgaria;Varna;Provadiya;;Провадия
-;;BGR;Bulgaria;Varna;Suvorovo;;
-;;BGR;Bulgaria;Varna;Valchi Dol;;
-;;BGR;Bulgaria;Varna;Varna;;Варна
-;;BGR;Bulgaria;Varna;Vetrino;;
-;;BGR;Bulgaria;Veliko Tarnovo;;Велико Търново;
-;;BGR;Bulgaria;Veliko Tarnovo;Elena;;Елена
-;;BGR;Bulgaria;Veliko Tarnovo;Gorna Orhyahovitsa;;Горна Оряховица
-;;BGR;Bulgaria;Veliko Tarnovo;Lyaskovets;;Лясковец
-;;BGR;Bulgaria;Veliko Tarnovo;Pavlikeni;;Павликени
-;;BGR;Bulgaria;Veliko Tarnovo;Polski Trambesh;;
-;;BGR;Bulgaria;Veliko Tarnovo;Strazhitsa;;
-;;BGR;Bulgaria;Veliko Tarnovo;Suhindol;;Сухиндол
-;;BGR;Bulgaria;Veliko Tarnovo;Svishtov;;Свищов
-;;BGR;Bulgaria;Veliko Tarnovo;Veliko Tarnovo;;Велико Търново
-;;BGR;Bulgaria;Veliko Tarnovo;Zlataritsa;;Златарица
-;;BGR;Bulgaria;Vidin;;Видин;
-;;BGR;Bulgaria;Vidin;Belogradchik;;Белоградчик
-;;BGR;Bulgaria;Vidin;Boinitsa;;
-;;BGR;Bulgaria;Vidin;Bregovo;;Брегово
-;;BGR;Bulgaria;Vidin;Chuprene;;
-;;BGR;Bulgaria;Vidin;Dimovo;;
-;;BGR;Bulgaria;Vidin;Gramada;;
-;;BGR;Bulgaria;Vidin;Kula;;
-;;BGR;Bulgaria;Vidin;Makresh;;
-;;BGR;Bulgaria;Vidin;Novo Selo;;Ново село
-;;BGR;Bulgaria;Vidin;Ruzh;;
-;;BGR;Bulgaria;Vidin;Vidin;;
-;;BGR;Bulgaria;Vratsa;;Враца;
-;;BGR;Bulgaria;Vratsa;Borovan;;
-;;BGR;Bulgaria;Vratsa;Byala Slatina;;Бяла Слатина
-;;BGR;Bulgaria;Vratsa;Hairedin;;
-;;BGR;Bulgaria;Vratsa;Kozloduy;;Козлодуй
-;;BGR;Bulgaria;Vratsa;Krivodol;;
-;;BGR;Bulgaria;Vratsa;Mezdra;;Мездра
-;;BGR;Bulgaria;Vratsa;Miziya;;Мизия
-;;BGR;Bulgaria;Vratsa;Oryahovo;;Оряхово
-;;BGR;Bulgaria;Vratsa;Roman;;Роман
-;;BGR;Bulgaria;Vratsa;Vratsa;;Враца
-;;BGR;Bulgaria;Yambol;;Ямбол;
-;;BGR;Bulgaria;Yambol;Bolyarovo;;Болярово
-;;BGR;Bulgaria;Yambol;Elhovo;;Елхово
-;;BGR;Bulgaria;Yambol;Straldzha;;Стралджа
-;;BGR;Bulgaria;Yambol;Tundzha;;Тунджа
-;;BGR;Bulgaria;Yambol;Yambol;;Ямбол
+SID_818;812;BGR;Bulgaria;Lovech;;Ловеч;
+SID_818;812;BGR;Bulgaria;Lovech;Apriltsi;;Априлци
+SID_818;812;BGR;Bulgaria;Lovech;Letnitsa;;
+SID_818;812;BGR;Bulgaria;Lovech;Loukovit;;Луковит
+SID_818;812;BGR;Bulgaria;Lovech;Lovech;;Ловеч
+SID_818;812;BGR;Bulgaria;Lovech;Teteven;;Тетевен
+SID_818;812;BGR;Bulgaria;Lovech;Troyan;;Троян
+SID_818;812;BGR;Bulgaria;Lovech;Ugarchin;;Угърчин
+SID_818;812;BGR;Bulgaria;Lovech;Yablanitsa;;Ябланица
+SID_818;810;BGR;Bulgaria;Montana;;Монтана;
+SID_818;810;BGR;Bulgaria;Montana;Berkovitsa;;Берковица
+SID_818;810;BGR;Bulgaria;Montana;Boichinovtsi;;Бойчиновци
+SID_818;810;BGR;Bulgaria;Montana;Brusartsi;;Брусарци
+SID_818;810;BGR;Bulgaria;Montana;Chiprovtsi;;Чипровци
+SID_818;810;BGR;Bulgaria;Montana;Georgy Damyanovo;;
+SID_818;810;BGR;Bulgaria;Montana;Lom;;Лом
+SID_818;810;BGR;Bulgaria;Montana;Medkovets;;
+SID_818;810;BGR;Bulgaria;Montana;Montana;;Монтана
+SID_818;810;BGR;Bulgaria;Montana;Valchedram;;
+SID_818;810;BGR;Bulgaria;Montana;Varshets;;Вършец
+SID_818;810;BGR;Bulgaria;Montana;Yakimovo;;
+SID_818;816;BGR;Bulgaria;Pazardzhik;;Пазарджик;
+SID_818;816;BGR;Bulgaria;Pazardzhik;Batak;;Батак
+SID_818;816;BGR;Bulgaria;Pazardzhik;Belovo;;Белово
+SID_818;816;BGR;Bulgaria;Pazardzhik;Bratsigovo;;Брацигово
+SID_818;816;BGR;Bulgaria;Pazardzhik;Lesichevo;;
+SID_818;816;BGR;Bulgaria;Pazardzhik;Panagyurishte;;Панагюрище
+SID_818;816;BGR;Bulgaria;Pazardzhik;Pazardzhik;;Пазарджик|
+SID_818;816;BGR;Bulgaria;Pazardzhik;Peshtera;;Пещера
+SID_818;816;BGR;Bulgaria;Pazardzhik;Rakitovo;;Ракитово
+SID_818;816;BGR;Bulgaria;Pazardzhik;Septemvri;;Септември
+SID_818;816;BGR;Bulgaria;Pazardzhik;Strelcha;;Стрелча
+SID_818;816;BGR;Bulgaria;Pazardzhik;Velingrad;;Велинград
+SID_818;818;BGR;Bulgaria;Pernik;;Перник;
+SID_818;818;BGR;Bulgaria;Pernik;Breznik;;Брезник
+SID_818;818;BGR;Bulgaria;Pernik;Kovachevtsi;;
+SID_818;818;BGR;Bulgaria;Pernik;Pernik;;Перник
+SID_818;818;BGR;Bulgaria;Pernik;Radomir;;Радомир
+SID_818;818;BGR;Bulgaria;Pernik;Tran;;Трън
+SID_818;818;BGR;Bulgaria;Pernik;Zemen;;Земен
+SID_818;818;BGR;Bulgaria;Pleven;;Плевенска;
+SID_818;812;BGR;Bulgaria;Pleven;Belene;;Белене
+SID_818;812;BGR;Bulgaria;Pleven;Cherven Bryag;;Червен бряг
+SID_818;812;BGR;Bulgaria;Pleven;Dolna Mitropoliya;;
+SID_818;812;BGR;Bulgaria;Pleven;Dolni Dabnik;;Долни Дъбник
+SID_818;812;BGR;Bulgaria;Pleven;Gulyantsi;;
+SID_818;812;BGR;Bulgaria;Pleven;Iskar;;
+SID_818;812;BGR;Bulgaria;Pleven;Knezha;;Кнежа)
+SID_818;812;BGR;Bulgaria;Pleven;Levski;;Левски
+SID_818;812;BGR;Bulgaria;Pleven;Nikopol;;Никопол
+SID_818;812;BGR;Bulgaria;Pleven;Pleven;;Плевенска
+SID_818;812;BGR;Bulgaria;Pleven;Pordim;;
+SID_818;816;BGR;Bulgaria;Plovdiv;;Пловдив;
+SID_818;816;BGR;Bulgaria;Plovdiv;Asenovgrad;;Асеновград
+SID_818;816;BGR;Bulgaria;Plovdiv;Brezovo;;Брезово
+SID_818;816;BGR;Bulgaria;Plovdiv;Hisar;;Хисаря
+SID_818;816;BGR;Bulgaria;Plovdiv;Kaloyanovo;;Калояново
+SID_818;816;BGR;Bulgaria;Plovdiv;Karlovo;;Карлово
+SID_818;816;BGR;Bulgaria;Plovdiv;Krichim;;Кричим
+SID_818;816;BGR;Bulgaria;Plovdiv;Laki;;Лъки
+SID_818;816;BGR;Bulgaria;Plovdiv;Maritsa;;
+SID_818;816;BGR;Bulgaria;Plovdiv;Parvomay;;
+SID_818;816;BGR;Bulgaria;Plovdiv;Perushtitsa;;Перущица
+SID_818;816;BGR;Bulgaria;Plovdiv;Plovdiv;;Пловдив
+SID_818;816;BGR;Bulgaria;Plovdiv;Rakovski;;Раковски
+SID_818;816;BGR;Bulgaria;Plovdiv;Rodopi;;
+SID_818;816;BGR;Bulgaria;Plovdiv;Sadovo;;Садово
+SID_818;816;BGR;Bulgaria;Plovdiv;Saedinenie;;Община Съединение
+SID_818;816;BGR;Bulgaria;Plovdiv;Stamboliyski;;Стамболийски
+SID_818;813;BGR;Bulgaria;Razgrad;;Разград;
+SID_818;813;BGR;Bulgaria;Razgrad;Isperih;;Исперих
+SID_818;813;BGR;Bulgaria;Razgrad;Kubrat;;Кубрат
+SID_818;813;BGR;Bulgaria;Razgrad;Loznitsa;;
+SID_818;813;BGR;Bulgaria;Razgrad;Razgrad;;Разград
+SID_818;813;BGR;Bulgaria;Razgrad;Samuil;;
+SID_818;813;BGR;Bulgaria;Razgrad;Tsar Kaloyan;;Цар Калоян
+SID_818;813;BGR;Bulgaria;Razgrad;Zavet;;Завет
+SID_818;812;BGR;Bulgaria;Ruse;;Русенска;
+SID_818;812;BGR;Bulgaria;Ruse;Borovo;;Борово
+SID_818;812;BGR;Bulgaria;Ruse;Byala;;Бяла
+SID_818;812;BGR;Bulgaria;Ruse;Dve Mogili;;
+SID_818;812;BGR;Bulgaria;Ruse;Ivanovo;;Ива́ново
+SID_818;812;BGR;Bulgaria;Ruse;Rousse;;Русенска
+SID_818;812;BGR;Bulgaria;Ruse;Slivo Pole;;
+SID_818;812;BGR;Bulgaria;Ruse;Tsenovo;;
+SID_818;812;BGR;Bulgaria;Ruse;Vetovo;;
+SID_818;813;BGR;Bulgaria;Shumen;;Шумен;
+SID_818;813;BGR;Bulgaria;Shumen;Gara Hitrino;;
+SID_818;813;BGR;Bulgaria;Shumen;Kaolinovo;;
+SID_818;813;BGR;Bulgaria;Shumen;Kaspichan;;Каспичан
+SID_818;813;BGR;Bulgaria;Shumen;Nikola Kozlevo;;
+SID_818;813;BGR;Bulgaria;Shumen;Novi Pazar;;Нови пазар
+SID_818;813;BGR;Bulgaria;Shumen;Preslav;;Преслав
+SID_818;813;BGR;Bulgaria;Shumen;Shumen;;Шумен
+SID_818;813;BGR;Bulgaria;Shumen;Smyadovo;;
+SID_818;813;BGR;Bulgaria;Shumen;Varbitsa;;Върбица
+SID_818;813;BGR;Bulgaria;Shumen;Venets;;
+SID_818;818;BGR;Bulgaria;Silistra;;Силистра;
+SID_818;818;BGR;Bulgaria;Silistra;Alfatar;;Алфатар
+SID_818;818;BGR;Bulgaria;Silistra;Dulovo;;Дулово
+SID_818;818;BGR;Bulgaria;Silistra;Glavinitsa;;
+SID_818;818;BGR;Bulgaria;Silistra;Kainardzha;;
+SID_818;818;BGR;Bulgaria;Silistra;Silistra;;Силистра
+SID_818;818;BGR;Bulgaria;Silistra;Sitovo;;
+SID_818;818;BGR;Bulgaria;Silistra;Tutrakan;;Тутракан
+SID_818;816;BGR;Bulgaria;Sliven;;Сливен;
+SID_818;816;BGR;Bulgaria;Sliven;Kotel;;Котел
+SID_818;816;BGR;Bulgaria;Sliven;Nova Zagora;;Нова Загора
+SID_818;816;BGR;Bulgaria;Sliven;Sliven;;Сливен
+SID_818;816;BGR;Bulgaria;Sliven;Tvarditsa;;Твърдица
+SID_818;816;BGR;Bulgaria;Smolyan;;Смолян;
+SID_818;816;BGR;Bulgaria;Smolyan;Banite;;Баните
+SID_818;816;BGR;Bulgaria;Smolyan;Borino;;
+SID_818;816;BGR;Bulgaria;Smolyan;Chepelare;;Чепеларе
+SID_818;816;BGR;Bulgaria;Smolyan;Devin;;Девин
+SID_818;816;BGR;Bulgaria;Smolyan;Dospat;;Доспат
+SID_818;816;BGR;Bulgaria;Smolyan;Madan;;Мадан
+SID_818;816;BGR;Bulgaria;Smolyan;Nedelino;;Неделино
+SID_818;816;BGR;Bulgaria;Smolyan;Rudozem;;Рудозем
+SID_818;816;BGR;Bulgaria;Smolyan;Smolyan;;Смолян
+SID_818;816;BGR;Bulgaria;Smolyan;Zlatograd;;Златоград
+SID_818;818;BGR;Bulgaria;Sofia;;Sofija;
+SID_818;818;BGR;Bulgaria;Sofia;Anton;;
+SID_818;818;BGR;Bulgaria;Sofia;Botevgrad;;Ботевград
+SID_818;818;BGR;Bulgaria;Sofia;Bozhurishte;;Божурище
+SID_818;818;BGR;Bulgaria;Sofia;Chavdar;;Чавдар
+SID_818;818;BGR;Bulgaria;Sofia;Chelopech;;Челопеч
+SID_818;818;BGR;Bulgaria;Sofia;Dolna Banya;;
+SID_818;818;BGR;Bulgaria;Sofia;Dragoman;;
+SID_818;818;BGR;Bulgaria;Sofia;Elin Pelin;;Елин Пелин
+SID_818;818;BGR;Bulgaria;Sofia;Etropole;;Етрополе
+SID_818;818;BGR;Bulgaria;Sofia;Godech;;Годеч
+SID_818;818;BGR;Bulgaria;Sofia;Gorna Malina;;
+SID_818;818;BGR;Bulgaria;Sofia;Ihtiman;;Ихтиман
+SID_818;818;BGR;Bulgaria;Sofia;Koprivshtitsa;;Копривщица
+SID_818;818;BGR;Bulgaria;Sofia;Kostenets;;Костенец
+SID_818;818;BGR;Bulgaria;Sofia;Kostinbrod;;Костинброд
+SID_818;818;BGR;Bulgaria;Sofia;Mirkovo;;
+SID_818;818;BGR;Bulgaria;Sofia;Pirdop;;
+SID_818;818;BGR;Bulgaria;Sofia;Pravets;;Правец
+SID_818;818;BGR;Bulgaria;Sofia;Samokov;;Самоков
+SID_818;818;BGR;Bulgaria;Sofia;Slivnitsa;;Сливница
+SID_818;818;BGR;Bulgaria;Sofia;Svoge;;Своге
+SID_818;818;BGR;Bulgaria;Sofia;Zlatitsa;;Златица
+SID_818;816;BGR;Bulgaria;Stara Zagora;;Стара Загора;
+SID_818;816;BGR;Bulgaria;Stara Zagora;Bratya Daskalovi;;
+SID_818;816;BGR;Bulgaria;Stara Zagora;Chirpan;;Чирпан
+SID_818;816;BGR;Bulgaria;Stara Zagora;Galabovo;;Гълъбово
+SID_818;816;BGR;Bulgaria;Stara Zagora;Gurkovo;;Гурково
+SID_818;816;BGR;Bulgaria;Stara Zagora;Kazanlak;;Казанлък
+SID_818;816;BGR;Bulgaria;Stara Zagora;Maglizh;;Мъглиж
+SID_818;816;BGR;Bulgaria;Stara Zagora;Nikolaevo;;Николаево
+SID_818;816;BGR;Bulgaria;Stara Zagora;Opan;;
+SID_818;816;BGR;Bulgaria;Stara Zagora;Pavel Banya;;Павел Баня
+SID_818;816;BGR;Bulgaria;Stara Zagora;Radnevo;;Раднево
+SID_818;816;BGR;Bulgaria;Stara Zagora;Stara Zagora;;Стара Загора
+SID_818;813;BGR;Bulgaria;Targovishte;;Търговищка;
+SID_818;813;BGR;Bulgaria;Targovishte;Antonovo;;Антоново
+SID_818;813;BGR;Bulgaria;Targovishte;Omurtag;;Омуртаг
+SID_818;813;BGR;Bulgaria;Targovishte;Opaka;;Опака
+SID_818;813;BGR;Bulgaria;Targovishte;Popovo;;Попово
+SID_818;813;BGR;Bulgaria;Targovishte;Targovishte;;Търговищка област
+SID_818;814;BGR;Bulgaria;Varna;;Варна;
+SID_818;814;BGR;Bulgaria;Varna;Aksakovo;;Аксаково
+SID_818;814;BGR;Bulgaria;Varna;Avren;;
+SID_818;814;BGR;Bulgaria;Varna;Beloslav;;Белослав
+SID_818;814;BGR;Bulgaria;Varna;Byala;;Бяла
+SID_818;814;BGR;Bulgaria;Varna;Dalgopol;;
+SID_818;814;BGR;Bulgaria;Varna;Devnya;;Девня
+SID_818;814;BGR;Bulgaria;Varna;Dolni Chiflik;;Долни чифлик
+SID_818;814;BGR;Bulgaria;Varna;Provadiya;;Провадия
+SID_818;814;BGR;Bulgaria;Varna;Suvorovo;;
+SID_818;814;BGR;Bulgaria;Varna;Valchi Dol;;
+SID_818;814;BGR;Bulgaria;Varna;Varna;;Варна
+SID_818;814;BGR;Bulgaria;Varna;Vetrino;;
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;;Велико Търново;
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Elena;;Елена
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Gorna Orhyahovitsa;;Горна Оряховица
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Lyaskovets;;Лясковец
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Pavlikeni;;Павликени
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Polski Trambesh;;
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Strazhitsa;;
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Suhindol;;Сухиндол
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Svishtov;;Свищов
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Veliko Tarnovo;;Велико Търново
+SID_818;812;BGR;Bulgaria;Veliko Tarnovo;Zlataritsa;;Златарица
+SID_818;810;BGR;Bulgaria;Vidin;;Видин;
+SID_818;810;BGR;Bulgaria;Vidin;Belogradchik;;Белоградчик
+SID_818;810;BGR;Bulgaria;Vidin;Boinitsa;;
+SID_818;810;BGR;Bulgaria;Vidin;Bregovo;;Брегово
+SID_818;810;BGR;Bulgaria;Vidin;Chuprene;;
+SID_818;810;BGR;Bulgaria;Vidin;Dimovo;;
+SID_818;810;BGR;Bulgaria;Vidin;Gramada;;
+SID_818;810;BGR;Bulgaria;Vidin;Kula;;
+SID_818;810;BGR;Bulgaria;Vidin;Makresh;;
+SID_818;810;BGR;Bulgaria;Vidin;Novo Selo;;Ново село
+SID_818;810;BGR;Bulgaria;Vidin;Ruzh;;
+SID_818;810;BGR;Bulgaria;Vidin;Vidin;;
+SID_818;810;BGR;Bulgaria;Vratsa;;Враца;
+SID_818;810;BGR;Bulgaria;Vratsa;Borovan;;
+SID_818;810;BGR;Bulgaria;Vratsa;Byala Slatina;;Бяла Слатина
+SID_818;810;BGR;Bulgaria;Vratsa;Hairedin;;
+SID_818;810;BGR;Bulgaria;Vratsa;Kozloduy;;Козлодуй
+SID_818;810;BGR;Bulgaria;Vratsa;Krivodol;;
+SID_818;810;BGR;Bulgaria;Vratsa;Mezdra;;Мездра
+SID_818;810;BGR;Bulgaria;Vratsa;Miziya;;Мизия
+SID_818;810;BGR;Bulgaria;Vratsa;Oryahovo;;Оряхово
+SID_818;810;BGR;Bulgaria;Vratsa;Roman;;Роман
+SID_818;810;BGR;Bulgaria;Vratsa;Vratsa;;Враца
+SID_818;817;BGR;Bulgaria;Yambol;;Ямбол;
+SID_818;817;BGR;Bulgaria;Yambol;Bolyarovo;;Болярово
+SID_818;817;BGR;Bulgaria;Yambol;Elhovo;;Елхово
+SID_818;817;BGR;Bulgaria;Yambol;Straldzha;;Стралджа
+SID_818;817;BGR;Bulgaria;Yambol;Tundzha;;Тунджа
+SID_818;817;BGR;Bulgaria;Yambol;Yambol;;Ямбол
 ;;BHR;Bahrain;Capital;;;
 ;;BHR;Bahrain;Central;;;
 ;;BHR;Bahrain;Muharraq;;;
