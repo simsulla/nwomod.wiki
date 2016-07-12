@@ -6,7 +6,7 @@ MNNA;USA;ISR;
 MNNA;USA;SKO;
 MNNA;USA;MOR;
 MNWA;RUS;SYR;
-NATO;ENG;CAN;
+NATO;GBR;CAN;
 NATO;USA;CAN;
 NATO;USA;BEL;
 NATO;USA;DEN;
@@ -45,59 +45,59 @@ puppet;USA;PUR;
 puppet;USA;NMI;
 puppet;HND;BHU;
 puppet;DAI;LUA;
-puppet;ENG;BEU;
+puppet;GBR;BEU;
 WEU;FRA;GER;
 WEU;FRA;ITA;
-relation;ENG;Iceland;5
-relation;ENG;BEU;5
-relation;ENG;CYI;5
-relation;ENG;TCI;5
-relation;ENG;Brunei;4
-relation;ENG;St Kits And Nevis;5
-relation;ENG;Maldives;4
-relation;ENG;Antigua And Barbuda;5
-relation;ENG;Belize;5
-relation;ENG;Vanuatu;5
-relation;ENG;St Vincent And Grenadines;5
-relation;ENG;Kiribati;5
-relation;ENG;St Lucia;5
-relation;ENG;Dominica;5
-relation;ENG;Tuvalu;5
-relation;ENG;Solomon Islands;5
-relation;ENG;Seychelles;4
-relation;ENG;Papua New Guinea;4
-relation;ENG;Grenada;5
-relation;ENG;Bahamas;5
-relation;ENG;Cyprus;3
-relation;ENG;Bangladesh;3
-relation;ENG;Fiji;5
-relation;ENG;Samoa;5
-relation;ENG;Tonga;5
-relation;ENG;Nauru;5
-relation;ENG;Swaziland;4
-relation;ENG;Mauritius;4
-relation;ENG;Barbados;4
-relation;ENG;Lesotho;4
-relation;ENG;Botswana;4
-relation;ENG;Guyana;5
-relation;ENG;Zambia;4
-relation;ENG;Malta;4
-relation;ENG;Malawa;3
-relation;ENG;Kenya;4
-relation;ENG;Uganda;4
-relation;ENG;Trinidad and Tobago;4
-relation;ENG;Jamaica;4
-relation;ENG;Tanzania;4
-relation;ENG;Sierra Leone;5
-relation;ENG;Nigeria;5
-relation;ENG;Malaysia;4
-relation;ENG;Ghana;5
-relation;ENG;Sri Lanka;4
-relation;ENG;Pakistan;4
-relation;ENG;India;4
-relation;ENG;Australia;4
-relation;ENG;New Zealand;4
-relation;ENG;South Africa;5
+relation;GBR;Iceland;5
+relation;GBR;BEU;5
+relation;GBR;CYI;5
+relation;GBR;TCI;5
+relation;GBR;Brunei;4
+relation;GBR;St Kits And Nevis;5
+relation;GBR;Maldives;4
+relation;GBR;Antigua And Barbuda;5
+relation;GBR;Belize;5
+relation;GBR;Vanuatu;5
+relation;GBR;St Vincent And Grenadines;5
+relation;GBR;Kiribati;5
+relation;GBR;St Lucia;5
+relation;GBR;Dominica;5
+relation;GBR;Tuvalu;5
+relation;GBR;Solomon Islands;5
+relation;GBR;Seychelles;4
+relation;GBR;Papua New Guinea;4
+relation;GBR;Grenada;5
+relation;GBR;Bahamas;5
+relation;GBR;Cyprus;3
+relation;GBR;Bangladesh;3
+relation;GBR;Fiji;5
+relation;GBR;Samoa;5
+relation;GBR;Tonga;5
+relation;GBR;Nauru;5
+relation;GBR;Swaziland;4
+relation;GBR;Mauritius;4
+relation;GBR;Barbados;4
+relation;GBR;Lesotho;4
+relation;GBR;Botswana;4
+relation;GBR;Guyana;5
+relation;GBR;Zambia;4
+relation;GBR;Malta;4
+relation;GBR;Malawa;3
+relation;GBR;Kenya;4
+relation;GBR;Uganda;4
+relation;GBR;Trinidad and Tobago;4
+relation;GBR;Jamaica;4
+relation;GBR;Tanzania;4
+relation;GBR;Sierra Leone;5
+relation;GBR;Nigeria;5
+relation;GBR;Malaysia;4
+relation;GBR;Ghana;5
+relation;GBR;Sri Lanka;4
+relation;GBR;Pakistan;4
+relation;GBR;India;4
+relation;GBR;Australia;4
+relation;GBR;New Zealand;4
+relation;GBR;South Africa;5
 relation;ITA;Malta;5
 relation;ITA;Switzerland;4
 relation;ITA;Serbia;4
