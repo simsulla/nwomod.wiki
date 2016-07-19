@@ -1,9 +1,9 @@
 #type;first;second;value
 MNNA;USA;JAP;
 MNNA;USA;AST;
-MNWA;RUS;DAI;
-MNWA;RUS;MGL;
-MNWA;RUS;CHI;
+MNWA;SUN;DAI;
+MNWA;SUN;MGL;
+MNWA;SUN;CHI;
 NATO;CAN;GBR;
 NATO;GBR;NET;
 NATO;USA;CAN;
@@ -26,12 +26,12 @@ puppet;RAJ;UAE;
 puppet;GBR;BHR;
 puppet;RAJ;BHU;
 puppet;GBR;RHO;
-puppet;RUS;MGL;
-puppet;RUS;BUL;
-puppet;RUS;CZH;
-puppet;RUS;POL;
-puppet;RUS;HUN;
-puppet;RUS;ROM;
+puppet;SUN;MGL;
+puppet;SUN;BUL;
+puppet;SUN;CZH;
+puppet;SUN;POL;
+puppet;SUN;HUN;
+puppet;SUN;ROM;
 puppet;GBR;IRQ;
 puppet;GBR;JOR;
 puppet;GBR;KUW;
@@ -105,22 +105,22 @@ relation;GBR;South Africa;5
 relation;FRA;TUN;5
 relation;FRA;MOR;5
 relation;FRA;Luang Prabang;5
-relation;RUS;SYR;4
+relation;SUN;SYR;4
 relation;FRA;LEB;5
 relation;FRA;CAM;5
-relation;RUS;Albania;4
-relation;RUS;Yugoslavia;4
-relation;RUS;Czechoslovakia;5
-relation;RUS;Hungary;5
-relation;RUS;Romania;5
-relation;RUS;Bulgaria;5
-relation;RUS;Poland;5
-relation;RUS;Mongolia;5
-relation;RUS;Azerbaijan;3
-relation;RUS;Kurdistan;3
-relation;RUS;East Turkestan;3
-relation;RUS;Dai Viet;3
-relation;RUS;China;5
+relation;SUN;Albania;4
+relation;SUN;Yugoslavia;4
+relation;SUN;Czechoslovakia;5
+relation;SUN;Hungary;5
+relation;SUN;Romania;5
+relation;SUN;Bulgaria;5
+relation;SUN;Poland;5
+relation;SUN;Mongolia;5
+relation;SUN;Azerbaijan;3
+relation;SUN;Kurdistan;3
+relation;SUN;East Turkestan;3
+relation;SUN;Dai Viet;3
+relation;SUN;China;5
 relation;USA;Philippines;5
 relation;USA;Thailand;4
 relation;USA;Saudi Arabia;5
