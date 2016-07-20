@@ -109,7 +109,7 @@ GEO;Georgia;5426;georgian;Tblisi;15.00%;secularism;democracy;34.50%;0,561265;8,4
 GER;Germany;79380;german;Berlin;62.00%;secularism;democracy;66.30%;2,55528;2,2;73,9;
 GHA;Ghana;15408;black_anglo,ga_adangbe,ewe,african_minor;Accra;4.00%;secularism;democracy;7.30%;-1,0859;0,6;51,9;
 GIB;Gibraltar;29;white_anglo;Gibraltar;76.00%;secularism;hms_government;53.00%;1,96008;3,1;79,6;
-GOB;Gorno-Badakhshan;;pamir;Khorug;11.00%;secularism;democracy;41.10%;-0,573249;1,2;26,5;
+GOB;Gorno-Badakhshan;;pamir;Khorug;11.00%;secularism;theocracy;41.10%;-0,573249;1,2;26,5;
 GRE;Greece;10130;greek;Athens;24.00%;secularism;democracy;42.30%;0,352587;13,4;61,4;
 GRN;Greenland;56;danish;Nuuk;62.00%;secularism;hms_government;48.70%;0,5;2;84,7;
 GRD;Grenada;94;black_anglo;Grenada;24.00%;secularism;democracy;16.00%;0,5;2;39,1;
@@ -281,7 +281,7 @@ SWE;Sweden;8601;swedish;Stockholm;88.00%;secularism;hms_government;70.00%;2,1226
 SWI;Switzerland;6837;german;Bern;57.00%;secularism;democracy;42.10%;2,12261;3,3;73,7;230-230-250
 SYR;Syria;12500;sunni_arab:shia_arab;Damascus;15.00%;secularism;nationalist_dictatorship;8.10%;0,5;13,6;56,1;205-201-201
 TAI;Taiwan;20278;chinese;Taibei;45.00%;secularism;democracy;38.29%;1;12,6;78;
-TAJ;Tajikistan;5272;tajik;Khojand;11.00%;secularism;presidential_dictatorship;30.70%;-0,573249;1,2;26,5;218-112-214,communist 255-0-0
+TAJ;Tajikistan;5272;tajik;Khojand;11.00%;secularism;proletarian_dictatorship;30.70%;-0,573249;1,2;26,5;218-112-214,communist 255-0-0
 TAN;Tanzania;25214;swahili,african_minor;Dar Es Salaam;5.00%;secularism;presidential_dictatorship;12.70%;-1,3557;0,7;26,7;
 TAR;Tatarstan;;tatar;Samara;59.00%;secularism;democracy;49.70%;0,828175;5,3;73,8;255-248-220, communist 240-0-0
 THI;Thailand;55197;thai;Bangkok;52.00%;secularism;hms_government;13.30%;0,323835;4,6;34,1;
