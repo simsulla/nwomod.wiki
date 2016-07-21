@@ -740,7 +740,7 @@
 1983;Boma;BEL;CNG;4522;bakongo 75%, lingala 25%;Bas-Congo;petroleum;35;"africa"
 1984;Kananga;BEL;CNG;5366;luba 76%, lingala 24%;Kasai-Occidental;copper;15;"africa"
 1985;Kumbana;BEL;CNG;8062;bakongo 61%, lingala 39%;Bandundu;grain;15;"africa"
-1986;Lusambo;BEL;CNG;2049;african_minor 100%;Maniema;timber;15;"africa"
+1986;Lusambo;BEL;CNG,SUK;2049;african_minor 100%;Maniema;timber;15;"africa"
 1987;Bunkeya;BEL;CNG,KAT;3608;luba 5%, african_minor 95%;Katanga;copper;15;"africa"
 1988;Mussumba;BEL;CNG,KAT;1000;african_minor 100%;Katanga;copper;15;"africa"
 1989;Munza;BEL;CNG,KAT;1000;african_minor 100%;Katanga;timber;15;"africa"
