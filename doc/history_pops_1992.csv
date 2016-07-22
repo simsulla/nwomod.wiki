@@ -1357,13 +1357,13 @@
 933;Nasiriyya;IRQ;IRQ;1836;shia_arab 100%;Dhi Qar;wool;35;"asia"
 934;Najaf;IRQ;IRQ;3138;shia_arab 90%, sunni_arab 10%;Muthanna, Njaf, Al-Qadisiyyah;petroleum;35;"asia"
 #TOT;Iraq;IRQ;;0;shia_arab 62%, sunni_arab 22%, Kurdish 16.7%, Turkmen 0.6%, christian_arab 0.6%;34348;;;
-916;Acre;ISR;PAL,ISR;2230;jewish 58%, sunni_arab 42%;Acre;fruit;35;"asia"
-917;Jerusalem;ISR;ISR,PAL;910;haredim_jewish 42%, sunni_arab 32%, jewish 26%;Jerusalem;fruit;35;"asia"
-918;Nablus;ISR;ISR,PAL;2720;sunni_arab 86%, haredim_jewish 14%;Nablus;other_minerals;35;"asia"
-919;Jaffa;ISR;PAL,ISR;2997;jewish 81%, sunni_arab 19%;Jaffa;gold_silver;35;"asia"
-920;Gaza;ISR;ISR,GAZ,PAL;1816;sunni_arab 100%;Gaza;oil_seeds;35;"asia"
-921;Beersheba;ISR;PAL,ISR;1053;jewish 92%, sunni_arab 8%;Beersheba;fruit;35;"asia"
-#TOT;Isreal;ISR;;4161;Jewish 65.1%, haredim_jewish 10%, sunni_arab 24.9%;7565;;;
+916;Acre;ISR;ISR,PAL;1461;jewish 58%, sunni_arab 42%;Acre;fruit;35;"asia"
+917;Jerusalem;ISR;ISR,PAL;578;haredim_jewish 42%, sunni_arab 32%, jewish 26%;Jerusalem;fruit;35;"asia"
+918;Nablus;ISR;PAL,ISR;1253;sunni_arab 86%, haredim_jewish 14%;Nablus;other_minerals;35;"asia"
+919;Jaffa;ISR;ISR,PAL;2127;jewish 81%, sunni_arab 19%;Jaffa;gold_silver;35;"asia"
+920;Gaza;ISR;GAZ,PAL,ISR;646;sunni_arab 100%;Gaza;oil_seeds;35;"asia"
+921;Beersheba;ISR;PAL,ISR;574;jewish 92%, sunni_arab 8%;Beersheba;fruit;35;"asia"
+#TOT;Isreal;ISR;;4821;Jewish 65.1%, haredim_jewish 10%, sunni_arab 24.9%;7565;;;
 720;Turin;ITA;ITA;3500;Italian 87%, romanian 4%, roma 1%, sunni_arab 2.3%, black_french 2.2%, albanian 2%, chinese 1%, indian 0.3%,  indian_muslim 0.2%;Turin;fruit;35;"europe"
 721;Aosta;ITA;ITA, AOS;128;french 75%, italian 25%;Aosta;wool;35;"europe"
 722;Novara;ITA;ITA;500;italian 100%;Novara;cattle;35;"europe"
