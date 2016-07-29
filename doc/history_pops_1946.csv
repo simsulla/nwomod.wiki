@@ -1826,7 +1826,7 @@
 1120;Khoramabad;PER;PER;1754;persian 100%;Khoramabad;cotton;35;"asia"
 1121;Tehran;PER;PER;14595;kurdish 5%, azerbaijani 34%, persian 61%;Tehran;cotton;35;"asia"
 1122;Hamadan;PER;PER;1758;kurdish 8%, persian 92%;Hamadan;fruit;35;"asia"
-1123;Zanjan;AZB;PER,AZB;1015;azerbaijani 100%;Zanjan;cattle;35;"asia"
+1123;Zanjan;PER,AZB;PER;1015;azerbaijani 100%;Zanjan;cattle;35;"asia"
 1124;Qazvin;PER;PER;1201;persian 100%;Qazvin;cattle;35;"asia"
 1125;Qom;PER;PER;1151;persian 100%;Qom;oil_seeds;35;"asia"
 1126;Semnan;PER;PER;631;persian 100%;Semnan;cotton;35;"asia"
