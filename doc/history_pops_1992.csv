@@ -1272,7 +1272,7 @@
 1276;Hoshangabad;HND;HND,NAX;14519;indian 100%;Madhya Pradesh;rice;35;"asia"
 1277;Nagpur;HND;HND;10665;indian 100%;Maharashtra;iron;35;"asia"
 1278;Amarati;HND;HND;11266;indian 100%;Maharashtra;tea;35;"asia"
-1279;Jagdalpur;HND;HND;6386;indian 100%;Chhattisgarh;coal;35;"asia"
+1279;Jagdalpur;HND;HND,NAX;6386;indian 100%;Chhattisgarh;coal;35;"asia"
 1280;Raipur;HND;HND;6386;indian 100%;Chhattisgarh;iron;35;"asia"
 1281;Bilaspur;HND;HND;6386;indian 100%;Chhattisgarh;coal;35;"asia"
 1282;Raigarh;HND;HND,NAX;6386;indian 100%;Chhattisgarh;coal;35;"asia"
