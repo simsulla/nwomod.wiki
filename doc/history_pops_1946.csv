@@ -219,7 +219,7 @@
 1448;Jilolo;NET;IDO,EID;500;indonesian 100%;North Maluku;fish;30;"asia"
 1449;Ambon;NET;IDO,SMU,EID;331;ambon_timor 50%, indonesian 50%;Maluku;grain;30;"asia"
 1450;Ceram;NET;IDO,SMU,EID;909;indonesian 100%;Maluku;grain;30;"asia"
-1451;Aru;NET;IDO,EID;293;ambon_timor 50%, indonesian 50%;Maluku;fish;30;"asia"
+1451;Aru;NET;IDO,SMU,EID;293;ambon_timor 50%, indonesian 50%;Maluku;fish;30;"asia"
 1452;Biak;NET;IDO, WPA;800;indonesian 100%;Papua;fish;30;"asia"
 1453;Sorong;NET;IDO, WPA;760;papua 62%, indonesian 38%;West Papua;fish;30;"asia"
 1454;Merah;NET;IDO, WPA;1200;papua 74%, indonesian 26%;Papua;fish;30;"asia"
