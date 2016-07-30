@@ -745,7 +745,8 @@
 1988;Mussumba;CNG;CNG,KAT;1000;african_minor 100%;Katanga;copper;15;"africa"
 1989;Munza;CNG;CNG,KAT;1000;african_minor 100%;Katanga;timber;15;"africa"
 1990;Nyangwe;CNG;CNG;4614;african_minor 100%;South-Kivu;timber;15;"africa"
-1991;Uvira;CNG;CNG;5767;african_minor 92%, tutsi 8%;Nord-Kivu;timber;15;"africa"
+2064;Nampula;CON;CON;5050;african_minor 100%;South-Kivu;timber;35;"africa"
+1991;Uvira;CNG;CNG;7460;african_minor 92%, tutsi 8%;Nord-Kivu;timber;15;"africa"
 1992;Basoko;CNG;CNG;1000;mongo 50%, lingala 50%;Équateur ;timber;15;"africa"
 1993;Irebu;CNG;CNG;5510;mongo 100%;Équateur ;grain;15;"africa"
 1994;Nsheng;CNG;CNG;6556;luba 67%, lingala 33%;Kasai-Oriental;grain;15;"africa"
@@ -1703,7 +1704,6 @@
 2060;Mocambique;MOZ;MOZ;1985;Makua 90%, black_portuguese 10%;Mocambique;oil_seeds;35;"africa"
 2061;Angoche;MOZ;MOZ;1000;Makua 100%;Angoche;tobacco;35;"africa"
 2063;Ibo;MOZ;MOZ;1606;Makua 100%;Ibo;tobacco;35;"africa"
-2064;Nampula;MOZ;MOZ;1000;Makua 100%;Nampula;timber;35;"africa"
 2065;Milange;MOZ;MOZ;1922;yao 12%, sena 42%, makua 11%, african_minor 35%;Milange;timber;35;"africa"
 2581;Mataka;MOZ;MOZ;1170;yao 20%, lomwe 65%, makua 15%;Mataka;cattle;35;"africa"
 #TOT;Mozambique;MOZ;;0;Makua 25.4%, Tsonga 10.5%, Lomwe 6.9%, Sena 7.2%, ndau 2.6%, african_minor 28%, yao 2%, shona 4.5%, white_portuguese 0.3%, black_portuguese 12.5%, Indian 0.1%;19641;;;
