@@ -1885,7 +1885,7 @@
 679;Kolberg;POL;POL;462;polish 4%, german 96%;Kolberg;grain;35;"europe"
 680;Koslin;POL;POL;369;polish 4%, german 96%;Koslin;grain;35;"europe"
 681;Kustrin;POL;POL;1064;polish 2%, german 98%;Kustrin;grain;35;"europe"
-682;Breslau;POL;POL;1534;polish 2%, german 98%;Breslau;grain;35;"europe"
+682;Breslau;POL;POL;1534;polish 2%, german 98%;Breslau;copper;35;"europe"
 683;Liegnitz;POL;POL;1208;polish 2%, german 98%;Liegnitz;fruit;35;"europe"
 684;Oppeln;POL;POL;975;german 57%, polish 23%, Silesians 20%;Oppeln;coal;35;"europe"
 685;Kattowitz;POL;POL;3733;Silesians 8%, polish 88%, german 4%;Kattowitz;coal;35;"europe"
@@ -1912,7 +1912,7 @@
 714;Tarnow;POL;POL;607;polish 100%;Tarnow;grain;35;"europe"
 715;Lublin;POL;POL;2192;polish 100%;Lublin;grain;35;"europe"
 716;Kielce;POL;POL;1068;polish 100%;Kielce;wool;35;"europe"
-717;Kalisz;POL;POL;668;polish 100%;Kalisz;timber;35;"europe"
+717;Kalisz;POL;POL;668;polish 100%;Kalisz;other_minerals;35;"europe"
 719;Bialystock;POL;POL;641;byelorussian 26%, polish 74%;Bialystock;timber;35;"europe"
 2584;Bielsko;POL;POL;829;polish 100%;Bielsko;coal;35;"europe"
 #TOT;Poland;POL;;0;Polish 99.7%, German 0.4%, Ukrainian 0.1% ;34452;;;
