@@ -1303,7 +1303,7 @@
 1308;Kurnool;RAJ;HND;12346;telegu 72%, indian_muslim 14%, indian_shia 14%;Kurnool;tea;35;"asia"
 1309;Tanjore;RAJ;HND,DRA;15871;tamil 83%, indian_muslim 17%;Tanjore;iron;35;"asia"
 1310;Madurai;RAJ;HND,DRA;9774;tamil 96%, christian_malayalam 4%;Madurai;iron;35;"asia"
-1311;Coimbatore;RAJ,DRA;HND;10000;tamil 100%;Coimbatore;tea;35;"asia"
+1311;Coimbatore;RAJ;HND,DRA;10000;tamil 100%;Coimbatore;tea;35;"asia"
 1312;Pondicherry;FRA;HND,DRA;6063;tamil 100%;Pondicherry;rice;35;"asia"
 1313;Bangalore;MYS;HND,MYS;13556;indian_muslim 20%, indian_shia 11%, kannada 69%;Bangalore;wool;35;"asia"
 1314;Mysore;MYS;HND,MYS;8230;kannada 100%;Mysore;tea;35;"asia"
