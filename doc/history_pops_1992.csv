@@ -307,7 +307,7 @@
 786;Tuzla;BOS;BOS;741;bosniak 60%,serb 24%,croat 6%, yugoslav 10%;Tuzla, Posavina, Brcko, Doboj, Bijeljina;grain;35;"europe"
 787;Foca;RSR;BOS,RSR;510;bosniak 51%,serb 40%, yugoslav 9%;Foca, Vlasenica, Goražde;other_minerals;35;"europe"
 788;Mostar;HZB;BOS,HZB;534;croat 55%, bosniak 31%, serb 10%, yugoslav 4%;West Herzegovina , Herzegovina Neretva, Trebinje;timber;35;"europe"
-789;Livno;RSR;BOS,HZB;90;serb 33%, bosniak 10%, croat 56%;Canton 10;timber;35;"europe"
+789;Livno;HZB,RSR;BOS,HZB;90;serb 33%, bosniak 10%, croat 56%;Canton 10;timber;35;"europe"
 #TOT;Bosnia;BOS;;0;Bosniak 43.5%, Serb 31.2%, Croat 17.3%, roma 0.6%, yugoslavs 7.4% ;4377;;;
 2074;Gaborone;BOT;BOT;943;white_anglo 5%, black_anglo 22%, tswana 73%;South-East, Sothern;gold_silver;35;"africa"
 2075;Serowe;BOT;BOT;505;shona 15%, tswana 85%;Central, North-East;cattle;35;"africa"
