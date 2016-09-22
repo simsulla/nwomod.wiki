@@ -130,7 +130,7 @@ IGU;Ingushetia;;ingush;Gunib;14.75%;secularism;democracy;3.65%;-0,671825;5,3;8;
 IMN;Inner Mongolia;500;mongol,chinese;Guihua Tumed;20.50%;secularism;proletarian_dictatorship;1.78%;-1,23555;1,7;7;255-248-220,communist255-165-0
 IRQ;Iraq;5163;sunni_arab;Baghdad;3.75%;secularism;hms_government;3.40%;-1;9,4;43;240-230-140,fascist139-125-107
 IRE;Ireland;2932;irish;Dublin;13.25%;secularism;democracy;11.88%;0,07258;2,1;46;
-IOM;Isle of Man;55;white_anglo;Isle of Man;19.00%;secularism;hms_government;11.88%;0,46008;3,1;55;
+IOM;Isle of Man;55;white_anglo,english;Isle of Man;19.00%;secularism;hms_government;11.88%;0,46008;3,1;55;
 ISR;Israel;1286;jewish,haredim_jewish;Jaffa;13.50%;secularism;democracy;13.18%;-0,24874;22,2;77;
 ITA;Italy;47105;italian;Rome;7.50%;secularism;hms_government;12.48%;-0,02114;3;59;
 RSI;Italian Social Republic;56713;italian;Rome;60.00%;secularism;presidential_dictatorship;54.90%;1,57;3;59;
@@ -140,7 +140,7 @@ JAM;Jamaica;1385;black_anglo;Jamaica;7.25%;secularism;hms_government;4.10%;-2,31
 JAK;Jammu and Kashmir;5249;indian_muslim,indian;Srinagar;1.00%;secularism;absolute_monarchy;2.63%;-1,5465448;1,2;7;72-61-139
 JAP;Japan;83805;japanese;Edo;17.75%;secularism;hms_government;11.90%;0,15193;1,9;63;255-191-191
 JDO;Jeju-do;;korean;Cheju;13.00%;secularism;democracy;11.90%;-0,40823;0;9;
-JER;Jersey;57;white_anglo;Channel Islands;19.00%;secularism;hms_government;14.75%;0,46008;3,1;60;
+JER;Jersey;57;white_anglo,english;Channel Islands;19.00%;secularism;hms_government;14.75%;0,46008;3,1;60;
 JOR;Jordan;561;sunni_arab;Amman;1.00%;secularism;absolute_monarchy;7.15%;-1,033288;16;51;0-100-0
 KAB;Kabardino-Balkaria ;;russian;Derbent;14.75%;secularism;proletarian_dictatorship;10.28%;-0,671825;5,3;8;176-196-222,communist255-0-0
 KAC;Kachin;;kachin;Putao;0.75%;secularism;presidential_dictatorship;0.68%;-2,5;4;33;
@@ -213,7 +213,7 @@ NKO;North Korea;9471;korean;Pyongyang;13.00%;secularism;proletarian_dictatorship
 NOS;North Ossetia;;ossetian,russian;Vladikavkaz;14.75%;secularism;proletarian_dictatorship;7.43%;-0,671825;5,3;8;245-222-179,communist255-0-0
 NMI;Northen Marinas Islands;;polynesian;Saipan;9.00%;secularism;democracy;12.00%;0,44247;4,4;22;135-206-250
 NCY;Northern Cyprus;;turkish;Famagusta;5.25%;secularism;democracy;3.83%;-2,5;0;10;
-NIR;Northern Ireland;;white_anglo;Belfast;20.50%;secularism;hms_government;14.50%;-1,136524;7;72,4;
+NIR;Northern Ireland;;white_anglo,english;Belfast;20.50%;secularism;hms_government;14.50%;-1,136524;7;72,4;
 NOR;Norway;3265;norwegian;Christiania;19.50%;secularism;hms_government;17.50%;-0,641343;5,2;50;
 OMA;Oman;489;ibad_arab;Muscat;0.50%;secularism;absolute_monarchy;2.13%;-1,708679;12,5;16;
 TUR;Ottoman Empire;21122;turkish;Ankara;3.25%;secularism;presidential_dictatorship;3.83%;-1,287659;8,7;32;
