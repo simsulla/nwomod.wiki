@@ -1,0 +1,3617 @@
+LEVEL;ISO;NAME;ID_1
+1;AFG;Badakhshan;1
+1;AFG;Badghis;2
+1;AFG;Baghlan;3
+1;AFG;Balkh;4
+1;AFG;Bamyan;5
+1;AFG;Daykundi;6
+1;AFG;Farah;7
+1;AFG;Faryab;8
+1;AFG;Ghazni;9
+1;AFG;Ghor;10
+1;AFG;Hilmand;11
+1;AFG;Hirat;12
+1;AFG;Jawzjan;13
+1;AFG;Kabul;14
+1;AFG;Kandahar;15
+1;AFG;Kapisa;16
+1;AFG;Khost;17
+1;AFG;Kunar;18
+1;AFG;Kunduz;19
+1;AFG;Laghman;20
+1;AFG;Logar;21
+1;AFG;Nangarhar;22
+1;AFG;Nimroz;23
+1;AFG;Nuristan;24
+1;AFG;Paktika;25
+1;AFG;Paktya;26
+1;AFG;Panjshir;27
+1;AFG;Parwan;28
+1;AFG;Samangan;29
+1;AFG;Sari Pul;30
+1;AFG;Takhar;31
+1;AFG;Uruzgan;32
+1;AFG;Wardak;33
+1;AFG;Zabul;34
+1;ALB;Berat;1
+1;ALB;DibÃ«r;2
+1;ALB;DurrÃ«s;3
+1;ALB;Elbasan;4
+1;ALB;Fier;5
+1;ALB;GjirokastÃ«r;6
+1;ALB;KorÃ§Ã«;7
+1;ALB;KukÃ«s;8
+1;ALB;LezhÃ«;9
+1;ALB;ShkodÃ«r;10
+1;ALB;TiranÃ«;11
+1;ALB;VlorÃ«;12
+;DZA;AÃ¯n Defla;1
+;DZA;AÃ¯n TÃ©mouchent;2
+;DZA;Adrar;3
+;DZA;Alger;4
+;DZA;Annaba;5
+;DZA;BÃ©char;6
+;DZA;BÃ©jaÃ¯a;7
+;DZA;Batna;8
+;DZA;Biskra;9
+;DZA;Blida;10
+;DZA;Bordj Bou ArrÃ©ridj;11
+;DZA;Bouira;12
+;DZA;BoumerdÃ¨s;13
+;DZA;Chlef;14
+;DZA;Constantine;15
+;DZA;Djelfa;16
+;DZA;El Bayadh;17
+;DZA;El Oued;18
+;DZA;El Tarf;19
+;DZA;GhardaÃ¯a;20
+;DZA;Guelma;21
+;DZA;Illizi;22
+;DZA;Jijel;23
+;DZA;Khenchela;24
+;DZA;Laghouat;25
+;DZA;M'Sila;26
+;DZA;MÃ©dÃ©a;27
+;DZA;Mascara;28
+;DZA;Mila;29
+;DZA;Mostaganem;30
+;DZA;NaÃ¢ma;31
+;DZA;Oran;32
+;DZA;Ouargla;33
+;DZA;Oum el Bouaghi;34
+;DZA;Relizane;35
+;DZA;SÃ©tif;36
+;DZA;SaÃ¯da;37
+;DZA;Sidi Bel AbbÃ¨s;38
+;DZA;Skikda;39
+;DZA;Souk Ahras;40
+;DZA;TÃ©bessa;41
+;DZA;Tamanghasset;42
+;DZA;Tiaret;43
+;DZA;Tindouf;44
+;DZA;Tipaza;45
+;DZA;Tissemsilt;46
+;DZA;Tizi Ouzou;47
+;DZA;Tlemcen;48
+;ASM;Eastern;1
+;ASM;Manu'a;2
+;ASM;Unorganized;3
+;ASM;Western;4
+;AND;Andorra la Vella;1
+;AND;Canillo;2
+;AND;Encamp;3
+;AND;Escaldes-Engordany;4
+;AND;La Massana;5
+;AND;Ordino;6
+;AND;Sant JuliÃ  de LÃ²ria;7
+;AGO;Bengo;1
+;AGO;Benguela;2
+;AGO;BiÃ©;3
+;AGO;Cabinda;4
+;AGO;Cuando Cubango;5
+;AGO;Cuanza Norte;6
+;AGO;Cuanza Sul;7
+;AGO;Cunene;8
+;AGO;HuÃ­la;9
+;AGO;Huambo;10
+;AGO;Luanda;11
+;AGO;Lunda Norte;12
+;AGO;Lunda Sul;13
+;AGO;Malanje;14
+;AGO;Moxico;15
+;AGO;Namibe;16
+;AGO;UÃ­ge;17
+;AGO;Zaire;18
+;ATG;Barbuda;1
+;ATG;Redonda;2
+;ATG;Saint George;3
+;ATG;Saint John;4
+;ATG;Saint Mary;5
+;ATG;Saint Paul;6
+;ATG;Saint Peter;7
+;ATG;Saint Philip;8
+;ARG;Buenos Aires;1
+;ARG;CÃ³rdoba;2
+;ARG;Catamarca;3
+;ARG;Chaco;4
+;ARG;Chubut;5
+;ARG;Ciudad de Buenos Aires;6
+;ARG;Corrientes;7
+;ARG;Entre RÃ­os;8
+;ARG;Formosa;9
+;ARG;Jujuy;10
+;ARG;La Pampa;11
+;ARG;La Rioja;12
+;ARG;Mendoza;13
+;ARG;Misiones;14
+;ARG;NeuquÃ©n;15
+;ARG;RÃ­o Negro;16
+;ARG;Salta;17
+;ARG;San Juan;18
+;ARG;San Luis;19
+;ARG;Santa Cruz;20
+;ARG;Santa Fe;21
+;ARG;Santiago del Estero;22
+;ARG;Tierra del Fuego;23
+;ARG;TucumÃ¡n;24
+;ARM;Aragatsotn;1
+;ARM;Ararat;2
+;ARM;Armavir;3
+;ARM;Erevan;4
+;ARM;Gegharkunik;5
+;ARM;Kotayk;6
+;ARM;Lori;7
+;ARM;Shirak;8
+;ARM;Syunik;9
+;ARM;Tavush;10
+;ARM;Vayots Dzor;11
+;AUS;Ashmore and Cartier Islands;1
+;AUS;Australian Capital Territory;2
+;AUS;Coral Sea Islands;3
+;AUS;Jervis Bay Territory;4
+;AUS;New South Wales;5
+;AUS;Northern Territory;6
+;AUS;Queensland;7
+;AUS;South Australia;8
+;AUS;Tasmania;9
+;AUS;Victoria;10
+;AUS;Western Australia;11
+;AUT;Burgenland;1
+;AUT;KÃ¤rnten;2
+;AUT;NiederÃ¶sterreich;3
+;AUT;OberÃ¶sterreich;4
+;AUT;OberÃ¶sterreich;4
+;AUT;Salzburg;5
+;AUT;Steiermark;6
+;AUT;Tirol;7
+;AUT;Vorarlberg;8
+;AUT;Vorarlberg;8
+;AUT;Wien;9
+;AZE;Absheron;1
+;AZE;Aran;2
+;AZE;Daglig-Shirvan;3
+;AZE;Ganja-Qazakh;4
+;AZE;Kalbajar-Lachin;5
+;AZE;Lankaran;6
+;AZE;Nakhchivan;7
+;AZE;Quba-Khachmaz;8
+;AZE;Shaki-Zaqatala;9
+;AZE;Yukhari-Karabakh;10
+;BHS;Acklins;1
+;BHS;Berry Islands;2
+;BHS;Biminis;3
+;BHS;Black Point;4
+;BHS;Cat Island;5
+;BHS;Central Abaco;6
+;BHS;Central Andros;7
+;BHS;Central Eleuthera;8
+;BHS;City of Freeport;9
+;BHS;Crooked Island;10
+;BHS;East Grand Bahama;11
+;BHS;Exuma;12
+;BHS;Grand Cay;13
+;BHS;Harbour Island;14
+;BHS;Hope Town;15
+;BHS;Inagua;16
+;BHS;Long Island;17
+;BHS;Mangrove Cay;18
+;BHS;Mayaguana;19
+;BHS;Moore's Island;20
+;BHS;New Providence;21
+;BHS;North Abaco;22
+;BHS;North Andros;23
+;BHS;North Eleuthera;24
+;BHS;Ragged Island;25
+;BHS;Rum Cay;26
+;BHS;San Salvador;27
+;BHS;South Abaco;28
+;BHS;South Andros;29
+;BHS;South Eleuthera;30
+;BHS;Spanish Wells;31
+;BHS;West Grand Bahama;32
+;BHR;Capital;1
+;BHR;Central;2
+;BHR;Muharraq;3
+;BHR;Northern;4
+;BHR;Southern;5
+;BGD;Barisal;1
+;BGD;Chittagong;2
+;BGD;Dhaka;3
+;BGD;Khulna;4
+;BGD;Rajshahi;5
+;BGD;Rangpur;6
+;BGD;Sylhet;7
+;BRB;Christ Church;1
+;BRB;Saint Andrew;2
+;BRB;Saint George;3
+;BRB;Saint James;4
+;BRB;Saint John;5
+;BRB;Saint Joseph;6
+;BRB;Saint Lucy;7
+;BRB;Saint Michael;8
+;BRB;Saint Peter;9
+;BRB;Saint Philip;10
+;BRB;Saint Thomas;11
+;BLR;Brest;1
+;BLR;Homyel';2
+;BLR;Hrodna;3
+;BLR;Mahilyow;4
+;BLR;Minsk;5
+;BLR;Vitsyebsk;6
+;BEL;Bruxelles;1
+;BEL;Vlaanderen;2
+;BEL;Wallonie;3
+;BLZ;Belize;1
+;BLZ;Cayo;2
+;BLZ;Corozal;3
+;BLZ;Orange Walk;4
+;BLZ;Stann Creek;5
+;BLZ;Toledo;6
+;BEN;Alibori;1
+;BEN;Atakora;2
+;BEN;Atlantique;3
+;BEN;Borgou;4
+;BEN;Collines;5
+;BEN;Donga;6
+;BEN;Kouffo;7
+;BEN;Littoral;8
+;BEN;Mono;9
+;BEN;OuÃ©mÃ©;10
+;BEN;Plateau;11
+;BEN;Zou;12
+;BMU;Devonshire;1
+;BMU;Hamilton Municipality;2
+;BMU;Hamilton;3
+;BMU;Paget;4
+;BMU;Pembroke;5
+;BMU;Saint George's;6
+;BMU;Saint George municipality;7
+;BMU;Sandys;8
+;BMU;Smiths;9
+;BMU;Southampton;10
+;BMU;Warwick;11
+;BTN;Bumthang;1
+;BTN;Chhukha;2
+;BTN;Dagana;3
+;BTN;Gasa;4
+;BTN;Haa;5
+;BTN;Lhuentse;6
+;BTN;Monggar;7
+;BTN;Paro;8
+;BTN;Pemagatshel;9
+;BTN;Punakha;10
+;BTN;Samdrupjongkhar;11
+;BTN;Samtse;12
+;BTN;Sarpang;13
+;BTN;Thimphu;14
+;BTN;Trashigang;15
+;BTN;Trongsa;16
+;BTN;Tsirang;17
+;BTN;Wangduephodrang;18
+;BTN;Yangtse;19
+;BTN;Zhemgang;20
+;BOL;Chuquisaca;1
+;BOL;Cochabamba;2
+;BOL;El Beni;3
+;BOL;La Paz;4
+;BOL;Oruro;5
+;BOL;Pando;6
+;BOL;PotosÃ­;7
+;BOL;Santa Cruz;8
+;BOL;Tarija;9
+;BES;Bonaire;1
+;BES;Saba;2
+;BES;Sint Eustatius;3
+;BIH;BrÄko;1
+;BIH;Federacija Bosna i Hercegovina;2
+;BIH;Repuplika Srpska;3
+;BWA;Central;1
+;BWA;Chobe;2
+;BWA;Francistown;3
+;BWA;Gaborone;4
+;BWA;Ghanzi;5
+;BWA;Jwaneng;6
+;BWA;Kgalagadi;7
+;BWA;Kgatleng;8
+;BWA;Kweneng;9
+;BWA;Lobatse;10
+;BWA;North-East;11
+;BWA;North-West;12
+;BWA;Selibe Phikwe;13
+;BWA;South-East;14
+;BWA;Southern;15
+;BWA;Sowa;16
+;BRA;Acre;1
+;BRA;Alagoas;2
+;BRA;AmapÃ¡;3
+;BRA;Amazonas;4
+;BRA;Bahia;5
+;BRA;CearÃ¡;6
+;BRA;Distrito Federal;7
+;BRA;EspÃ­rito Santo;8
+;BRA;GoiÃ¡s;9
+;BRA;MaranhÃ£o;10
+;BRA;Mato Grosso do Sul;11
+;BRA;Mato Grosso;12
+;BRA;Minas Gerais;13
+;BRA;ParÃ¡;14
+;BRA;ParaÃ­ba;15
+;BRA;ParanÃ¡;16
+;BRA;Pernambuco;17
+;BRA;PiauÃ­;18
+;BRA;Rio de Janeiro;19
+;BRA;Rio Grande do Norte;20
+;BRA;Rio Grande do Sul;21
+;BRA;RondÃ´nia;22
+;BRA;Roraima;23
+;BRA;SÃ£o Paulo;24
+;BRA;Santa Catarina;25
+;BRA;Sergipe;26
+;BRA;Tocantins;27
+;VGB;Anegada;1
+;VGB;Jost Van Dyke;2
+;VGB;Other Islands;3
+;VGB;Tortola;4
+;VGB;Virgin Gorda;5
+;BRN;Belait;1
+;BRN;Brunei and Muara;2
+;BRN;Temburong;3
+;BRN;Tutong;4
+;BGR;Blagoevgrad;1
+;BGR;Burgas;2
+;BGR;Dobrich;3
+;BGR;Gabrovo;4
+;BGR;Grad Sofiya;5
+;BGR;Haskovo;6
+;BGR;Kardzhali;7
+;BGR;Kyustendil;8
+;BGR;Lovech;9
+;BGR;Montana;10
+;BGR;Pazardzhik;11
+;BGR;Pernik;12
+;BGR;Pleven;13
+;BGR;Plovdiv;14
+;BGR;Razgrad;15
+;BGR;Ruse;16
+;BGR;Shumen;17
+;BGR;Silistra;18
+;BGR;Sliven;19
+;BGR;Smolyan;20
+;BGR;Sofia;21
+;BGR;Stara Zagora;22
+;BGR;Targovishte;23
+;BGR;Varna;24
+;BGR;Veliko Tarnovo;25
+;BGR;Vidin;26
+;BGR;Vratsa;27
+;BGR;Yambol;28
+;BFA;Boucle du Mouhoun;1
+;BFA;Cascades;2
+;BFA;Centre-Est;3
+;BFA;Centre-Nord;4
+;BFA;Centre-Ouest;5
+;BFA;Centre-Sud;6
+;BFA;Centre;7
+;BFA;Est;8
+;BFA;Haut-Bassins;9
+;BFA;Nord;10
+;BFA;Plateau-Central;11
+;BFA;Sahel;12
+;BFA;Sud-Ouest;13
+;BDI;Bubanza;1
+;BDI;Bujumbura Mairie;2
+;BDI;Bujumbura Rural;3
+;BDI;Bururi;4
+;BDI;Cankuzo;5
+;BDI;Cibitoke;6
+;BDI;Gitega;7
+;BDI;Karuzi;8
+;BDI;Kayanza;9
+;BDI;Kirundo;10
+;BDI;Makamba;11
+;BDI;Muramvya;12
+;BDI;Muyinga;13
+;BDI;Mwaro;14
+;BDI;Ngozi;15
+;BDI;Rutana;16
+;BDI;Ruyigi;17
+;KHM;BÃ¢ntÃ©ay MÃ©anchey;1
+;KHM;BatdÃ¢mbÃ¢ng;2
+;KHM;KÃ¢mpÃ´t;3
+;KHM;KÃ¢mpÃ³ng Cham;4
+;KHM;KÃ¢mpÃ³ng Chhnang;5
+;KHM;KÃ¢mpÃ³ng SpÅ“;6
+;KHM;KÃ¢mpÃ³ng Thum;7
+;KHM;KÃ¢ndal;8
+;KHM;KaÃ´h Kong;9
+;KHM;Kep;10
+;KHM;KrÃ¢chÃ©h;11
+;KHM;Krong Pailin;12
+;KHM;Krong Preah Sihanouk;13
+;KHM;MÃ´ndÃ³l Kiri;14
+;KHM;Otdar Mean Chey;15
+;KHM;Phnom Penh;16
+;KHM;Pouthisat;17
+;KHM;Preah VihÃ©ar;18
+;KHM;Prey VÃªng;19
+;KHM;RÃ´tÃ¢nÃ´kiri;20
+;KHM;SiemrÃ©ab;21
+;KHM;StÅ“ng TrÃªng;22
+;KHM;Svay Rieng;23
+;KHM;TakÃªv;24
+;KHM;Tbong Khmum;25
+;CMR;Adamaoua;1
+;CMR;Centre;2
+;CMR;Est;3
+;CMR;ExtrÃªme-Nord;4
+;CMR;Littoral;5
+;CMR;Nord-Ouest;6
+;CMR;Nord;7
+;CMR;Ouest;8
+;CMR;Sud-Ouest;9
+;CMR;Sud;10
+;CAN;Alberta;1
+;CAN;British Columbia;2
+;CAN;Manitoba;3
+;CAN;New Brunswick;4
+;CAN;Newfoundland and Labrador;5
+;CAN;Northwest Territories;6
+;CAN;Nova Scotia;7
+;CAN;Nunavut;8
+;CAN;Nunavut;8
+;CAN;Nunavut;8
+;CAN;Ontario;9
+;CAN;Prince Edward Island;10
+;CAN;QuÃ©bec;11
+;CAN;Saskatchewan;12
+;CAN;Yukon;13
+;CPV;Boa Vista;1
+;CPV;Brava;2
+;CPV;Maio;3
+;CPV;Mosteiros;4
+;CPV;PaÃºl;5
+;CPV;Porto Novo;6
+;CPV;Praia;7
+;CPV;Ribeira Brava;8
+;CPV;Ribeira Grande de Santiago;9
+;CPV;Ribeira Grande;10
+;CPV;SÃ£o Domingos;11
+;CPV;SÃ£o Filipe;12
+;CPV;SÃ£o LourenÃ§o dos Ã“rgÃ£os;13
+;CPV;SÃ£o Miguel;14
+;CPV;SÃ£o Salvador do Mundo;15
+;CPV;SÃ£o Vicente;16
+;CPV;Sal;17
+;CPV;Santa Catarina do Fogo;18
+;CPV;Santa Catarina;19
+;CPV;Santa Cruz;20
+;CPV;Tarrafal de SÃ£o Nicolau;21
+;CPV;Tarrafal;22
+;CYM;Bodden Town;1
+;CYM;Cayman Brac;2
+;CYM;East End;3
+;CYM;George Town;4
+;CYM;Little Cayman;5
+;CYM;North Side;6
+;CYM;West Bay;7
+;CAF;Bamingui-Bangoran;1
+;CAF;Bangui;2
+;CAF;Basse-Kotto;3
+;CAF;Haut-Mbomou;4
+;CAF;Haute-Kotto;5
+;CAF;KÃ©mo;6
+;CAF;Lobaye;7
+;CAF;MambÃ©rÃ©-KadÃ©Ã¯;8
+;CAF;Mbomou;9
+;CAF;Nana-GrÃ©bizi;10
+;CAF;Nana-MambÃ©rÃ©;11
+;CAF;Ombella-M'Poko;12
+;CAF;Ouaka;13
+;CAF;Ouham-PendÃ©;14
+;CAF;Ouham;15
+;CAF;Sangha-MbaÃ©rÃ©;16
+;CAF;Vakaga;17
+;TCD;Barh el Ghazel;1
+;TCD;Batha;2
+;TCD;Borkou;3
+;TCD;Chari-Baguirmi;4
+;TCD;Ennedi Est;5
+;TCD;Ennedi Ouest;6
+;TCD;GuÃ©ra;7
+;TCD;Hadjer-Lamis;8
+;TCD;Kanem;9
+;TCD;Lac;10
+;TCD;Logone Occidental;11
+;TCD;Logone Oriental;12
+;TCD;Mandoul;13
+;TCD;Mayo-Kebbi Est;14
+;TCD;Mayo-Kebbi Ouest;15
+;TCD;Moyen-Chari;16
+;TCD;OuaddaÃ¯;17
+;TCD;Salamat;18
+;TCD;Sila;19
+;TCD;TandjilÃ©;20
+;TCD;Tibesti;21
+;TCD;Ville de N'Djamena;22
+;TCD;Wadi Fira;23
+;CHL;AisÃ©n del General Carlos IbÃ¡Ã±ez del Campo;1
+;CHL;Antofagasta;2
+;CHL;AraucanÃ­a;3
+;CHL;Arica y Parinacota;4
+;CHL;Atacama;5
+;CHL;BÃ­o-BÃ­o;6
+;CHL;Coquimbo;7
+;CHL;Libertador General Bernardo O'Higgins;8
+;CHL;Los Lagos;9
+;CHL;Los RÃ­os;10
+;CHL;Magallanes y AntÃ¡rtica Chilena;11
+;CHL;Magallanes y AntÃ¡rtica Chilena;11
+;CHL;Maule;12
+;CHL;RegiÃ³n Metropolitana de Santiago;13
+;CHL;TarapacÃ¡;14
+;CHL;ValparaÃ­so;15
+;CHN;Anhui;1
+;CHN;Beijing;2
+;CHN;Chongqing;3
+;CHN;Fujian;4
+;CHN;Gansu;5
+;CHN;Guangdong;6
+;CHN;Guangxi;7
+;CHN;Guizhou;8
+;CHN;Hainan;9
+;CHN;Hebei;10
+;CHN;Heilongjiang;11
+;CHN;Henan;12
+;CHN;Hubei;13
+;CHN;Hunan;14
+;CHN;Jiangsu;15
+;CHN;Jiangxi;16
+;CHN;Jilin;17
+;CHN;Liaoning;18
+;CHN;Nei Mongol;19
+;CHN;Ningxia Hui;20
+;CHN;Qinghai;21
+;CHN;Shaanxi;22
+;CHN;Shandong;23
+;CHN;Shanghai;24
+;CHN;Shanxi;25
+;CHN;Sichuan;26
+;CHN;Tianjin;27
+;CHN;Xinjiang Uygur;28
+;CHN;Xizang;29
+;CHN;Yunnan;30
+;CHN;Zhejiang;31
+;COL;Amazonas;1
+;COL;Antioquia;2
+;COL;Arauca;3
+;COL;AtlÃ¡ntico;4
+;COL;BolÃ­var;5
+;COL;BoyacÃ¡;6
+;COL;CÃ³rdoba;7
+;COL;Caldas;8
+;COL;CaquetÃ¡;9
+;COL;Casanare;10
+;COL;Cauca;11
+;COL;Cesar;12
+;COL;ChocÃ³;13
+;COL;Cundinamarca;14
+;COL;GuainÃ­a;15
+;COL;Guaviare;16
+;COL;Huila;17
+;COL;La Guajira;18
+;COL;Magdalena;19
+;COL;Meta;20
+;COL;NariÃ±o;21
+;COL;Norte de Santander;22
+;COL;Putumayo;23
+;COL;QuindÃ­o;24
+;COL;Risaralda;25
+;COL;San AndrÃ©s y Providencia;26
+;COL;Santander;27
+;COL;Sucre;28
+;COL;Tolima;29
+;COL;Valle del Cauca;30
+;COL;VaupÃ©s;31
+;COL;Vichada;32
+;COM;Mwali;1
+;COM;NjazÃ­dja;2
+;COM;Nzwani;3
+;CRI;Alajuela;1
+;CRI;Cartago;2
+;CRI;Guanacaste;3
+;CRI;Heredia;4
+;CRI;LimÃ³n;5
+;CRI;Puntarenas;6
+;CRI;San JosÃ©;7
+;CIV;Abidjan;1
+;CIV;Bas-Sassandra;2
+;CIV;ComoÃ©;3
+;CIV;DenguÃ©lÃ©;4
+;CIV;GÃ´h-Djiboua;5
+;CIV;Lacs;6
+;CIV;Lagunes;7
+;CIV;Montagnes;8
+;CIV;Sassandra-MarahouÃ©;9
+;CIV;Savanes;10
+;CIV;VallÃ©e du Bandama;11
+;CIV;Woroba;12
+;CIV;Yamoussoukro;13
+;CIV;Zanzan;14
+;HRV;Å ibensko-Kninska;1
+;HRV;Bjelovarska-Bilogorska;2
+;HRV;Brodsko-Posavska;3
+;HRV;Dubrovacko-Neretvanska;4
+;HRV;Grad Zagreb;5
+;HRV;Istarska;6
+;HRV;Karlovacka;7
+;HRV;KoprivniÄko-KriÅ¾evaÄka;8
+;HRV;Krapinsko-Zagorska;9
+;HRV;Licko-Senjska;10
+;HRV;Medimurska;11
+;HRV;Osjecko-Baranjska;12
+;HRV;PoÅ¾eÅ¡ko-Slavonska;13
+;HRV;Primorsko-Goranska;14
+;HRV;Sisacko-Moslavacka;15
+;HRV;Splitsko-Dalmatinska;16
+;HRV;VaraÅ¾dinska;17
+;HRV;Viroviticko-Podravska;18
+;HRV;Vukovarsko-Srijemska;19
+;HRV;Zadarska;20
+;HRV;ZagrebaÄka;21
+;CUB;CamagÃ¼ey;1
+;CUB;Ciego de Ãvila;2
+;CUB;Cienfuegos;3
+;CUB;Ciudad de la Habana;4
+;CUB;Granma;5
+;CUB;GuantÃ¡namo;6
+;CUB;HolguÃ­n;7
+;CUB;Isla de la Juventud;8
+;CUB;La Habana;9
+;CUB;Las Tunas;10
+;CUB;Matanzas;11
+;CUB;Mayabeque;12
+;CUB;Pinar del RÃ­o;13
+;CUB;Sancti SpÃ­ritus;14
+;CUB;Santiago de Cuba;15
+;CUB;Villa Clara;16
+;CYP;Famagusta;1
+;CYP;Larnaca;2
+;CYP;Limassol;3
+;CYP;Nicosia;4
+;CYP;Paphos;5
+;CZE;ÃšsteckÃ½;1
+;CZE;JihoÄeskÃ½;2
+;CZE;JihomoravskÃ½;3
+;CZE;KarlovarskÃ½;4
+;CZE;KrÃ¡lovÃ©hradeckÃ½;5
+;CZE;Kraj VysoÄina;6
+;CZE;LibereckÃ½;7
+;CZE;MoravskoslezskÃ½;8
+;CZE;OlomouckÃ½;9
+;CZE;PardubickÃ½;10
+;CZE;PlzeÅˆskÃ½;11
+;CZE;Prague;12
+;CZE;StÅ™edoÄeskÃ½;13
+;CZE;ZlÃ­nskÃ½;14
+;COD;Ã‰quateur;1
+;COD;Bandundu;2
+;COD;Bas-Congo;3
+;COD;KasaÃ¯-Occidental;4
+;COD;KasaÃ¯-Oriental;5
+;COD;Katanga;6
+;COD;Kinshasa City;7
+;COD;Kivu;8
+;COD;Orientale;9
+;DNK;Hovedstaden;1
+;DNK;Midtjylland;2
+;DNK;Nordjylland;3
+;DNK;SjÃ¦lland;4
+;DNK;Syddanmark;5
+;DJI;Ali Sabieh;1
+;DJI;Dikhil;2
+;DJI;Djibouti;3
+;DJI;Obock;4
+;DJI;Tadjourah;5
+;DOM;Azua;1
+;DOM;Bahoruco;2
+;DOM;Barahona;3
+;DOM;DajabÃ³n;4
+;DOM;Distrito Nacional;5
+;DOM;Duarte;6
+;DOM;El Seybo;7
+;DOM;Espaillat;8
+;DOM;Hato Mayor;9
+;DOM;Independencia;10
+;DOM;La Altagracia;11
+;DOM;La Estrelleta;12
+;DOM;La Romana;13
+;DOM;La Vega;14
+;DOM;MarÃ­a Trinidad SÃ¡nchez;15
+;DOM;MonseÃ±or Nouel;16
+;DOM;Monte Cristi;17
+;DOM;Monte Plata;18
+;DOM;Pedernales;19
+;DOM;Peravia;20
+;DOM;Puerto Plata;21
+;DOM;SÃ¡nchez RamÃ­rez;22
+;DOM;Salcedo;23
+;DOM;SamanÃ¡;24
+;DOM;San CristÃ³bal;25
+;DOM;San JosÃ© de Ocoa;26
+;DOM;San Juan;27
+;DOM;San Pedro de MacorÃ­s;28
+;DOM;Santiago RodrÃ­guez;29
+;DOM;Santiago;30
+;DOM;Santo Domingo;31
+;DOM;Valverde;32
+;DMA;Saint Andrew;1
+;DMA;Saint David;2
+;DMA;Saint George;3
+;DMA;Saint John;4
+;DMA;Saint Joseph;5
+;DMA;Saint Luke;6
+;DMA;Saint Mark;7
+;DMA;Saint Patrick;8
+;DMA;Saint Paul;9
+;DMA;Saint Peter;10
+;ECU;Azuay;1
+;ECU;Bolivar;2
+;ECU;CaÃ±ar;3
+;ECU;Carchi;4
+;ECU;Chimborazo;5
+;ECU;Cotopaxi;6
+;ECU;El Oro;7
+;ECU;Esmeraldas;8
+;ECU;GalÃ¡pagos;9
+;ECU;Guayas;10
+;ECU;Imbabura;11
+;ECU;Loja;12
+;ECU;Los Rios;13
+;ECU;Manabi;14
+;ECU;Morona Santiago;15
+;ECU;Napo;16
+;ECU;Orellana;17
+;ECU;Pastaza;18
+;ECU;Pichincha;19
+;ECU;Santa Elena;20
+;ECU;Santo Domingo de los TsÃ¡chilas;21
+;ECU;Sucumbios;22
+;ECU;Tungurahua;23
+;ECU;Zamora Chinchipe;24
+;EGY;Ad Daqahliyah;1
+;EGY;Al Bahr al Ahmar;2
+;EGY;Al Buhayrah;3
+;EGY;Al Fayyum;4
+;EGY;Al Gharbiyah;5
+;EGY;Al Iskandariyah;6
+;EGY;Al Isma`iliyah;7
+;EGY;Al Jizah;8
+;EGY;Al Minufiyah;9
+;EGY;Al Minya;10
+;EGY;Al Qahirah;11
+;EGY;Al Qahirah;11
+;EGY;Al Qalyubiyah;12
+;EGY;Al Uqsur;13
+;EGY;Al Wadi al Jadid;14
+;EGY;As Suways;15
+;EGY;Ash Sharqiyah;16
+;EGY;Aswan;17
+;EGY;Asyut;18
+;EGY;Bani Suwayf;19
+;EGY;Bur Sa`id;20
+;EGY;Dumyat;21
+;EGY;Janub Sina';22
+;EGY;Kafr ash Shaykh;23
+;EGY;Matrouh;24
+;EGY;Qina;25
+;EGY;Shamal Sina';26
+;EGY;Suhaj;27
+;SLV;AhuachapÃ¡n;1
+;SLV;CabaÃ±as;2
+;SLV;Chalatenango;3
+;SLV;CuscatlÃ¡n;4
+;SLV;La Libertad;5
+;SLV;La Paz;6
+;SLV;La UniÃ³n;7
+;SLV;MorazÃ¡n;8
+;SLV;San Miguel;9
+;SLV;San Salvador;10
+;SLV;San Vicente;11
+;SLV;Santa Ana;12
+;SLV;Sonsonate;13
+;SLV;UsulutÃ¡n;14
+;GNQ;AnnobÃ³n;1
+;GNQ;Bioko Norte;2
+;GNQ;Bioko Sur;3
+;GNQ;Centro Sur;4
+;GNQ;KiÃ©-Ntem;5
+;GNQ;Litoral;6
+;GNQ;Wele-Nzas;7
+;ERI;Anseba;1
+;ERI;Debubawi Keyih Bahri;2
+;ERI;Debub;3
+;ERI;Gash Barka;4
+;ERI;Maekel;5
+;ERI;Semenawi Keyih Bahri;6
+;EST;Harju;1
+;EST;Hiiu;2
+;EST;Ida-Viru;3
+;EST;JÃ¤rva;4
+;EST;JÃµgeva;5
+;EST;LÃ¤Ã¤ne-Viru;6
+;EST;LÃ¤Ã¤ne;7
+;EST;PÃ¤rnu;8
+;EST;PÃµlva;9
+;EST;Peipsi;10
+;EST;Rapla;11
+;EST;Saare;12
+;EST;Tartu;13
+;EST;VÃµru;14
+;EST;Valga;15
+;EST;Viljandi;16
+;ETH;Addis Abeba;1
+;ETH;Afar;2
+;ETH;Amhara;3
+;ETH;Benshangul-Gumaz;4
+;ETH;Dire Dawa;5
+;ETH;Gambela Peoples;6
+;ETH;Harari People;7
+;ETH;Oromia;8
+;ETH;Somali;9
+;ETH;"Southern Nations, Nationalities and Peoples";10
+;ETH;Tigray;11
+;FRO;Eysturoyar;1
+;FRO;NorderÃ¸erne;2
+;FRO;Sandoyar;3
+;FRO;Streymoyar;4
+;FRO;SuÃ°uroyar;5
+;FRO;VÃ¥gÃ¸;6
+;FJI;Central;1
+;FJI;Eastern;2
+;FJI;Northern;3
+;FJI;Rotuma;4
+;FJI;Western;5
+;FIN;Eastern Finland;1
+;FIN;Lapland;2
+;FIN;Oulu;3
+;FIN;Southern Finland;4
+;FIN;Western Finland;5
+;FRA;Alsace;1
+;FRA;Aquitaine;2
+;FRA;Auvergne;3
+;FRA;ÃŽle-de-France;4
+;FRA;Basse-Normandie;5
+;FRA;Bourgogne;6
+;FRA;Bretagne;7
+;FRA;Centre;8
+;FRA;Champagne-Ardenne;9
+;FRA;Corse;10
+;FRA;Franche-ComtÃ©;11
+;FRA;Haute-Normandie;12
+;FRA;Languedoc-Roussillon;13
+;FRA;Limousin;14
+;FRA;Lorraine;15
+;FRA;Midi-PyrÃ©nÃ©es;16
+;FRA;Nord-Pas-de-Calais;17
+;FRA;Pays de la Loire;18
+;FRA;Picardie;19
+;FRA;Poitou-Charentes;20
+;FRA;Provence-Alpes-CÃ´te d'Azur;21
+;FRA;RhÃ´ne-Alpes;22
+;GUF;Cayenne;1
+;GUF;Saint-Laurent-du-Maroni;2
+;PYF;ÃŽles Australes;1
+;PYF;ÃŽles du Vent;2
+;PYF;ÃŽles Marquises;3
+;PYF;ÃŽles Sous-le-Vent;4
+;PYF;ÃŽles Tuamotu-Gambier;5
+;ATF;ÃŽles Ã‰parses;1
+;ATF;ÃŽles Crozet;2
+;ATF;ÃŽles Saint Paul et Amsterdam;3
+;ATF;Kerguelen;4
+;GAB;Estuaire;1
+;GAB;Haut-OgoouÃ©;2
+;GAB;Moyen-OgoouÃ©;3
+;GAB;NgouniÃ©;4
+;GAB;Nyanga;5
+;GAB;OgoouÃ©-Ivindo;6
+;GAB;OgoouÃ©-Lolo;7
+;GAB;OgoouÃ©-Maritime;8
+;GAB;Wouleu-Ntem;9
+;GMB;Banjul;1
+;GMB;Lower River;2
+;GMB;Maccarthy Island;3
+;GMB;North Bank;4
+;GMB;Upper River;5
+;GMB;Western;6
+;GEO;Abkhazia;1
+;GEO;Ajaria;2
+;GEO;Guria;3
+;GEO;Imereti;4
+;GEO;Kakheti;5
+;GEO;Kvemo Kartli;6
+;GEO;Mtskheta-Mtianeti;7
+;GEO;Racha-Lechkhumi-Kvemo Svaneti;8
+;GEO;Samegrelo-Zemo Svaneti;9
+;GEO;Samtskhe-Javakheti;10
+;GEO;Shida Kartli;11
+;GEO;Tbilisi;12
+;DEU;Baden-WÃ¼rttemberg;1
+;DEU;Bayern;2
+;DEU;Berlin;3
+;DEU;Brandenburg;4
+;DEU;Bremen;5
+;DEU;Hamburg;6
+;DEU;Hessen;7
+;DEU;Mecklenburg-Vorpommern;8
+;DEU;Niedersachsen;9
+;DEU;Nordrhein-Westfalen;10
+;DEU;Rheinland-Pfalz;11
+;DEU;Saarland;12
+;DEU;Sachsen-Anhalt;13
+;DEU;Sachsen;14
+;DEU;Schleswig-Holstein;15
+;DEU;ThÃ¼ringen;16
+;GHA;Ashanti;1
+;GHA;Brong Ahafo;2
+;GHA;Central;3
+;GHA;Eastern;4
+;GHA;Greater Accra;5
+;GHA;Northern;6
+;GHA;Upper East;7
+;GHA;Upper West;8
+;GHA;Volta;9
+;GHA;Western;10
+;GRC;Aegean;1
+;GRC;Athos;2
+;GRC;Attica;3
+;GRC;Crete;4
+;GRC;Epirus and Western Macedonia;5
+;GRC;Macedonia and Thrace;6
+;GRC;"Peloponnese, Western Greece and the Ionian Islands";7
+;GRC;Thessaly and Central Greece;8
+;GRL;Kujalleq;1
+;GRL;Northeast Greenland National Park;2
+;GRL;Qaasuitsup;3
+;GRL;Qeqqata;4
+;GRL;Sermersooq;5
+;GRD;Carriacou;1
+;GRD;Saint Andrew;2
+;GRD;Saint David;3
+;GRD;Saint George;4
+;GRD;Saint John;5
+;GRD;Saint Mark;6
+;GRD;Saint Patrick;7
+;GLP;Basse-Terre;1
+;GLP;Pointe-Ã -Pitre;2
+;GUM;Agana Heights;1
+;GUM;Agat;2
+;GUM;Asan;3
+;GUM;Barrigada;4
+;GUM;Chalan-Pago-Ordot;5
+;GUM;Dededo;6
+;GUM;HagÃ¥tÃ±a;7
+;GUM;Inarajan;8
+;GUM;Mangilao;9
+;GUM;Merizo;10
+;GUM;Mongmong-Toto-Maite;11
+;GUM;Piti;12
+;GUM;Santa Rita;13
+;GUM;Sinajana;14
+;GUM;Talofofo;15
+;GUM;Tamuning;16
+;GUM;Umatac;17
+;GUM;Yigo;18
+;GUM;Yona;19
+;GTM;Alta Verapaz;1
+;GTM;Baja Verapaz;2
+;GTM;Chimaltenango;3
+;GTM;Chiquimula;4
+;GTM;El Progreso;5
+;GTM;Escuintla;6
+;GTM;Guatemala;7
+;GTM;Huehuetenango;8
+;GTM;Izabal;9
+;GTM;Jalapa;10
+;GTM;Jutiapa;11
+;GTM;PetÃ©n;12
+;GTM;Quezaltenango;13
+;GTM;QuichÃ©;14
+;GTM;Retalhuleu;15
+;GTM;SacatepÃ©quez;16
+;GTM;San Marcos;17
+;GTM;Santa Rosa;18
+;GTM;SololÃ¡;19
+;GTM;SuchitepÃ©quez;20
+;GTM;TotonicapÃ¡n;21
+;GTM;Zacapa;22
+;GGY;"Alderney;1
+;;;
+;;;
+;;;
+;;;Parish
+;GGY;Brecqhou;2
+;;;Parish
+;GGY;"Castel;3
+;;;
+;;;Parish
+;GGY;Forest;4
+;;;Parish
+;GGY;"Herm;5
+;;;
+;;;Parish
+;GGY;"Jethou;6
+;;;
+;;;Parish
+;GGY;Saint Andrew;7
+;;;Parish
+;GGY;"Saint Martin;8
+;;;
+;;;Parish
+;GGY;Saint Peter Port;9
+;;;Parish
+;GGY;Saint Pierre du Bois;10
+;;;Parish
+;GGY;Saint Sampson;11
+;;;Parish
+;GGY;Saint Saviour;12
+;;;Parish
+;GGY;"Sark;13
+;;;
+;;;Parish
+;GGY;Torteval;14
+;;;Parish
+;GGY;"Vale;15
+;;;
+;;;Parish
+;GNB;BafatÃ¡;1
+;GNB;Biombo;2
+;GNB;Bissau;3
+;GNB;Bolama;4
+;GNB;Cacheu;5
+;GNB;GabÃº;6
+;GNB;Oio;7
+;GNB;Quinara;8
+;GNB;Tombali;9
+;GIN;BokÃ©;1
+;GIN;Conakry;2
+;GIN;Faranah;3
+;GIN;Kankan;4
+;GIN;Kindia;5
+;GIN;LabÃ©;6
+;GIN;Mamou;7
+;GIN;NzÃ©rÃ©korÃ©;8
+;GUY;Barima-Waini;1
+;GUY;Cuyuni-Mazaruni;2
+;GUY;Demerara-Mahaica;3
+;GUY;East Berbice-Corentyne;4
+;GUY;Essequibo Islands-West Demerara;5
+;GUY;Mahaica-Berbice;6
+;GUY;Pomeroon-Supenaam;7
+;GUY;Potaro-Siparuni;8
+;GUY;Upper Demerara-Berbice;9
+;GUY;Upper Takutu-Upper Essequibo;10
+;HTI;Centre;1
+;HTI;Grand'Anse;2
+;HTI;L'Artibonite;3
+;HTI;Nippes;4
+;HTI;Nord-Est;5
+;HTI;Nord-Ouest;6
+;HTI;Nord;7
+;HTI;Ouest;8
+;HTI;Sud-Est;9
+;HTI;Sud;10
+;HND;AtlÃ¡ntida;1
+;HND;Choluteca;2
+;HND;ColÃ³n;3
+;HND;Comayagua;4
+;HND;CopÃ¡n;5
+;HND;CortÃ©s;6
+;HND;El ParaÃ­so;7
+;HND;Francisco MorazÃ¡n;8
+;HND;Gracias a Dios;9
+;HND;IntibucÃ¡;10
+;HND;Islas de la BahÃ­a;11
+;HND;La Paz;12
+;HND;Lempira;13
+;HND;Ocotepeque;14
+;HND;Olancho;15
+;HND;Santa BÃ¡rbara;16
+;HND;Valle;17
+;HND;Yoro;18
+;HKG;Central and Western;1
+;HKG;Eastern;2
+;HKG;Islands;3
+;HKG;Kowloon City;4
+;HKG;Kwai Tsing;5
+;HKG;Kwun Tong;6
+;HKG;North;7
+;HKG;Sai Kung;8
+;HKG;Sha Tin;9
+;HKG;Sham Shui Po;10
+;HKG;Southern;11
+;HKG;Tai Po;12
+;HKG;Tsuen Wan;13
+;HKG;Tuen Mun;14
+;HKG;Wan Chai;15
+;HKG;Wong Tai Sin;16
+;HKG;Yau Tsim Mong;17
+;HKG;Yuen Long;18
+;HUN;BÃ¡cs-Kiskun;1
+;HUN;BÃ©kÃ©s;2
+;HUN;Baranya;3
+;HUN;Borsod-AbaÃºj-ZemplÃ©n;4
+;HUN;Budapest;5
+;HUN;CsongrÃ¡d;6
+;HUN;FejÃ©r;7
+;HUN;Gyor-Moson-Sopron;8
+;HUN;HajdÃº-Bihar;9
+;HUN;Heves;10
+;HUN;JÃ¡sz-Nagykun-Szolnok;11
+;HUN;KomÃ¡rom-Esztergom;12
+;HUN;NÃ³grÃ¡d;13
+;HUN;Pest;14
+;HUN;Somogy;15
+;HUN;Szabolcs-SzatmÃ¡r-Bereg;16
+;HUN;Tolna;17
+;HUN;Vas;18
+;HUN;VeszprÃ©m;19
+;HUN;Zala;20
+;ISL;Austurland;1
+;ISL;HÃ¡lshreppur;2
+;ISL;HÃ¶fuÃ°borgarsvÃ¦Ã°i;3
+;ISL;NorÃ°urland vestra;4
+;ISL;SuÃ°urland;5
+;ISL;SuÃ°urnes;6
+;ISL;VestfirÃ°ir;7
+;ISL;Vesturland;8
+;IND;Andaman and Nicobar;1
+;IND;Andhra Pradesh;2
+;IND;Arunachal Pradesh;3
+;IND;Assam;4
+;IND;Bihar;5
+;IND;Chandigarh;6
+;IND;Chhattisgarh;7
+;IND;Dadra and Nagar Haveli;8
+;IND;Daman and Diu;9
+;IND;Goa;10
+;IND;Gujarat;11
+;IND;Haryana;12
+;IND;Himachal Pradesh;13
+;IND;Jammu and Kashmir;14
+;IND;Jharkhand;15
+;IND;Karnataka;16
+;IND;Kerala;17
+;IND;Lakshadweep;18
+;IND;Madhya Pradesh;19
+;IND;Maharashtra;20
+;IND;Manipur;21
+;IND;Meghalaya;22
+;IND;Mizoram;23
+;IND;Nagaland;24
+;IND;NCT of Delhi;25
+;IND;Odisha;26
+;IND;Puducherry;27
+;IND;Punjab;28
+;IND;Rajasthan;29
+;IND;Sikkim;30
+;IND;Tamil Nadu;31
+;IND;Tamil Nadu;31
+;IND;Telangana;32
+;IND;Tripura;33
+;IND;Uttar Pradesh;34
+;IND;Uttarakhand;35
+;IND;West Bengal;36
+;IDN;Aceh;1
+;IDN;Bali;2
+;IDN;Bangka-Belitung;3
+;IDN;Banten;4
+;IDN;Bengkulu;5
+;IDN;Gorontalo;6
+;IDN;Irian Jaya Barat;7
+;IDN;Jakarta Raya;8
+;IDN;Jambi;9
+;IDN;Jawa Barat;10
+;IDN;Jawa Tengah;11
+;IDN;Jawa Timur;12
+;IDN;Kalimantan Barat;13
+;IDN;Kalimantan Selatan;14
+;IDN;Kalimantan Tengah;15
+;IDN;Kalimantan Timur;16
+;IDN;Kalimantan Utara;17
+;IDN;Kepulauan Riau;18
+;IDN;Lampung;19
+;IDN;Maluku Utara;20
+;IDN;Maluku;21
+;IDN;Nusa Tenggara Barat;22
+;IDN;Nusa Tenggara Timur;23
+;IDN;Papua;24
+;IDN;Riau;25
+;IDN;Sulawesi Barat;26
+;IDN;Sulawesi Selatan;27
+;IDN;Sulawesi Tengah;28
+;IDN;Sulawesi Tenggara;29
+;IDN;Sulawesi Utara;30
+;IDN;Sumatera Barat;31
+;IDN;Sumatera Selatan;32
+;IDN;Sumatera Utara;33
+;IDN;Yogyakarta;34
+;IRN;Alborz;1
+;IRN;Ardebil;2
+;IRN;Bushehr;3
+;IRN;Chahar Mahall and Bakhtiari;4
+;IRN;East Azarbaijan;5
+;IRN;Esfahan;6
+;IRN;Fars;7
+;IRN;Gilan;8
+;IRN;Golestan;9
+;IRN;Hamadan;10
+;IRN;Hormozgan;11
+;IRN;Ilam;12
+;IRN;Kerman;13
+;IRN;Kermanshah;14
+;IRN;Khuzestan;15
+;IRN;Kohgiluyeh and Buyer Ahmad;16
+;IRN;Kordestan;17
+;IRN;Lorestan;18
+;IRN;Markazi;19
+;IRN;Mazandaran;20
+;IRN;North Khorasan;21
+;IRN;Qazvin;22
+;IRN;Qom;23
+;IRN;Razavi Khorasan;24
+;IRN;Semnan;25
+;IRN;Sistan and Baluchestan;26
+;IRN;South Khorasan;27
+;IRN;Tehran;28
+;IRN;West Azarbaijan;29
+;IRN;Yazd;30
+;IRN;Zanjan;31
+;IRQ;Al-Anbar;1
+;IRQ;Al-Basrah;2
+;IRQ;Al-Muthannia;3
+;IRQ;Al-Qadisiyah;4
+;IRQ;An-Najaf;5
+;IRQ;Arbil;6
+;IRQ;As-Sulaymaniyah;7
+;IRQ;At-Ta'mim;8
+;IRQ;Babil;9
+;IRQ;Baghdad;10
+;IRQ;Dhi-Qar;11
+;IRQ;Dihok;12
+;IRQ;Diyala;13
+;IRQ;Karbala';14
+;IRQ;Maysan;15
+;IRQ;Ninawa;16
+;IRQ;Sala ad-Din;17
+;IRQ;Wasit;18
+;IRL;Carlow;1
+;IRL;Cavan;2
+;IRL;Clare;3
+;IRL;Cork;4
+;IRL;Donegal;5
+;IRL;Dublin;6
+;IRL;Galway;7
+;IRL;Kerry;8
+;IRL;Kildare;9
+;IRL;Kilkenny;10
+;IRL;Laoighis;11
+;IRL;Leitrim;12
+;IRL;Limerick;13
+;IRL;Longford;14
+;IRL;Louth;15
+;IRL;Mayo;16
+;IRL;Meath;17
+;IRL;Monaghan;18
+;IRL;Offaly;19
+;IRL;Roscommon;20
+;IRL;Sligo;21
+;IRL;Tipperary;22
+;IRL;Waterford;23
+;IRL;Westmeath;24
+;IRL;Wexford;25
+;IRL;Wicklow;26
+;IMN;Ayre;1
+;IMN;Garff;2
+;IMN;Glenfaba;3
+;IMN;Michael;4
+;IMN;Middle;5
+;IMN;Rushen;6
+;ISR;Golan;1
+;ISR;HaDarom;2
+;ISR;Haifa;3
+;ISR;HaMerkaz;4
+;ISR;HaZafon;5
+;ISR;Jerusalem;6
+;ISR;Tel Aviv;7
+;ITA;Abruzzo;1
+;ITA;Apulia;2
+;ITA;Basilicata;3
+;ITA;Calabria;4
+;ITA;Campania;5
+;ITA;Emilia-Romagna;6
+;ITA;Friuli-Venezia Giulia;7
+;ITA;Lazio;8
+;ITA;Liguria;9
+;ITA;Lombardia;10
+;ITA;Marche;11
+;ITA;Molise;12
+;ITA;Piemonte;13
+;ITA;Sardegna;14
+;ITA;Sicily;15
+;ITA;Toscana;16
+;ITA;Trentino-Alto Adige;17
+;ITA;Umbria;18
+;ITA;Valle d'Aosta;19
+;ITA;Veneto;20
+;JAM;Clarendon;1
+;JAM;Hanover;2
+;JAM;Kingston;3
+;JAM;Manchester;4
+;JAM;Portland;5
+;JAM;Saint Andrew;6
+;JAM;Saint Ann;7
+;JAM;Saint Catherine;8
+;JAM;Saint Elizabeth;9
+;JAM;Saint James;10
+;JAM;Saint Mary;11
+;JAM;Saint Thomas;12
+;JAM;Trelawny;13
+;JAM;Westmoreland;14
+;JPN;Aichi;1
+;JPN;Akita;2
+;JPN;Aomori;3
+;JPN;Chiba;4
+;JPN;Ehime;5
+;JPN;Fukui;6
+;JPN;Fukuoka;7
+;JPN;Fukushima;8
+;JPN;Gifu;9
+;JPN;Gunma;10
+;JPN;Hiroshima;11
+;JPN;Hokkaido;12
+;JPN;HyÅgo;13
+;JPN;Ibaraki;14
+;JPN;Ishikawa;15
+;JPN;Iwate;16
+;JPN;Kagawa;17
+;JPN;Kagoshima;18
+;JPN;Kanagawa;19
+;JPN;Kochi;20
+;JPN;Kumamoto;21
+;JPN;Kyoto;22
+;JPN;Mie;23
+;JPN;Miyagi;24
+;JPN;Miyazaki;25
+;JPN;Nagano;26
+;JPN;Naoasaki;27
+;JPN;Nara;28
+;JPN;Niigata;29
+;JPN;Oita;30
+;JPN;Okayama;31
+;JPN;Okinawa;32
+;JPN;Osaka;33
+;JPN;Saga;34
+;JPN;Saitama;35
+;JPN;Shiga;36
+;JPN;Shimane;37
+;JPN;Shizuoka;38
+;JPN;Tochigi;39
+;JPN;Tokushima;40
+;JPN;Tokyo;41
+;JPN;Tottori;42
+;JPN;Toyama;43
+;JPN;Wakayama;44
+;JPN;Yamagata;45
+;JPN;Yamaguchi;46
+;JPN;Yamanashi;47
+;JEY;Grouville;1
+;JEY;Saint Berlade;2
+;JEY;Saint Clement;3
+;JEY;Saint Helier;4
+;JEY;Saint John;5
+;JEY;Saint Lawrence;6
+;JEY;Saint Martin;7
+;JEY;Saint Mary;8
+;JEY;Saint Ouen;9
+;JEY;Saint Peter;10
+;JEY;Saint Saviour;11
+;JEY;Trinity;12
+;JOR;Ajlun;1
+;JOR;Amman;2
+;JOR;Aqaba;3
+;JOR;Balqa;4
+;JOR;Irbid;5
+;JOR;Jarash;6
+;JOR;Karak;7
+;JOR;Ma`an;8
+;JOR;Madaba;9
+;JOR;Mafraq;10
+;JOR;Tafilah;11
+;JOR;Zarqa;12
+;KAZ;Almaty;1
+;KAZ;Aqmola;2
+;KAZ;AqtÃ¶be;3
+;KAZ;Atyrau;4
+;KAZ;East Kazakhstan;5
+;KAZ;Mangghystau;6
+;KAZ;North Kazakhstan;7
+;KAZ;Pavlodar;8
+;KAZ;Qaraghandy;9
+;KAZ;Qostanay;10
+;KAZ;Qyzylorda;11
+;KAZ;South Kazakhstan;12
+;KAZ;West Kazakhstan;13
+;KAZ;Zhambyl;14
+;KEN;Baringo;1
+;KEN;Bomet;2
+;KEN;Bungoma;3
+;KEN;Busia;4
+;KEN;Elgeyo-Marakwet;5
+;KEN;Embu;6
+;KEN;Garissa;7
+;KEN;Homa Bay;8
+;KEN;Isiolo;9
+;KEN;Kajiado;10
+;KEN;Kakamega;11
+;KEN;Kericho;12
+;KEN;Kiambu;13
+;KEN;Kilifi;14
+;KEN;Kirinyaga;15
+;KEN;Kisii;16
+;KEN;Kisumu;17
+;KEN;Kitui;18
+;KEN;Kwale;19
+;KEN;Laikipia;20
+;KEN;Lamu;21
+;KEN;Machakos;22
+;KEN;Makueni;23
+;KEN;Mandera;24
+;KEN;Marsabit;25
+;KEN;Meru;26
+;KEN;Migori;27
+;KEN;Mombasa;28
+;KEN;Murang'a;29
+;KEN;Nairobi;30
+;KEN;Nakuru;31
+;KEN;Nandi;32
+;KEN;Narok;33
+;KEN;Nyamira;34
+;KEN;Nyandarua;35
+;KEN;Nyeri;36
+;KEN;Samburu;37
+;KEN;Siaya;38
+;KEN;Taita Taveta;39
+;KEN;Tana River;40
+;KEN;Tharaka-Nithi;41
+;KEN;Trans Nzoia;42
+;KEN;Turkana;43
+;KEN;Uasin Gishu;44
+;KEN;Vihiga;45
+;KEN;Wajir;46
+;KEN;West Pokot;47
+;XKO;Äakovica;1
+;XKO;Gnjilane;2
+;XKO;Kosovska Mitrovica;3
+;XKO;PeÄ‡ki;4
+;XKO;Pristina;5
+;XKO;Prizren;6
+;XKO;UroÅ¡evac;7
+;KWT;Al Ahmadi;1
+;KWT;Al Farwaniyah;2
+;KWT;Al Jahrah;3
+;KWT;Al Kuwayt;4
+;KWT;Hawalli;5
+;KWT;Mubarak Al-Kabeer;6
+;KGZ;Batken;1
+;KGZ;BiÅ¡kek;2
+;KGZ;ChÃ¼y;3
+;KGZ;Jalal-Abad;4
+;KGZ;Naryn;5
+;KGZ;Osh (city);6
+;KGZ;Osh;7
+;KGZ;Talas;8
+;KGZ;Ysyk-KÃ¶l;9
+;LAO;Attapu;1
+;LAO;Bokeo;2
+;LAO;Bolikhamxai;3
+;LAO;Champasak;4
+;LAO;Houaphan;5
+;LAO;Khammouan;6
+;LAO;Louang Namtha;7
+;LAO;Louangphrabang;8
+;LAO;OudÃ´mxai;9
+;LAO;PhÃ´ngsali;10
+;LAO;Saravan;11
+;LAO;SavannakhÃ©t;12
+;LAO;Vientiane [prefecture];13
+;LAO;Vientiane;14
+;LAO;XÃ©kong;15
+;LAO;Xaignabouri;16
+;LAO;XaisÃ´mboun;17
+;LAO;Xiangkhoang;18
+;LVA;Kurzeme;1
+;LVA;Latgale;2
+;LVA;Riga;3
+;LVA;Vidzeme;4
+;LVA;Zemgale;5
+;LBN;Akkar;1
+;LBN;Baalbak - Hermel;2
+;LBN;Beirut;3
+;LBN;Bekaa;4
+;LBN;Mount Lebanon;5
+;LBN;Nabatiyeh;6
+;LBN;North;7
+;LBN;South;8
+;LSO;Berea;1
+;LSO;Butha-Buthe;2
+;LSO;Leribe;3
+;LSO;Mafeteng;4
+;LSO;Maseru;5
+;LSO;Mohale's Hoek;6
+;LSO;Mokhotlong;7
+;LSO;Qacha's Nek;8
+;LSO;Quthing;9
+;LSO;Thaba-Tseka;10
+;LBR;Bomi;1
+;LBR;Bong;2
+;LBR;Gbapolu;3
+;LBR;Grand Cape Mount;4
+;LBR;GrandBassa;5
+;LBR;GrandGedeh;6
+;LBR;GrandKru;7
+;LBR;Lofa;8
+;LBR;Margibi;9
+;LBR;Maryland;10
+;LBR;Montserrado;11
+;LBR;Nimba;12
+;LBR;River Cess;13
+;LBR;River Gee;14
+;LBR;Sinoe;15
+;LBY;Al Butnan;1
+;LBY;Al Jabal al Akhdar;2
+;LBY;Al Jabal al Gharbi;3
+;LBY;Al Jifarah;4
+;LBY;Al Jufrah;5
+;LBY;Al Kufrah;6
+;LBY;Al Marj;7
+;LBY;Al Marqab;8
+;LBY;Al Wahat;9
+;LBY;An Nuqat al Khams;10
+;LBY;Az Zawiyah;11
+;LBY;Benghazi;12
+;LBY;Darnah;13
+;LBY;Ghat;14
+;LBY;Misratah;15
+;LBY;Murzuq;16
+;LBY;Nalut;17
+;LBY;Sabha;18
+;LBY;Surt;19
+;LBY;Tripoli;20
+;LBY;Wadi al Hayat;21
+;LBY;Wadi ash Shati';22
+;LIE;Balzers;1
+;LIE;Eschen;2
+;LIE;Gamprin;3
+;LIE;Mauren;4
+;LIE;Planken;5
+;LIE;Ruggell;6
+;LIE;Schaan;7
+;LIE;Schellenberg;8
+;LIE;Triesenberg;9
+;LIE;Triesen;10
+;LIE;Valduz;11
+;LTU;Å iauliai;1
+;LTU;Alytaus;2
+;LTU;Kauno;3
+;LTU;Klaipedos;4
+;LTU;Marijampoles;5
+;LTU;Panevezio;6
+;LTU;Taurages;7
+;LTU;TelÅ¡iai;8
+;LTU;Utenos;9
+;LTU;Vilniaus;10
+;LUX;Diekirch;1
+;LUX;Grevenmacher;2
+;LUX;Luxembourg;3
+;MAC;Ilhas;1
+;MAC;Macau;2
+;MKD;Å tip;1
+;MKD;Å uto Orizari;2
+;MKD;Å½elino;3
+;MKD;Aerodrom;4
+;MKD;ÄŒaÅ¡ka;5
+;MKD;ÄŒair;6
+;MKD;ÄŒeÅ¡inovo-ObleÅ¡evo;7
+;MKD;ÄŒuÄer Sandevo;8
+;MKD;Aracinovo;9
+;MKD;Berovo;10
+;MKD;Bitola;11
+;MKD;Bogdanci;12
+;MKD;Bogovinje;13
+;MKD;Bosilovo;14
+;MKD;Brvenica;15
+;MKD;Butel;16
+;MKD;Centar Å¾upa;17
+;MKD;Centar;18
+;MKD;Debarca;19
+;MKD;Debar;20
+;MKD;DelÄevo;21
+;MKD;Demir Hisar;22
+;MKD;Demir Kapija;23
+;MKD;Dolneni;24
+;MKD;Drugovo;25
+;MKD;Gazi Baba;26
+;MKD;Gevgelija;27
+;MKD;GjorÄe Petrov;28
+;MKD;Gostivar;29
+;MKD;Gradsko;30
+;MKD;Ilinden;31
+;MKD;Jegunovtse;32
+;MKD;Karbinci;33
+;MKD;KarpoÅ¡;34
+;MKD;Kavadartsi;35
+;MKD;KiÄevo;36
+;MKD;Kisela Voda;37
+;MKD;KoÄani;38
+;MKD;KonÄe;39
+;MKD;Kratovo;40
+;MKD;Kriva Palanka;41
+;MKD;KrivogaÅ¡tani;42
+;MKD;KruÅ¡evo;43
+;MKD;Kumanovo;44
+;MKD;Lake Ohrid;45
+;MKD;Lipkovo;46
+;MKD;Lozovo;47
+;MKD;Makedonska Kamenica;48
+;MKD;Makedonski Brod;49
+;MKD;Mavrovo and RostuÅ¡a;50
+;MKD;Mogila;51
+;MKD;Negotino;52
+;MKD;Novatsi;53
+;MKD;Novo Selo;54
+;MKD;Ohrid;55
+;MKD;Oslomej;56
+;MKD;PehÄevo;57
+;MKD;Petrovec;58
+;MKD;Plasnica;59
+;MKD;Prilep;60
+;MKD;ProbiÅ¡tip;61
+;MKD;RadoviÅ¡;62
+;MKD;Rankovce;63
+;MKD;Resen;64
+;MKD;Rosoman;65
+;MKD;Saraj;66
+;MKD;SopiÅ¡te;67
+;MKD;Star Dojran;68
+;MKD;Staro NagoriÄane;69
+;MKD;Struga;70
+;MKD;Strumitsa;71
+;MKD;StudeniÄani;72
+;MKD;Sveti Nikole;73
+;MKD;Tearce;74
+;MKD;Tetovo;75
+;MKD;Valandovo;76
+;MKD;Vasilevo;77
+;MKD;Veles;78
+;MKD;VevÄani;79
+;MKD;Vinitsa;80
+;MKD;VraneÅ¡tica;81
+;MKD;VrapÄiÅ¡te;82
+;MKD;Zajas;83
+;MKD;Zelenikovo;84
+;MKD;Zrnovci;85
+;MDG;Antananarivo;1
+;MDG;Antsiranana;2
+;MDG;Fianarantsoa;3
+;MDG;Mahajanga;4
+;MDG;Toamasina;5
+;MDG;Toliary;6
+;MWI;Balaka;1
+;MWI;Blantyre;2
+;MWI;Chikwawa;3
+;MWI;Chiradzulu;4
+;MWI;Chitipa;5
+;MWI;Dedza;6
+;MWI;Dowa;7
+;MWI;Karonga;8
+;MWI;Kasungu;9
+;MWI;Likoma;10
+;MWI;Lilongwe;11
+;MWI;Machinga;12
+;MWI;Mangochi;13
+;MWI;Mchinji;14
+;MWI;Mulanje;15
+;MWI;Mwanza;16
+;MWI;Mzimba;17
+;MWI;Neno;18
+;MWI;Nkhata Bay;19
+;MWI;Nkhotakota;20
+;MWI;Nsanje;21
+;MWI;Ntcheu;22
+;MWI;Ntchisi;23
+;MWI;Phalombe;24
+;MWI;Rumphi;25
+;MWI;Salima;26
+;MWI;Thyolo;27
+;MWI;Zomba;28
+;MYS;Johor;1
+;MYS;Kedah;2
+;MYS;Kelantan;3
+;MYS;Kuala Lumpur;4
+;MYS;Labuan;5
+;MYS;Melaka;6
+;MYS;Negeri Sembilan;7
+;MYS;Pahang;8
+;MYS;Perak;9
+;MYS;Perlis;10
+;MYS;Pulau Pinang;11
+;MYS;Putrajaya;12
+;MYS;Sabah;13
+;MYS;Sarawak;14
+;MYS;Selangor;15
+;MYS;Trengganu;16
+;MLI;Bamako;1
+;MLI;Gao;2
+;MLI;Kayes;3
+;MLI;Kidal;4
+;MLI;Koulikoro;5
+;MLI;Mopti;6
+;MLI;SÃ©gou;7
+;MLI;Sikasso;8
+;MLI;Timbuktu;9
+;MTQ;Fort-de-France;1
+;MTQ;Le Marin;2
+;MTQ;Le TrinitÃ©;3
+;MTQ;Saint-Pierre;4
+;MRT;Adrar;1
+;MRT;Assaba;2
+;MRT;Brakna;3
+;MRT;Dakhlet Nouadhibou;4
+;MRT;Gorgol;5
+;MRT;Guidimaka;6
+;MRT;Hodh ech Chargui;7
+;MRT;Hodh el Gharbi;8
+;MRT;Inchiri;9
+;MRT;Nouakchott;10
+;MRT;Tagant;11
+;MRT;Tiris Zemmour;12
+;MRT;Trarza;13
+;MUS;Agalega Islands;1
+;MUS;Black River;2
+;MUS;Flacq;3
+;MUS;Grand Port;4
+;MUS;Moka;5
+;MUS;Pamplemousses;6
+;MUS;Plaines Wilhems;7
+;MUS;Port Louis;8
+;MUS;RiviÃ¨re du Rempart;9
+;MUS;Rodriguez;10
+;MUS;Saint Brandon;11
+;MUS;Savanne;12
+;MYT;Acoua;1
+;MYT;Bandraboua;2
+;MYT;Bandrele;3
+;MYT;Boueni;4
+;MYT;Chiconi;5
+;MYT;Chirongui;6
+;MYT;Dembeni;7
+;MYT;Dzaoudzi;8
+;MYT;Kani-Keli;9
+;MYT;Koungou;10
+;MYT;M'tsangamouji;11
+;MYT;Mamoudzou;12
+;MYT;Mtsamboro;13
+;MYT;Ouangani;14
+;MYT;Pamandzi;15
+;MYT;Sada;16
+;MYT;Tsingoni;17
+;MEX;Aguascalientes;1
+;MEX;Baja California Sur;2
+;MEX;Baja California;3
+;MEX;Campeche;4
+;MEX;Chiapas;5
+;MEX;Chihuahua;6
+;MEX;Coahuila;7
+;MEX;Colima;8
+;MEX;Distrito Federal;9
+;MEX;Durango;10
+;MEX;Guanajuato;11
+;MEX;Guerrero;12
+;MEX;Hidalgo;13
+;MEX;Jalisco;14
+;MEX;MÃ©xico;15
+;MEX;MichoacÃ¡n;16
+;MEX;Morelos;17
+;MEX;Nayarit;18
+;MEX;Nuevo LeÃ³n;19
+;MEX;Oaxaca;20
+;MEX;Puebla;21
+;MEX;QuerÃ©taro;22
+;MEX;Quintana Roo;23
+;MEX;San Luis PotosÃ­;24
+;MEX;Sinaloa;25
+;MEX;Sonora;26
+;MEX;Tabasco;27
+;MEX;Tamaulipas;28
+;MEX;Tlaxcala;29
+;MEX;Veracruz;30
+;MEX;YucatÃ¡n;31
+;MEX;Zacatecas;32
+;FSM;Chuuk;1
+;FSM;Kosrae;2
+;FSM;Pohnpei;3
+;FSM;Yap;4
+;MDA;Anenii Noi;1
+;MDA;ÅžoldÄƒneÅŸti;2
+;MDA;Åžtefan Voda;3
+;MDA;BÄƒlÅ£i;4
+;MDA;Basarabeasca;5
+;MDA;Bender;6
+;MDA;Briceni;7
+;MDA;Cahul;8
+;MDA;Calarasi;9
+;MDA;Cantemir;10
+;MDA;Causeni;11
+;MDA;ChiÅŸinÄƒu;12
+;MDA;CimiÅŸlia;13
+;MDA;Criuleni;14
+;MDA;Donduseni;15
+;MDA;Drochia;16
+;MDA;DubÄƒsari;17
+;MDA;EdineÅ£;18
+;MDA;FÄƒleÅŸti;19
+;MDA;FloreÅŸti;20
+;MDA;GÄƒgÄƒuzia;21
+;MDA;Glodeni;22
+;MDA;HÃ®ncesti;23
+;MDA;Ialoveni;24
+;MDA;Leova;25
+;MDA;Nisporeni;26
+;MDA;OcniÅ£a;27
+;MDA;Orhei;28
+;MDA;RÃ®ÅŸcani;29
+;MDA;Rezina;30
+;MDA;SÃ®ngerei;31
+;MDA;Soroca;32
+;MDA;StrÄƒÅŸeni;33
+;MDA;Taraclia;34
+;MDA;TeleneÅŸti;35
+;MDA;Transnistria;36
+;MDA;Ungheni;37
+;MNG;Ã–mnÃ¶govi;1
+;MNG;Ã–vÃ¶rhangay;2
+;MNG;Arhangay;3
+;MNG;Bayan-Ã–lgiy;4
+;MNG;Bayanhongor;5
+;MNG;Bulgan;6
+;MNG;Darhan-Uul;7
+;MNG;Dornod;8
+;MNG;Dornogovi;9
+;MNG;Dundgovi;10
+;MNG;Dzavhan;11
+;MNG;Govi-Altay;12
+;MNG;GovisÃ¼mber;13
+;MNG;HÃ¶vsgÃ¶l;14
+;MNG;Hentiy;15
+;MNG;Hovd;16
+;MNG;Orhon;17
+;MNG;SÃ¼hbaatar;18
+;MNG;Selenge;19
+;MNG;TÃ¶v;20
+;MNG;Ulaanbaatar;21
+;MNG;Uvs;22
+;MNE;Å avnik;1
+;MNE;Å½abljak;2
+;MNE;Andrijevica;3
+;MNE;Bar;4
+;MNE;Berane;5
+;MNE;Bijelo Polje;6
+;MNE;Budva;7
+;MNE;Cetinje;8
+;MNE;Danilovgrad;9
+;MNE;Herceg Novi;10
+;MNE;KolaÅ¡in;11
+;MNE;Kotor;12
+;MNE;Mojkovac;13
+;MNE;NikÅ¡ic;14
+;MNE;Plav;15
+;MNE;Pljevlja;16
+;MNE;PluÅ¾ine;17
+;MNE;Podgorica;18
+;MNE;RoÅ¾aje;19
+;MNE;Tivat;20
+;MNE;Ulcinj;21
+;MSR;Saint Anthon;1
+;MSR;Saint Georges;2
+;MSR;Saint Peter;3
+;MAR;Chaouia - Ouardigha;1
+;MAR;Doukkala - Abda;2
+;MAR;FÃ¨s - Boulemane;3
+;MAR;Gharb - Chrarda - BÃ©ni Hssen;4
+;MAR;Grand Casablanca;5
+;MAR;Guelmim - Es-Semara;6
+;MAR;LaÃ¢youne - Boujdour - Sakia El Hamra;7
+;MAR;Marrakech - Tensift - Al Haouz;8
+;MAR;MeknÃ¨s - Tafilalet;9
+;MAR;Oriental;10
+;MAR;Rabat - SalÃ© - Zemmour - Zaer;11
+;MAR;Souss - Massa - DraÃ¢;12
+;MAR;Tadla - Azilal;13
+;MAR;Tanger - TÃ©touan;14
+;MAR;Taza - Al Hoceima - Taounate;15
+;MOZ;Cabo Delgado;1
+;MOZ;Gaza;2
+;MOZ;Inhambane;3
+;MOZ;Manica;4
+;MOZ;Maputo City;5
+;MOZ;Maputo;6
+;MOZ;Nampula;7
+;MOZ;Nassa;8
+;MOZ;Sofala;9
+;MOZ;Tete;10
+;MOZ;Zambezia;11
+;MMR;Ayeyarwady;1
+;MMR;Bago;2
+;MMR;Chin;3
+;MMR;Kachin;4
+;MMR;Kayah;5
+;MMR;Kayin;6
+;MMR;Magway;7
+;MMR;Mandalay;8
+;MMR;Mon;9
+;MMR;Naypyitaw;10
+;MMR;Rakhine;11
+;MMR;Sagaing;12
+;MMR;Shan;13
+;MMR;Tanintharyi;14
+;MMR;Yangon;15
+;NAM;!Karas;1
+;NAM;Erongo;2
+;NAM;Hardap;3
+;NAM;Kavango;4
+;NAM;Khomas;5
+;NAM;Kunene;6
+;NAM;Ohangwena;7
+;NAM;Omaheke;8
+;NAM;Omusati;9
+;NAM;Oshana;10
+;NAM;Oshikoto;11
+;NAM;Otjozondjupa;12
+;NAM;Zambezi;13
+;NRU;Aiwo;1
+;NRU;Anabar;2
+;NRU;Anetan;3
+;NRU;Anibare;4
+;NRU;Baiti;5
+;NRU;Boe;6
+;NRU;Buada;7
+;NRU;Denigomodu;8
+;NRU;Ewa;9
+;NRU;Ijuw;10
+;NRU;Meneng;11
+;NRU;Nibok;12
+;NRU;Uaboe;13
+;NRU;Yaren;14
+;NPL;Central;1
+;NPL;East;2
+;NPL;Far-Western;3
+;NPL;Mid-Western;4
+;NPL;West;5
+;NLD;Drenthe;1
+;NLD;Flevoland;2
+;NLD;Friesland;3
+;NLD;Gelderland;4
+;NLD;Groningen;5
+;NLD;IJsselmeer;6
+;NLD;Limburg;7
+;NLD;Noord-Brabant;8
+;NLD;Noord-Holland;9
+;NLD;Overijssel;10
+;NLD;Utrecht;11
+;NLD;Zeeland;12
+;NLD;Zeeuwse meren;13
+;NLD;Zuid-Holland;14
+;NCL;ÃŽles LoyautÃ©;1
+;NCL;Nord;2
+;NCL;Sud;3
+;NZL;Auckland;1
+;NZL;Bay of Plenty;2
+;NZL;Canterbury;3
+;NZL;Chatham Islands;4
+;NZL;Gisborne;5
+;NZL;Hawke's Bay;6
+;NZL;Manawatu-Wanganui;7
+;NZL;Marlborough;8
+;NZL;Nelson;9
+;NZL;Northland;10
+;NZL;Otago;11
+;NZL;Southland;12
+;NZL;Taranaki;13
+;NZL;Waikato;14
+;NZL;Wellington;15
+;NZL;West Coast;16
+;NIC;AtlÃ¡ntico Norte;1
+;NIC;AtlÃ¡ntico Sur;2
+;NIC;Boaco;3
+;NIC;Carazo;4
+;NIC;Chinandega;5
+;NIC;Chontales;6
+;NIC;EstelÃ­;7
+;NIC;Granada;8
+;NIC;Jinotega;9
+;NIC;Lago Nicaragua;10
+;NIC;LeÃ³n;11
+;NIC;Madriz;12
+;NIC;Managua;13
+;NIC;Masaya;14
+;NIC;Matagalpa;15
+;NIC;Nueva Segovia;16
+;NIC;RÃ­o San Juan;17
+;NIC;Rivas;18
+;NER;Agadez;1
+;NER;Diffa;2
+;NER;Dosso;3
+;NER;Maradi;4
+;NER;Niamey;5
+;NER;Tahoua;6
+;NER;TillabÃ©ry;7
+;NER;Zinder;8
+;NGA;Abia;1
+;NGA;Adamawa;2
+;NGA;Akwa Ibom;3
+;NGA;Anambra;4
+;NGA;Bauchi;5
+;NGA;Bayelsa;6
+;NGA;Benue;7
+;NGA;Borno;8
+;NGA;Cross River;9
+;NGA;Delta;10
+;NGA;Ebonyi;11
+;NGA;Edo;12
+;NGA;Ekiti;13
+;NGA;Enugu;14
+;NGA;Federal Capital Territory;15
+;NGA;Gombe;16
+;NGA;Imo;17
+;NGA;Jigawa;18
+;NGA;Kaduna;19
+;NGA;Kano;20
+;NGA;Katsina;21
+;NGA;Kebbi;22
+;NGA;Kogi;23
+;NGA;Kwara;24
+;NGA;Lagos;25
+;NGA;Nassarawa;26
+;NGA;Niger;27
+;NGA;Ogun;28
+;NGA;Ondo;29
+;NGA;Osun;30
+;NGA;Oyo;31
+;NGA;Plateau;32
+;NGA;Rivers;33
+;NGA;Sokoto;34
+;NGA;Taraba;35
+;NGA;Yobe;36
+;NGA;Zamfara;37
+;PRK;Chagang-do;1
+;PRK;HamgyÅng-bukto;2
+;PRK;HamgyÅng-namdo;3
+;PRK;Hwanghae-bukto;4
+;PRK;Hwanghae-namdo;5
+;PRK;KaesÅng;6
+;PRK;KangwÅn-do;7
+;PRK;Kumgangsan;8
+;PRK;P'yÅngan-bukto;9
+;PRK;P'yÅngan-namdo;10
+;PRK;P'yÅngyang;11
+;PRK;RasÅn;12
+;PRK;Ryanggang;13
+;PRK;SinÅ­iju;14
+;XNC;GÃ¼zelyurt;1
+;XNC;GazimaÄŸusa;2
+;XNC;Girne;3
+;XNC;Iskele;4
+;XNC;Nicosia;5
+;MNP;Northern Islands;1
+;MNP;Rota;2
+;MNP;Saipan;3
+;MNP;Tinian;4
+;NOR;Ãƒstfold;1
+;NOR;Akershus;2
+;NOR;Aust-Agder;3
+;NOR;Buskerud;4
+;NOR;Finnmark;5
+;NOR;Hedmark;6
+;NOR;Hordaland;7
+;NOR;MÃ¸re og Romsdal;8
+;NOR;Nord-TrÃ¸ndelag;9
+;NOR;Nordland;10
+;NOR;Oppland;11
+;NOR;Oslo;12
+;NOR;Rogaland;13
+;NOR;SÃ¸r-TrÃ¸ndelag;14
+;NOR;Sogn og Fjordane;15
+;NOR;Telemark;16
+;NOR;Troms;17
+;NOR;Vest-Agder;18
+;NOR;Vestfold;19
+;OMN;Ad Dakhliyah;1
+;OMN;Al Batinah North;2
+;OMN;Al Batinah South;3
+;OMN;Al Buraymi;4
+;OMN;Al Dhahira;5
+;OMN;Al Wusta;6
+;OMN;Ash Sharqiyah North;7
+;OMN;Ash Sharqiyah South;8
+;OMN;Dhofar;9
+;OMN;Musandam;10
+;OMN;Muscat;11
+;PAK;Azad Kashmir;1
+;PAK;Baluchistan;2
+;PAK;F.A.T.A.;3
+;PAK;F.C.T.;4
+;PAK;N.W.F.P.;5
+;PAK;Northern Areas;6
+;PAK;Punjab;7
+;PAK;Sind;8
+;PLW;Aimeliik;1
+;PLW;Airai;2
+;PLW;Angaur;3
+;PLW;Hatohobei;4
+;PLW;Kayangel;5
+;PLW;Koror;6
+;PLW;Melekeok;7
+;PLW;Ngaraard;8
+;PLW;Ngarchelong;9
+;PLW;Ngardmau;10
+;PLW;Ngatpang;11
+;PLW;Ngchesar;12
+;PLW;Ngeremlengui;13
+;PLW;Ngiwal;14
+;PLW;Peleliu;15
+;PLW;Sonsorol;16
+;PSE;Gaza;1
+;PSE;West Bank;2
+;PAN;Bocas del Toro;1
+;PAN;ChiriquÃ­;2
+;PAN;CoclÃ©;3
+;PAN;ColÃ³n;4
+;PAN;DariÃ©n;5
+;PAN;EmberÃ¡;6
+;PAN;Herrera;7
+;PAN;Kuna Yala;8
+;PAN;Los Santos;9
+;PAN;NgÃ¶be BuglÃ©;10
+;PAN;PanamÃ¡ Oeste;11
+;PAN;PanamÃ¡;12
+;PAN;Veraguas;13
+;PNG;Bougainville;1
+;PNG;Central;2
+;PNG;Chimbu;3
+;PNG;East New Britain;4
+;PNG;East Sepik;5
+;PNG;Eastern Highlands;6
+;PNG;Enga;7
+;PNG;Gulf;8
+;PNG;Hela;9
+;PNG;Jiwaka;10
+;PNG;Madang;11
+;PNG;Manus;12
+;PNG;Milne Bay;13
+;PNG;Morobe;14
+;PNG;National Capital District;15
+;PNG;New Ireland;16
+;PNG;Oro;17
+;PNG;Sandaun;18
+;PNG;Southern Highlands;19
+;PNG;West New Britain;20
+;PNG;Western Highlands;21
+;PNG;Western Highlands;21
+;PNG;Western;22
+;PRY;Ã‘eembucÃº;1
+;PRY;Alto Paraguay;2
+;PRY;Alto ParanÃ¡;3
+;PRY;Amambay;4
+;PRY;AsunciÃ³n;5
+;PRY;BoquerÃ³n;6
+;PRY;CaaguazÃº;7
+;PRY;CaazapÃ¡;8
+;PRY;CanindeyÃº;9
+;PRY;Central;10
+;PRY;ConcepciÃ³n;11
+;PRY;Cordillera;12
+;PRY;GuairÃ¡;13
+;PRY;ItapÃºa;14
+;PRY;Misiones;15
+;PRY;ParaguarÃ­;16
+;PRY;Presidente Hayes;17
+;PRY;San Pedro;18
+;PER;Amazonas;1
+;PER;Ancash;2
+;PER;ApurÃ­mac;3
+;PER;Arequipa;4
+;PER;Ayacucho;5
+;PER;Cajamarca;6
+;PER;Callao;7
+;PER;Cusco;8
+;PER;HuÃ¡nuco;9
+;PER;Huancavelica;10
+;PER;Ica;11
+;PER;JunÃ­n;12
+;PER;La Libertad;13
+;PER;Lambayeque;14
+;PER;Lima Province;15
+;PER;Lima;16
+;PER;Loreto;17
+;PER;Madre de Dios;18
+;PER;Moquegua;19
+;PER;Pasco;20
+;PER;Piura;21
+;PER;Puno;22
+;PER;San MartÃ­n;23
+;PER;Tacna;24
+;PER;Tumbes;25
+;PER;Ucayali;26
+;PHL;Abra;1
+;PHL;Agusan del Norte;2
+;PHL;Agusan del Sur;3
+;PHL;Aklan;4
+;PHL;Albay;5
+;PHL;Antique;6
+;PHL;Apayao;7
+;PHL;Aurora;8
+;PHL;Basilan;9
+;PHL;Bataan;10
+;PHL;Batanes;11
+;PHL;Batangas;12
+;PHL;Benguet;13
+;PHL;Biliran;14
+;PHL;Bohol;15
+;PHL;Bukidnon;16
+;PHL;Bulacan;17
+;PHL;Cagayan;18
+;PHL;Camarines Norte;19
+;PHL;Camarines Sur;20
+;PHL;Camiguin;21
+;PHL;Capiz;22
+;PHL;Catanduanes;23
+;PHL;Cavite;24
+;PHL;Cebu;25
+;PHL;Compostela Valley;26
+;PHL;Davao del Norte;27
+;PHL;Davao del Sur;28
+;PHL;Davao Oriental;29
+;PHL;Dinagat Islands;30
+;PHL;Eastern Samar;31
+;PHL;Guimaras;32
+;PHL;Ifugao;33
+;PHL;Ilocos Norte;34
+;PHL;Ilocos Sur;35
+;PHL;Iloilo;36
+;PHL;Isabela;37
+;PHL;Kalinga;38
+;PHL;La Union;39
+;PHL;Laguna;40
+;PHL;Lanao del Norte;41
+;PHL;Lanao del Sur;42
+;PHL;Leyte;43
+;PHL;Maguindanao;44
+;PHL;Marinduque;45
+;PHL;Masbate;46
+;PHL;Metropolitan Manila;47
+;PHL;Misamis Occidental;48
+;PHL;Misamis Oriental;49
+;PHL;Mountain Province;50
+;PHL;Negros Occidental;51
+;PHL;Negros Oriental;52
+;PHL;North Cotabato;53
+;PHL;Northern Samar;54
+;PHL;Nueva Ecija;55
+;PHL;Nueva Vizcaya;56
+;PHL;Occidental Mindoro;57
+;PHL;Oriental Mindoro;58
+;PHL;Palawan;59
+;PHL;Pampanga;60
+;PHL;Pangasinan;61
+;PHL;Quezon;62
+;PHL;Quirino;63
+;PHL;Rizal;64
+;PHL;Romblon;65
+;PHL;Samar;66
+;PHL;Sarangani;67
+;PHL;Siquijor;68
+;PHL;Sorsogon;69
+;PHL;South Cotabato;70
+;PHL;Southern Leyte;71
+;PHL;Sultan Kudarat;72
+;PHL;Sulu;73
+;PHL;Surigao del Norte;74
+;PHL;Surigao del Sur;75
+;PHL;Tarlac;76
+;PHL;Tawi-Tawi;77
+;PHL;Zambales;78
+;PHL;Zamboanga del Norte;79
+;PHL;Zamboanga del Sur;80
+;PHL;Zamboanga Sibugay;81
+;POL;ÅÃ³dÅº;1
+;POL;ÅšwiÄ™tokrzyskie;2
+;POL;Greater Poland;3
+;POL;Kuyavian-Pomeranian;4
+;POL;Lesser Poland;5
+;POL;Lower Silesian;6
+;POL;Lublin;7
+;POL;Lubusz;8
+;POL;Masovian;9
+;POL;Opole;10
+;POL;Podlachian;11
+;POL;Pomeranian;12
+;POL;Silesian;13
+;POL;Subcarpathian;14
+;POL;Warmian-Masurian;15
+;POL;West Pomeranian;16
+;PRT;Ã‰vora;1
+;PRT;Aveiro;2
+;PRT;Azores;3
+;PRT;Beja;4
+;PRT;Braga;5
+;PRT;BraganÃ§a;6
+;PRT;Castelo Branco;7
+;PRT;Coimbra;8
+;PRT;Faro;9
+;PRT;Guarda;10
+;PRT;Leiria;11
+;PRT;Lisboa;12
+;PRT;Madeira;13
+;PRT;Portalegre;14
+;PRT;Porto;15
+;PRT;SantarÃ©m;16
+;PRT;SetÃºbal;17
+;PRT;Viana do Castelo;18
+;PRT;Vila Real;19
+;PRT;Viseu;20
+;PRI;AÃ±asco;1
+;PRI;Adjuntas;2
+;PRI;Aguada;3
+;PRI;Aguadilla;4
+;PRI;Aguas Buenas;5
+;PRI;Aibonito;6
+;PRI;Arecibo;7
+;PRI;Arroyo;8
+;PRI;Barceloneta;9
+;PRI;Barranquitas;10
+;PRI;BayamÃ³n;11
+;PRI;Cabo Rojo;12
+;PRI;Caguas;13
+;PRI;Camuy;14
+;PRI;CanÃ³vanas;15
+;PRI;Carolina;16
+;PRI;CataÃ±o;17
+;PRI;Cayey;18
+;PRI;Ceiba;19
+;PRI;Ciales;20
+;PRI;Cidra;21
+;PRI;Coamo;22
+;PRI;ComerÃ­o;23
+;PRI;Corozal;24
+;PRI;Culebra;25
+;PRI;Dorado;26
+;PRI;Fajardo;27
+;PRI;Florida;28
+;PRI;GuÃ¡nica;29
+;PRI;Guayama;30
+;PRI;Guayanilla;31
+;PRI;Guaynabo;32
+;PRI;Gurabo;33
+;PRI;Hatillo;34
+;PRI;Hormigueros;35
+;PRI;Humacao;36
+;PRI;Isabela;37
+;PRI;Jayuya;38
+;PRI;Juana DÃ­az;39
+;PRI;Juncos;40
+;PRI;Lajas;41
+;PRI;Lares;42
+;PRI;Las MarÃ­as;43
+;PRI;Las Piedras;44
+;PRI;LoÃ­za;45
+;PRI;Luquillo;46
+;PRI;ManatÃ­;47
+;PRI;Maricao;48
+;PRI;Maunabo;49
+;PRI;MayagÃ¼ez;50
+;PRI;Moca;51
+;PRI;Morovis;52
+;PRI;Naguabo;53
+;PRI;Naranjito;54
+;PRI;Orocovis;55
+;PRI;Patillas;56
+;PRI;PeÃ±uelas;57
+;PRI;Ponce;58
+;PRI;Quebradillas;59
+;PRI;RÃ­o Grande;60
+;PRI;RincÃ³n;61
+;PRI;Sabana Grande;62
+;PRI;Salinas;63
+;PRI;San GermÃ¡n;64
+;PRI;San Juan;65
+;PRI;San Lorenzo;66
+;PRI;San SebastiÃ¡n;67
+;PRI;Santa Isabel;68
+;PRI;Toa Alta;69
+;PRI;Toa Baja;70
+;PRI;Trujillo Alto;71
+;PRI;Utuado;72
+;PRI;Vega Alta;73
+;PRI;Vega Baja;74
+;PRI;Vieques;75
+;PRI;Villalba;76
+;PRI;Yabucoa;77
+;PRI;Yauco;78
+;QAT;Ad Dawhah;1
+;QAT;Al Daayen;2
+;QAT;Al Khor;3
+;QAT;Al Wakrah;4
+;QAT;Ar Rayyan;5
+;QAT;Madinat ash Shamal;6
+;QAT;Umm Salal;7
+;COG;Bouenza;1
+;COG;Brazzaville;2
+;COG;Cuvette-Ouest;3
+;COG;Cuvette;4
+;COG;Kouilou;5
+;COG;LÃ©koumou;6
+;COG;Likouala;7
+;COG;Niari;8
+;COG;Plateaux;9
+;COG;Pointe Noire;10
+;COG;Pool;11
+;COG;Sangha;12
+;REU;Saint-BenoÃ®t;1
+;REU;Saint-Denis;2
+;REU;Saint-Paul;3
+;REU;Saint-Pierre;4
+;ROU;Alba;1
+;ROU;Arad;2
+;ROU;ArgeÈ™;3
+;ROU;BacÄƒu;4
+;ROU;Bihor;5
+;ROU;BistriÈ›a-NÄƒsÄƒud;6
+;ROU;BotoÈ™ani;7
+;ROU;BraÈ™ov;8
+;ROU;BrÄƒila;9
+;ROU;Bucharest;10
+;ROU;BuzÄƒu;11
+;ROU;CÄƒlÄƒraÈ™i;12
+;ROU;CaraÈ™-Severin;13
+;ROU;Cluj;14
+;ROU;ConstanÈ›a;15
+;ROU;Covasna;16
+;ROU;DÃ¢mboviÈ›a;17
+;ROU;Dolj;18
+;ROU;GalaÈ›i;19
+;ROU;Giurgiu;20
+;ROU;Gorj;21
+;ROU;Harghita;22
+;ROU;Hunedoara;23
+;ROU;IaÈ™i;24
+;ROU;IalomiÈ›a;25
+;ROU;Ilfov;26
+;ROU;MaramureÈ™;27
+;ROU;MehedinÈ›i;28
+;ROU;MureÈ™;29
+;ROU;NeamÈ›;30
+;ROU;Olt;31
+;ROU;Prahova;32
+;ROU;SÄƒlaj;33
+;ROU;Satu Mare;34
+;ROU;Sibiu;35
+;ROU;Suceava;36
+;ROU;Teleorman;37
+;ROU;TimiÈ™;38
+;ROU;Tulcea;39
+;ROU;VÃ¢lcea;40
+;ROU;Vaslui;41
+;ROU;Vrancea;42
+;RUS;Adygey;1
+;RUS;Altay;2
+;RUS;Amur;3
+;RUS;Arkhangel'sk;4
+;RUS;Astrakhan';5
+;RUS;Bashkortostan;6
+;RUS;Belgorod;7
+;RUS;Bryansk;8
+;RUS;Buryat;9
+;RUS;Chechnya;10
+;RUS;Chelyabinsk;11
+;RUS;Chukot;12
+;RUS;Chuvash;13
+;RUS;City of St. Petersburg;14
+;RUS;Dagestan;15
+;RUS;Gorno-Altay;16
+;RUS;Ingush;17
+;RUS;Irkutsk;18
+;RUS;Ivanovo;19
+;RUS;Kabardin-Balkar;20
+;RUS;Kaliningrad;21
+;RUS;Kalmyk;22
+;RUS;Kaluga;23
+;RUS;Kamchatka;24
+;RUS;Karachay-Cherkess;25
+;RUS;Karelia;26
+;RUS;Kemerovo;27
+;RUS;Khabarovsk;28
+;RUS;Khakass;29
+;RUS;Khanty-Mansiy;30
+;RUS;Kirov;31
+;RUS;Komi;32
+;RUS;Kostroma;33
+;RUS;Krasnodar;34
+;RUS;Krasnoyarsk;35
+;RUS;Kurgan;36
+;RUS;Kursk;37
+;RUS;Leningrad;38
+;RUS;Lipetsk;39
+;RUS;Maga Buryatdan;40
+;RUS;Mariy-El;41
+;RUS;Mordovia;42
+;RUS;Moscow City;43
+;RUS;Moskva;44
+;RUS;Murmansk;45
+;RUS;Nenets;46
+;RUS;Nizhegorod;47
+;RUS;North Ossetia;48
+;RUS;Novgorod;49
+;RUS;Novosibirsk;50
+;RUS;Omsk;51
+;RUS;Orel;52
+;RUS;Orenburg;53
+;RUS;Penza;54
+;RUS;Perm';55
+;RUS;Primor'ye;56
+;RUS;Pskov;57
+;RUS;Rostov;58
+;RUS;Ryazan';59
+;RUS;Sakhalin;60
+;RUS;Sakha;61
+;RUS;Samara;62
+;RUS;Saratov;63
+;RUS;Smolensk;64
+;RUS;Stavropol';65
+;RUS;Sverdlovsk;66
+;RUS;Sverdlovsk;66
+;RUS;Sverdlovsk;66
+;RUS;Tambov;67
+;RUS;Tatarstan;68
+;RUS;Tomsk;69
+;RUS;Tula;70
+;RUS;Tuva;71
+;RUS;Tver';72
+;RUS;Tyumen';73
+;RUS;Udmurt;74
+;RUS;Ul'yanovsk;75
+;RUS;Vladimir;76
+;RUS;Volgograd;77
+;RUS;Vologda;78
+;RUS;Voronezh;79
+;RUS;Yamal-Nenets;80
+;RUS;Yaroslavl';81
+;RUS;Yevrey;82
+;RUS;Zabaykal'ye;83
+;RWA;Amajyaruguru;1
+;RWA;Amajyepfo;2
+;RWA;Iburasirazuba;3
+;RWA;Iburengerazuba;4
+;RWA;Umujyi wa Kigali;5
+;SHN;Ascension;1
+;SHN;Saint Helena;2
+;SHN;Tristan da Cunha;3
+;KNA;Christ Church Nichola Town;1
+;KNA;Saint Anne Sandy Point;2
+;KNA;Saint George Basseterre;3
+;KNA;Saint George Gingerland;4
+;KNA;Saint James Windward;5
+;KNA;Saint John Capisterre;6
+;KNA;Saint John Figtree;7
+;KNA;Saint Mary Cayon;8
+;KNA;Saint Paul Capisterre;9
+;KNA;Saint Paul Charlestown;10
+;KNA;Saint Peter Basseterre;11
+;KNA;Saint Thomas Lowland;12
+;KNA;Saint Thomas Middle Island;13
+;KNA;Trinity Palmetto Point;14
+;LCA;Anse-la-Raye;1
+;LCA;Canaries;2
+;LCA;Castries;3
+;LCA;Choiseul;4
+;LCA;Dennery;5
+;LCA;Gros Islet;6
+;LCA;Laborie;7
+;LCA;Micoud;8
+;LCA;SoufriÃ¨re;9
+;LCA;Vieux Fort;10
+;SPM;Miquelon-Langlade;1
+;SPM;Saint-Pierre;2
+;VCT;Charlotte;1
+;VCT;Grenadines;2
+;VCT;Saint Andrew;3
+;VCT;Saint David;4
+;VCT;Saint George;5
+;VCT;Saint Patrick;6
+;WSM;A'ana;1
+;WSM;Aiga-i-le-Tai;2
+;WSM;Atua;3
+;WSM;Fa'asaleleaga;4
+;WSM;Gaga'emauga;5
+;WSM;Gagaifomauga;6
+;WSM;Palauli;7
+;WSM;Satupa'itea;8
+;WSM;Tuamasaga;9
+;WSM;Va'a-o-Fonoti;10
+;WSM;Vaisigano;11
+;SMR;Acquaviva;1
+;SMR;Borgo Maggiore;2
+;SMR;Chiesanuova;3
+;SMR;Domagnano;4
+;SMR;Faetano;5
+;SMR;Fiorentino;6
+;SMR;Montegiardino;7
+;SMR;San Marino;8
+;SMR;Serravalle;9
+;STP;PrÃ­ncipe;1
+;STP;SÃ£o TomÃ©;2
+;SAU;`Asir;1
+;SAU;Al Bahah;2
+;SAU;Al Hudud ash Shamaliyah;3
+;SAU;Al Jawf;4
+;SAU;Al Madinah;5
+;SAU;Al Quassim;6
+;SAU;Ar Riyad;7
+;SAU;Ash Sharqiyah;8
+;SAU;Ha'il;9
+;SAU;Jizan;10
+;SAU;Makkah;11
+;SAU;Najran;12
+;SAU;Tabuk;13
+;SEN;Dakar;1
+;SEN;Diourbel;2
+;SEN;Fatick;3
+;SEN;KÃ©dougou;4
+;SEN;Kaffrine;5
+;SEN;Kaolack;6
+;SEN;Kolda;7
+;SEN;Louga;8
+;SEN;Louga;8
+;SEN;Matam;9
+;SEN;SÃ©dhiou;10
+;SEN;Saint-Louis;11
+;SEN;Tambacounda;12
+;SEN;ThiÃ¨s;13
+;SEN;Ziguinchor;14
+;SRB;Å umadijski;1
+;SRB;Borski;2
+;SRB;BraniÄevski;3
+;SRB;Grad Beograd;4
+;SRB;JablaniÄki;5
+;SRB;JuÅ¾no-BaÄki;6
+;SRB;JuÅ¾no-Banatski;7
+;SRB;Kolubarski;8
+;SRB;MaÄvanski;9
+;SRB;MoraviÄki;10
+;SRB;NiÅ¡avski;11
+;SRB;PÄinjski;12
+;SRB;Pirotski;13
+;SRB;Podunavski;14
+;SRB;Pomoravski;15
+;SRB;RaÅ¡ki;16
+;SRB;Rasinski;17
+;SRB;Severno-BaÄki;18
+;SRB;Severno-Banatski;19
+;SRB;Srednje-Banatski;20
+;SRB;Sremski;21
+;SRB;TopliÄki;22
+;SRB;ZajeÄarski;23
+;SRB;Zapadno-BaÄki;24
+;SRB;Zlatiborski;25
+;SYC;Anse Ã‰toile;1
+;SYC;Anse aux Pins;2
+;SYC;Anse Boileau;3
+;SYC;Anse Royale;4
+;SYC;Au Cap;5
+;SYC;Baie Lazare;6
+;SYC;Baie Sainte Anne;7
+;SYC;Beau Vallon;8
+;SYC;Bel Air;9
+;SYC;Belombre;10
+;SYC;Cascade;11
+;SYC;English River;12
+;SYC;Glacis;13
+;SYC;Grand' Anse;14
+;SYC;Grand'Anse Praslin;15
+;SYC;La Digue and Inner Islands;16
+;SYC;Les Mamelles;17
+;SYC;Mont Buxton;18
+;SYC;Mont Fleuri;19
+;SYC;Outer Islands;20
+;SYC;Plaisance;21
+;SYC;Pointe La Rue;22
+;SYC;Port Glaud;23
+;SYC;Roche CaÃ¯man;24
+;SYC;Saint Louis;25
+;SYC;Takamaka;26
+;SLE;Eastern;1
+;SLE;Northern;2
+;SLE;Southern;3
+;SLE;Western;4
+;SGP;Central;1
+;SGP;East;2
+;SGP;North-East;3
+;SGP;North;4
+;SGP;West;5
+;SVK;Å½ilinskÃ½;1
+;SVK;BanskobystrickÃ½;2
+;SVK;BratislavskÃ½;3
+;SVK;KoÅ¡ickÃ½;4
+;SVK;Nitriansky;5
+;SVK;PreÅ¡ovskÃ½;6
+;SVK;TrenÄiansky;7
+;SVK;TrnavskÃ½;8
+;SVN;Gorenjska;1
+;SVN;GoriÅ¡ka;2
+;SVN;Jugovzhodna Slovenija;3
+;SVN;KoroÅ¡ka;4
+;SVN;Notranjsko-kraÅ¡ka;5
+;SVN;Obalno-kraÅ¡ka;6
+;SVN;Osrednjeslovenska;7
+;SVN;Podravska;8
+;SVN;Pomurska;9
+;SVN;Savinjska;10
+;SVN;Spodnjeposavska;11
+;SVN;Zasavska;12
+;SLB;Central;1
+;SLB;Choiseul;2
+;SLB;Guadalcanal;3
+;SLB;Honiara;4
+;SLB;Isabel;5
+;SLB;Makira Ulawa;6
+;SLB;Malaita;7
+;SLB;Rennell and Bellona;8
+;SLB;Temotu;9
+;SLB;Western;10
+;SOM;Awdal;1
+;SOM;Bakool;2
+;SOM;Banaadir;3
+;SOM;Bari;4
+;SOM;Bay;5
+;SOM;Galguduud;6
+;SOM;Gedo;7
+;SOM;Hiiraan;8
+;SOM;Jubbada Dhexe;9
+;SOM;Jubbada Hoose;10
+;SOM;Mudug;11
+;SOM;Nugaal;12
+;SOM;Sanaag;13
+;SOM;Shabeellaha Dhexe;14
+;SOM;Shabeellaha Hoose;15
+;SOM;Sool;16
+;SOM;Togdheer;17
+;SOM;Woqooyi Galbeed;18
+;ZAF;Eastern Cape;1
+;ZAF;Free State;2
+;ZAF;Gauteng;3
+;ZAF;KwaZulu-Natal;4
+;ZAF;Limpopo;5
+;ZAF;Mpumalanga;6
+;ZAF;North West;7
+;ZAF;Northern Cape;8
+;ZAF;Western Cape;9
+;KOR;Busan;1
+;KOR;Chungcheongbuk-do;2
+;KOR;Chungcheongnam-do;3
+;KOR;Daegu;4
+;KOR;Daejeon;5
+;KOR;Gangwon-do;6
+;KOR;Gwangju;7
+;KOR;Gyeonggi-do;8
+;KOR;Gyeongsangbuk-do;9
+;KOR;Gyeongsangnam-do;10
+;KOR;Incheon;11
+;KOR;Jeju;12
+;KOR;Jeollabuk-do;13
+;KOR;Jeollanam-do;14
+;KOR;Sejong;15
+;KOR;Seoul;16
+;KOR;Ulsan;17
+;SSD;Central Equatoria;1
+;SSD;Eastern Equatoria;2
+;SSD;Jungoli;3
+;SSD;Lakes;4
+;SSD;North Bahr-al-Ghazal;5
+;SSD;Unity;6
+;SSD;Upper Nile;7
+;SSD;Warap;8
+;SSD;West Bahr-al-Ghazal;9
+;SSD;West Equatoria;10
+;ESP;AndalucÃ­a;1
+;ESP;AragÃ³n;2
+;ESP;Cantabria;3
+;ESP;Castilla-La Mancha;4
+;ESP;Castilla y LeÃ³n;5
+;ESP;CataluÃ±a;6
+;ESP;Ceuta y Melilla;7
+;ESP;Comunidad de Madrid;8
+;ESP;Comunidad Foral de Navarra;9
+;ESP;Comunidad Valenciana;10
+;ESP;Extremadura;11
+;ESP;Galicia;12
+;ESP;Islas Baleares;13
+;ESP;Islas Canarias;14
+;ESP;La Rioja;15
+;ESP;PaÃ­s Vasco;16
+;ESP;Principado de Asturias;17
+;ESP;RegiÃ³n de Murcia;18
+;LKA;Ampara;1
+;LKA;Anuradhapura;2
+;LKA;Badulla;3
+;LKA;Batticaloa;4
+;LKA;Colombo;5
+;LKA;Galle;6
+;LKA;Gampaha;7
+;LKA;Hambantota;8
+;LKA;Jaffna;9
+;LKA;Kalutara;10
+;LKA;Kandy;11
+;LKA;Kegalle;12
+;LKA;Kilinochchi;13
+;LKA;Kurunegala;14
+;LKA;Mannar;15
+;LKA;Matale;16
+;LKA;Matara;17
+;LKA;Moneragala;18
+;LKA;Mullaitivu;19
+;LKA;Nuwara Eliya;20
+;LKA;Polonnaruwa;21
+;LKA;Puttalam;22
+;LKA;Ratnapura;23
+;LKA;Trincomalee;24
+;LKA;Vavuniya;25
+;SDN;Al Jazirah;1
+;SDN;Al Qadarif;2
+;SDN;Blue Nile;3
+;SDN;Central Darfur;4
+;SDN;East Darfur;5
+;SDN;Kassala;6
+;SDN;Khartoum;7
+;SDN;North Darfur;8
+;SDN;North Kurdufan;9
+;SDN;Northern;10
+;SDN;Red Sea;11
+;SDN;River Nile;12
+;SDN;Sennar;13
+;SDN;South Darfur;14
+;SDN;South Kurdufan;15
+;SDN;West Darfur;16
+;SDN;West Kurdufan;17
+;SDN;White Nile;18
+;SUR;Brokopondo;1
+;SUR;Commewijne;2
+;SUR;Coronie;3
+;SUR;Marowijne;4
+;SUR;Nickerie;5
+;SUR;Para;6
+;SUR;Paramaribo;7
+;SUR;Saramacca;8
+;SUR;Sipaliwini;9
+;SUR;Wanica;10
+;SJM;Jan Mayen;1
+;SJM;Svalbard;2
+;SWZ;Hhohho;1
+;SWZ;Lubombo;2
+;SWZ;Manzini;3
+;SWZ;Shiselweni;4
+;SWE;Ã–stergÃ¶tland;1
+;SWE;Blekinge;2
+;SWE;Dalarna;3
+;SWE;GÃ¤vleborg;4
+;SWE;Gotland;5
+;SWE;Halland;6
+;SWE;JÃ¤mtland;7
+;SWE;JÃ¶nkÃ¶ping;8
+;SWE;Kalmar;9
+;SWE;Kronoberg;10
+;SWE;Norrbotten;11
+;SWE;Orebro;12
+;SWE;SÃ¶dermanland;13
+;SWE;SkÃ¥ne;14
+;SWE;Stockholm;15
+;SWE;Uppsala;16
+;SWE;VÃ¤rmland;17
+;SWE;VÃ¤sterbotten;18
+;SWE;VÃ¤sternorrland;19
+;SWE;VÃ¤stmanland;20
+;SWE;VÃ¤stra GÃ¶taland;21
+;CHE;Aargau;1
+;CHE;Appenzell Ausserrhoden;2
+;CHE;Appenzell Innerrhoden;3
+;CHE;Basel-Landschaft;4
+;CHE;Basel-Stadt;5
+;CHE;Bern;6
+;CHE;Fribourg;7
+;CHE;GenÃ¨ve;8
+;CHE;Glarus;9
+;CHE;GraubÃ¼nden;10
+;CHE;Jura;11
+;CHE;Lucerne;12
+;CHE;NeuchÃ¢tel;13
+;CHE;Nidwalden;14
+;CHE;Obwalden;15
+;CHE;Sankt Gallen;16
+;CHE;Schaffhausen;17
+;CHE;Schwyz;18
+;CHE;Solothurn;19
+;CHE;Thurgau;20
+;CHE;Ticino;21
+;CHE;Uri;22
+;CHE;Valais;23
+;CHE;Vaud;24
+;CHE;ZÃ¼rich;25
+;CHE;Zug;26
+;SYR;Al á¸¤asakah;1
+;SYR;Aleppo;2
+;SYR;Ar Raqqah;3
+;SYR;As Suwayda';4
+;SYR;Damascus;5
+;SYR;Dar`a;6
+;SYR;Dayr Az Zawr;7
+;SYR;Hamah;8
+;SYR;Hims;9
+;SYR;Idlib;10
+;SYR;Lattakia;11
+;SYR;Quneitra;12
+;SYR;Rif Dimashq;13
+;SYR;Tartus;14
+;TWN;Fujian;1
+;TWN;Kaohsiung;2
+;TWN;New Taipei;3
+;TWN;Taichung;4
+;TWN;Tainan;5
+;TWN;Taipei;6
+;TWN;Taiwan;7
+;TJK;Dushanbe;1
+;TJK;Gorno-Badakhshan;2
+;TJK;Khatlon;3
+;TJK;Leninabad;4
+;TJK;Tadzhikistan Territories;5
+;TZA;Arusha;1
+;TZA;Dar es Salaam;2
+;TZA;Dodoma;3
+;TZA;Geita;4
+;TZA;Iringa;5
+;TZA;Kagera;6
+;TZA;Katavi;7
+;TZA;Kigoma;8
+;TZA;Kilimanjaro;9
+;TZA;Lindi;10
+;TZA;Manyara;11
+;TZA;Mara;12
+;TZA;Mbeya;13
+;TZA;Morogoro;14
+;TZA;Mtwara;15
+;TZA;Mwanza;16
+;TZA;Njombe;17
+;TZA;Pemba North;18
+;TZA;Pemba South;19
+;TZA;Pwani;20
+;TZA;Rukwa;21
+;TZA;Ruvuma;22
+;TZA;Shinyanga;23
+;TZA;Simiyu;24
+;TZA;Singida;25
+;TZA;Tabora;26
+;TZA;Tanga;27
+;TZA;Zanzibar North;28
+;TZA;Zanzibar South and Central;29
+;TZA;Zanzibar West;30
+;THA;Amnat Charoen;1
+;THA;Ang Thong;2
+;THA;Bangkok Metropolis;3
+;THA;Bueng Kan;4
+;THA;Buri Ram;5
+;THA;Chachoengsao;6
+;THA;Chai Nat;7
+;THA;Chaiyaphum;8
+;THA;Chanthaburi;9
+;THA;Chiang Mai;10
+;THA;Chiang Rai;11
+;THA;Chon Buri;12
+;THA;Chumphon;13
+;THA;Kalasin;14
+;THA;Kamphaeng Phet;15
+;THA;Kanchanaburi;16
+;THA;Khon Kaen;17
+;THA;Krabi;18
+;THA;Lampang;19
+;THA;Lamphun;20
+;THA;Loei;21
+;THA;Lop Buri;22
+;THA;Mae Hong Son;23
+;THA;Maha Sarakham;24
+;THA;Mukdahan;25
+;THA;Nakhon Nayok;26
+;THA;Nakhon Pathom;27
+;THA;Nakhon Phanom;28
+;THA;Nakhon Ratchasima;29
+;THA;Nakhon Sawan;30
+;THA;Nakhon Si Thammarat;31
+;THA;Nan;32
+;THA;Narathiwat;33
+;THA;Nong Bua Lam Phu;34
+;THA;Nong Khai;35
+;THA;Nonthaburi;36
+;THA;Pathum Thani;37
+;THA;Pattani;38
+;THA;Phangnga;39
+;THA;Phatthalung;40
+;THA;Phayao;41
+;THA;Phetchabun;42
+;THA;Phetchaburi;43
+;THA;Phichit;44
+;THA;Phitsanulok;45
+;THA;Phra Nakhon Si Ayutthaya;46
+;THA;Phrae;47
+;THA;Phuket;48
+;THA;Prachin Buri;49
+;THA;Prachuap Khiri Khan;50
+;THA;Ranong;51
+;THA;Ratchaburi;52
+;THA;Rayong;53
+;THA;Roi Et;54
+;THA;Sa Kaeo;55
+;THA;Sakon Nakhon;56
+;THA;Samut Prakan;57
+;THA;Samut Sakhon;58
+;THA;Samut Songkhram;59
+;THA;Saraburi;60
+;THA;Satun;61
+;THA;Si Sa Ket;62
+;THA;Sing Buri;63
+;THA;Songkhla;64
+;THA;Sukhothai;65
+;THA;Suphan Buri;66
+;THA;Surat Thani;67
+;THA;Surin;68
+;THA;Tak;69
+;THA;Trang;70
+;THA;Trat;71
+;THA;Ubon Ratchathani;72
+;THA;Udon Thani;73
+;THA;Uthai Thani;74
+;THA;Uttaradit;75
+;THA;Yala;76
+;THA;Yasothon;77
+;TLS;Aileu;1
+;TLS;Ainaro;2
+;TLS;Ambeno;3
+;TLS;Baucau;4
+;TLS;Bobonaro;5
+;TLS;Covalima;6
+;TLS;Dili;7
+;TLS;Ermera;8
+;TLS;LautÃ©m;9
+;TLS;LiquiÃ§Ã¡;10
+;TLS;Manatuto;11
+;TLS;Manufahi;12
+;TLS;Viqueque;13
+;TGO;Centre;1
+;TGO;Kara;2
+;TGO;Maritime;3
+;TGO;Plateaux;4
+;TGO;Savanes;5
+;TKL;Anafu;1
+;TKL;Fakaofo;2
+;TKL;Nukunonu;3
+;TON;'Eua;1
+;TON;Ha'apai;2
+;TON;Niuas;3
+;TON;Tongatapu;4
+;TON;Vava'u;5
+;TTO;Arima;1
+;TTO;Chaguanas;2
+;TTO;Couva-Tabaquite-Talparo;3
+;TTO;Diego Martin;4
+;TTO;Mayaro/Rio Claro;5
+;TTO;Penal-Debe;6
+;TTO;Point Fortin;7
+;TTO;Port of Spain;8
+;TTO;Princes Town;9
+;TTO;San Fernando;10
+;TTO;San Juan-Laventille;11
+;TTO;Sangre Grande;12
+;TTO;Siparia;13
+;TTO;Tobago;14
+;TTO;Tunapuna/Piarco;15
+;TUN;Ariana;1
+;TUN;BÃ©ja;2
+;TUN;Ben Arous (Tunis Sud);3
+;TUN;Bizerte;4
+;TUN;GabÃ¨s;5
+;TUN;Gafsa;6
+;TUN;Jendouba;7
+;TUN;Kairouan;8
+;TUN;KassÃ©rine;9
+;TUN;Kebili;10
+;TUN;Le Kef;11
+;TUN;MÃ©denine;12
+;TUN;Mahdia;13
+;TUN;Manubah;14
+;TUN;Monastir;15
+;TUN;Nabeul;16
+;TUN;Sfax;17
+;TUN;Sidi Bou Zid;18
+;TUN;Siliana;19
+;TUN;Sousse;20
+;TUN;Tataouine;21
+;TUN;Tozeur;22
+;TUN;Tunis;23
+;TUN;Zaghouan;24
+;TUR;Ã‡anakkale;1
+;TUR;Ã‡ankiri;2
+;TUR;Ã‡orum;3
+;TUR;Adana;4
+;TUR;Adiyaman;5
+;TUR;Afyon;6
+;TUR;Agri;7
+;TUR;Aksaray;8
+;TUR;Amasya;9
+;TUR;Ankara;10
+;TUR;Antalya;11
+;TUR;Ardahan;12
+;TUR;Artvin;13
+;TUR;Aydin;14
+;TUR;Balikesir;15
+;TUR;BartÄ±n;16
+;TUR;Batman;17
+;TUR;Bayburt;18
+;TUR;Bilecik;19
+;TUR;BingÃ¶l;20
+;TUR;Bitlis;21
+;TUR;Bolu;22
+;TUR;Burdur;23
+;TUR;Bursa;24
+;TUR;DÃ¼zce;25
+;TUR;Denizli;26
+;TUR;Diyarbakir;27
+;TUR;Edirne;28
+;TUR;ElazÄ±ÄŸ;29
+;TUR;Erzincan;30
+;TUR;Erzurum;31
+;TUR;Eskisehir;32
+;TUR;GÃ¼mÃ¼shane;33
+;TUR;Gaziantep;34
+;TUR;Giresun;35
+;TUR;Hakkari;36
+;TUR;Hatay;37
+;TUR;IÄŸdÄ±r;38
+;TUR;Isparta;39
+;TUR;Istanbul;40
+;TUR;Izmir;41
+;TUR;K. Maras;42
+;TUR;KÃ¼tahya;43
+;TUR;KarabÃ¼k;44
+;TUR;Karaman;45
+;TUR;Kars;46
+;TUR;Kastamonu;47
+;TUR;Kayseri;48
+;TUR;Kilis;49
+;;;Province
+;TUR;Kinkkale;50
+;TUR;Kirklareli;51
+;TUR;Kirsehir;52
+;TUR;Kocaeli;53
+;TUR;Konya;54
+;TUR;Malatya;55
+;TUR;Manisa;56
+;TUR;Mardin;57
+;TUR;Mersin;58
+;TUR;Mugla;59
+;TUR;Mus;60
+;TUR;Nevsehir;61
+;TUR;Nigde;62
+;TUR;Ordu;63
+;TUR;Osmaniye;64
+;TUR;Rize;65
+;TUR;Sakarya;66
+;TUR;Samsun;67
+;TUR;Sanliurfa;68
+;TUR;Siirt;69
+;TUR;Sinop;70
+;TUR;Sirnak;71
+;TUR;Sivas;72
+;TUR;Tekirdag;73
+;TUR;Tokat;74
+;TUR;Trabzon;75
+;TUR;Tunceli;76
+;TUR;Usak;77
+;TUR;Van;78
+;TUR;Yalova;79
+;TUR;Yozgat;80
+;TUR;Zinguldak;81
+;TKM;AÅŸgabat;1
+;TKM;Ahal;2
+;TKM;Balkan;3
+;TKM;Chardzhou;4
+;TKM;Mary;5
+;TKM;Tashauz;6
+;TCA;Grand Turk;1
+;TCA;Middle Caicos;2
+;TCA;North Caicos;3
+;TCA;Providenciales and West Caicos;4
+;TCA;Salt Cay;5
+;TCA;South Caicos and East Caicos;6
+;TUV;Funafuti;1
+;TUV;Nanumanga;2
+;TUV;Nanumea;3
+;TUV;Niulakita;4
+;TUV;Niutao;5
+;TUV;Nui;6
+;TUV;Nukufetau;7
+;TUV;Nukulaelae;8
+;TUV;Vaitupu;9
+;UGA;Adjumani;1
+;UGA;Apac;2
+;UGA;Arua;3
+;UGA;Bugiri;4
+;UGA;Bundibugyo;5
+;UGA;Bushenyi;6
+;UGA;Busia;7
+;UGA;Gulu;8
+;UGA;Hoima;9
+;UGA;Iganga;10
+;UGA;Jinja;11
+;UGA;Kabale;12
+;UGA;Kabarole;13
+;UGA;Kaberamaido;14
+;UGA;Kalangala;15
+;UGA;Kampala;16
+;UGA;Kamuli;17
+;UGA;Kamwenge;18
+;UGA;Kanungu;19
+;UGA;Kapchorwa;20
+;UGA;Kasese;21
+;UGA;Katakwi;22
+;UGA;Kayunga;23
+;UGA;Kibale;24
+;UGA;Kiboga;25
+;UGA;Kisoro;26
+;UGA;Kitgum;27
+;UGA;Kotido;28
+;UGA;Kumi;29
+;UGA;Kyenjojo;30
+;UGA;Lake Albert;31
+;UGA;Lake Victoria;32
+;UGA;Lira;33
+;UGA;Luwero;34
+;UGA;Masaka;35
+;UGA;Masindi;36
+;UGA;Mayuge;37
+;UGA;Mbale;38
+;UGA;Mbarara;39
+;UGA;Moroto;40
+;UGA;Moyo;41
+;UGA;Mpigi;42
+;UGA;Mubende;43
+;UGA;Mukono;44
+;UGA;Nakapiripirit;45
+;UGA;Nakasongola;46
+;UGA;Nebbi;47
+;UGA;Ntungamo;48
+;UGA;Pader;49
+;UGA;Pallisa;50
+;UGA;Rakai;51
+;UGA;Rukungiri;52
+;UGA;Sembabule;53
+;UGA;Sironko;54
+;UGA;Soroti;55
+;UGA;Tororo;56
+;UGA;Wakiso;57
+;UGA;Yumbe;58
+;UKR;Cherkasy;1
+;UKR;Chernihiv;2
+;UKR;Chernivtsi;3
+;UKR;Crimea;4
+;UKR;Dnipropetrovs'k;5
+;UKR;Donets'k;6
+;UKR;Ivano-Frankivs'k;7
+;UKR;Kharkiv;8
+;UKR;Kherson;9
+;UKR;Khmel'nyts'kyy;10
+;UKR;Kiev City;11
+;UKR;Kiev;12
+;UKR;Kirovohrad;13
+;UKR;L'viv;14
+;UKR;Luhans'k;15
+;UKR;Mykolayiv;16
+;UKR;Odessa;17
+;UKR;Poltava;18
+;UKR;Rivne;19
+;UKR;Sevastopol';20
+;UKR;Sumy;21
+;UKR;Ternopil';22
+;UKR;Transcarpathia;23
+;UKR;Vinnytsya;24
+;UKR;Volyn;25
+;UKR;Zaporizhzhya;26
+;UKR;Zhytomyr;27
+;ARE;Abu Dhabi;1
+;ARE;Ajman;2
+;ARE;Dubay;3
+;ARE;Fujayrah;4
+;ARE;Neutral Zone;5
+;ARE;Ras Al Khaymah;6
+;ARE;Sharjah;7
+;ARE;Umm Al Qaywayn;8
+;GBR;England;1
+;GBR;Northern Ireland;2
+;GBR;Scotland;3
+;GBR;Wales;4
+;UMI;Baker;1
+;UMI;Howland;2
+;UMI;Jarvis island;3
+;UMI;Johnston;4
+;UMI;Kingman Reef;5
+;UMI;Midway;6
+;UMI;Navassa;7
+;UMI;Palmyra;8
+;UMI;Wake;9
+;USA;Alabama;1
+;USA;Alaska;2
+;USA;Alaska;2
+;USA;Arizona;3
+;USA;Arkansas;4
+;USA;California;5
+;USA;Colorado;6
+;USA;Connecticut;7
+;USA;Delaware;8
+;USA;District of Columbia;9
+;USA;Florida;10
+;USA;Georgia;11
+;USA;Hawaii;12
+;USA;Idaho;13
+;USA;Illinois;14
+;USA;Indiana;15
+;USA;Iowa;16
+;USA;Kansas;17
+;USA;Kentucky;18
+;USA;Louisiana;19
+;USA;Maine;20
+;USA;Maryland;21
+;USA;Massachusetts;22
+;USA;Michigan;23
+;USA;Minnesota;24
+;USA;Mississippi;25
+;USA;Missouri;26
+;USA;Montana;27
+;USA;Nebraska;28
+;USA;Nevada;29
+;USA;New Hampshire;30
+;USA;New Jersey;31
+;USA;New Mexico;32
+;USA;New York;33
+;USA;North Carolina;34
+;USA;North Dakota;35
+;USA;Ohio;36
+;USA;Oklahoma;37
+;USA;Oregon;38
+;USA;Pennsylvania;39
+;USA;Rhode Island;40
+;USA;South Carolina;41
+;USA;South Dakota;42
+;USA;Tennessee;43
+;USA;Texas;44
+;USA;Utah;45
+;USA;Vermont;46
+;USA;Virginia;47
+;USA;Washington;48
+;USA;West Virginia;49
+;USA;Wisconsin;50
+;USA;Wyoming;51
+;URY;Artigas;1
+;URY;Canelones;2
+;URY;Cerro Largo;3
+;URY;Colonia;4
+;URY;Durazno;5
+;URY;Flores;6
+;URY;Florida;7
+;URY;Lavalleja;8
+;URY;Maldonado;9
+;URY;Montevideo;10
+;URY;PaysandÃº;11
+;URY;RÃ­o Negro;12
+;URY;Rivera;13
+;URY;Rocha;14
+;URY;Salto;15
+;URY;San JosÃ©;16
+;URY;Soriano;17
+;URY;TacuarembÃ³;18
+;URY;Treinta y Tres;19
+;UZB;Andijon;1
+;UZB;Bukhoro;2
+;UZB;Ferghana;3
+;UZB;Jizzakh;4
+;UZB;Karakalpakstan;5
+;UZB;Kashkadarya;6
+;UZB;Khorezm;7
+;UZB;Namangan;8
+;UZB;Navoi;9
+;UZB;Samarkand;10
+;UZB;Sirdaryo;11
+;UZB;Surkhandarya;12
+;UZB;Tashkent City;13
+;UZB;Tashkent;14
+;VUT;Malampa;1
+;VUT;Penama;2
+;VUT;Sanma;3
+;VUT;Shefa;4
+;VUT;Tafea;5
+;VUT;Torba;6
+;VEN;Amazonas;1
+;VEN;AnzoÃ¡tegui;2
+;VEN;Apure;3
+;VEN;Aragua;4
+;VEN;Barinas;5
+;VEN;BolÃ­var;6
+;VEN;Carabobo;7
+;VEN;Cojedes;8
+;VEN;Delta Amacuro;9
+;VEN;Dependencias Federales;10
+;VEN;Distrito Capital;11
+;VEN;FalcÃ³n;12
+;VEN;GuÃ¡rico;13
+;VEN;Lara;14
+;VEN;MÃ©rida;15
+;VEN;Miranda;16
+;VEN;Monagas;17
+;VEN;Nueva Esparta;18
+;VEN;Portuguesa;19
+;VEN;Sucre;20
+;VEN;TÃ¡chira;21
+;VEN;Trujillo;22
+;VEN;Vargas;23
+;VEN;Yaracuy;24
+;VEN;Zulia;25
+;VNM;ÄÃ  Náºµng;1
+;VNM;Äá»“ng Nai;2
+;VNM;Äá»“ng ThÃ¡p;3
+;VNM;ÄÄƒk NÃ´ng;4
+;VNM;Äáº¯k Láº¯k;5
+;VNM;Äiá»‡n BiÃªn;6
+;VNM;An Giang;7
+;VNM;BÃ  Rá»‹a - VÅ©ng TÃ u;8
+;VNM;BÃ¬nh Äá»‹nh;9
+;VNM;BÃ¬nh DÆ°Æ¡ng;10
+;VNM;BÃ¬nh PhÆ°á»›c;11
+;VNM;BÃ¬nh Thuáº­n;12
+;VNM;Báº¡c LiÃªu;13
+;VNM;Báº¯c Giang;14
+;VNM;Báº¯c Káº¡n;15
+;VNM;Báº¯c Ninh;16
+;VNM;Báº¿n Tre;17
+;VNM;CÃ  Mau;18
+;VNM;Cao Báº±ng;19
+;VNM;Cáº§n ThÆ¡;20
+;VNM;Gia Lai;21
+;VNM;HÃ  Giang;22
+;VNM;HÃ  Ná»™i;23
+;VNM;HÃ  Nam;24
+;VNM;HÃ  TÄ©nh;25
+;VNM;Há»“ ChÃ­ Minh city;26
+;VNM;HÃ²a BÃ¬nh;27
+;VNM;HÆ°ng YÃªn;28
+;VNM;Háº£i DÆ°Æ¡ng;29
+;VNM;Háº£i PhÃ²ng;30
+;VNM;Háº­u Giang;31
+;VNM;KhÃ¡nh HÃ²a;32
+;VNM;KiÃªn Giang;33
+;VNM;KiÃªn Giang;33
+;VNM;Kon Tum;34
+;VNM;LÃ o Cai;35
+;VNM;LÃ¢m Äá»“ng;36
+;VNM;Lai ChÃ¢u;37
+;VNM;Láº¡ng SÆ¡n;38
+;VNM;Long An;39
+;VNM;Nam Äá»‹nh;40
+;VNM;Nghá»‡ An;41
+;VNM;Ninh BÃ¬nh;42
+;VNM;Ninh BÃ¬nh;42
+;VNM;Ninh Thuáº­n;43
+;VNM;PhÃº Thá»;44
+;VNM;PhÃº YÃªn;45
+;VNM;Quáº£ng BÃ¬nh;46
+;VNM;Quáº£ng Nam;47
+;VNM;Quáº£ng NgÃ£i;48
+;VNM;Quáº£ng Ninh;49
+;VNM;Quáº£ng Trá»‹;50
+;VNM;SÃ³c TrÄƒng;51
+;VNM;SÆ¡n La;52
+;VNM;TÃ¢y Ninh;53
+;VNM;ThÃ¡i BÃ¬nh;54
+;VNM;ThÃ¡i NguyÃªn;55
+;VNM;Thá»«a ThiÃªn - Huáº¿;56
+;VNM;Thanh HÃ³a;57
+;VNM;Tiá»n Giang;58
+;VNM;TrÃ  Vinh;59
+;VNM;TuyÃªn Quang;60
+;VNM;VÄ©nh Long;61
+;VNM;VÄ©nh PhÃºc;62
+;VNM;YÃªn BÃ¡i;63
+;VIR;Saint Croix;1
+;VIR;Saint John;2
+;VIR;Saint Thomas;3
+;WLF;Alo;1
+;WLF;Singave;2
+;WLF;UvÃ©a;3
+;ESH;Boujdour;1
+;ESH;Es Semara;2
+;ESH;Laayoune;3
+;ESH;Oued el Dahab;4
+;YEM;`Adan;1
+;YEM;Abyan;2
+;YEM;Al Bayda';3
+;YEM;Al Dali';4
+;YEM;Al Hudaydah;5
+;YEM;Al Jawf;6
+;YEM;Al Mahrah;7
+;YEM;Al Mahwit;8
+;YEM;Amanat Al Asimah;9
+;YEM;Amran;10
+;YEM;Dhamar;11
+;YEM;Hadramawt;12
+;YEM;Hajjah;13
+;YEM;Ibb;14
+;YEM;Lahij;15
+;YEM;Ma'rib;16
+;YEM;Raymah;17
+;YEM;Sa`dah;18
+;YEM;San`a';19
+;YEM;Shabwah;20
+;YEM;Ta`izz;21
+;ZMB;Central;1
+;ZMB;Copperbelt;2
+;ZMB;Eastern;3
+;ZMB;Luapula;4
+;ZMB;Lusaka;5
+;ZMB;Muchinga;6
+;ZMB;North-Western;7
+;ZMB;Northern;8
+;ZMB;Southern;9
+;ZMB;Western;10
+;ZWE;Bulawayo;1
+;ZWE;Harare;2
+;ZWE;Manicaland;3
+;ZWE;Mashonaland Central;4
+;ZWE;Mashonaland East;5
+;ZWE;Mashonaland West;6
+;ZWE;Masvingo;7
+;ZWE;Matabeleland North;8
+;ZWE;Matabeleland South;9
+;ZWE;Midlands;10
