@@ -1467,7 +1467,7 @@
 1676;Shizuoka;JAP;JAP;3767;japanese 100%;Shizuoka;tea;30;"asia"
 1677;Nagano;JAP;JAP;2214;japanese 100%;Nagano;gold_silver;30;"asia"
 1678;Okinawa;USA;RYK,CHI;1000;Ryukyuan 100%;Okinawa;gas;30;"asia"
-1679;Amari;USA;RYK,CHI;318;Ryukyuan 100%;Amari;sugar;30;"asia"
+1679;Amari;JAP;JAP;318;japanese 100%;Amari;sugar;30;"asia"
 2525;Marcus;USA;;0;japanese 100%;Marcus;other_minerals;30;"oceania"
 #TOT;Japan;JAP;;119793;Japanese 97.2%, Korean 0.5%, Chinese 0.4%, filipino 0.6%, Rikukyuan 1.3%;;;;
 1385;Johor Bahru;MSY;MSY;3233;chinese 40%, indian 12%, malay 48%;Johor Bahru;rubber;62;"asia"
@@ -1686,7 +1686,7 @@
 1693;Sawira;MOR;MOR;100;sunni_arab 100%;Marrakech-Tensift-El Haouz;grain;66;"africa"
 1694;Agadir;MOR;MOR;3100;berber 84%, sunni_arab 16%;Souss-Massa-Drâa;fish;66;"africa"
 1695;Ifni;SPA;MOR;13;berber 68%, sunni_arab 32%;Guelmim-Es Semara;wool;66;"africa"
-1696;Tarfaya;SPA;MOR;400;sunni_arab 100%;Guelmim-Es Semara;fish;66;"africa"
+1696;Tarfaya;MOR;MOR;400;sunni_arab 100%;Guelmim-Es Semara;fish;66;"africa"
 1697;Figuig;MOR;MOR;18;sunni_arab 100%;Figuig;wool;66;"africa"
 1698;Rashidia;MOR;MOR;41;berber 90%, sunni_arab 10%;Meknès-Tafilalet;grain;66;"africa"
 1699;Warzazat;MOR;MOR;62;berber 90%, sunni_arab 10%;Warzazat;wool;66;"africa"
