@@ -2851,8 +2851,8 @@
 2068;Harare;ZIM;ZIM;3467;shona 96%, white_anglo 4%;Harare;tobacco;47;"africa"
 2069;Gweru;ZIM;ZIM;1614;shona 91%, nguni 9%;Gweru;other_minerals;47;"africa"
 2070;Mutare;ZIM;ZIM;1752;shona 100%;Mutare;cotton;47;"africa"
-2071;Bulawayo;ZIM;ZIM;1336;nguni 80%, venda 20%;Bulawayo;iron;47;"africa"
-2072;Hwange;ZIM;ZIM;749;Tonga 17%, nguni 83%;Hwange;cattle;47;"africa"
+2071;Bulawayo;ZIM;ZIM,MAT;1336;nguni 80%, venda 20%;Bulawayo;iron;47;"africa"
+2072;Hwange;ZIM;ZIM,MAT;749;Tonga 17%, nguni 83%;Hwange;cattle;47;"africa"
 2073;Masvingo;ZIM;ZIM;1485;shona 100%;Masvingo;iron;47;"africa"
 2635;Kariba;ZIM;ZIM;2653;shona 100%;Kariba;sugar;47;"africa"
 #TOT;Zimbabwe;ZIM;;0;Shona 82%, nguni 14%, venda 2%, tonga 1%, white_anglo 1%;13056;;;
