@@ -2836,7 +2836,7 @@
 #TOT;Yemen;YEM;;0;sunni_arab 60%, shia_arab 39.5%, somali 0.5%;24259;;;
 790;Kitwe;GBR;ZAM;1958;african_minor 45%, bemba 55%;Kitwe;copper;67;"africa"
 2012;Lusaka;GBR;ZAM;3465;black_anglo 52%, white_anglo 3%, african_minor 25%, tonga 15%, nguni 5%;Lusaka;sugar;67;"africa"
-2013;Mongu;GBR;ZAM;881;african_minor 16%, lozi 84%;Mongu;cattle;67;"africa"
+2013;Mongu;GBR;ZAM,BRT;881;african_minor 16%, lozi 84%;Mongu;cattle;67;"africa"
 2014;Kasempa;GBR;ZAM;706;african_minor 100%;Kasempa;grain;67;"africa"
 2015;Monzo;GBR;ZAM;1606;Tonga 77%, nguni 23%;Monzo;tobacco;67;"africa"
 2016;Kazembe;GBR;ZAM;958;bemba 100%;Kazembe;copper;67;"africa"
