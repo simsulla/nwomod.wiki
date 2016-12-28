@@ -41,7 +41,7 @@ BOT;Botswana;430;tswana;Gaborone;4.00%;secularism;democracy;1.15%;-0,9;4,5;3;
 BOU;Bougainville;;melanesian;Bougainville;1.50%;secularism;hms_government;0.58%;-2,86825;0,5;2;
 BRZ;Brazil;53443;white_portuguese,pardo_portuguese,black_portuguese;Rio de Janeiro;2.50%;secularism;democracy;0.53%;-2,672197;1,6;46;
 BRI;Brittany;;breton,french;Brest;17.00%;secularism;democracy;13.40%;0,07035;3,3;75;
-BRT;Barotseland;;lozi;Mongu;6.00%;secularism;presidential_dictatorship;1.00%;-1,5;0,7;26,5;
+BRT;Barotseland;;lozi;Mongu;6.00%;secularism;hms_government;1.00%;-1,5;0,7;26,5;
 BRU;Brunei;45;malay;Brunei;0.50%;secularism;absolute_monarchy;3.60%;-1,8;18;43;
 BUL;Bulgaria;7251;bulgarian;Sofia;14.50%;secularism;proletarian_dictatorship;10.20%;-1,011985;4,3;74;
 BUF;Burkina Faso;4376;black_french,mossi;Wagadugu;1.50%;secularism;democracy;0.25%;-3;0,7;30;
@@ -76,6 +76,7 @@ CUR;Curacao;101;dutch,black_dutch;Curacao;16.25%;secularism;hms_government;5.45%
 CYP;Cyprus;494;greek;Nicosia;6.50%;secularism;democracy;5.00%;-1;2,5;36;
 CZH;Czechoslovakia;15705;czech,slovak;Prague;18.00%;secularism;proletarian_dictatorship;7.45%;0,05234;0,8;60;65-105-225, communist250-128-114
 DAG;Dagestan;;avar,dargwa,kalmyk,russian;Kizylyar;14.75%;secularism;proletarian_dictatorship;7.73%;-0,671825;5,3;8;
+NCS;North Caucasus;;avar;Adygei;59.00%;secularism;theocracy;30.90%;0,828175;5,3;73,8;176-224-230
 DAI;Dai Viet;12348;vietnamese;Hanoi;11.00%;secularism;proletarian_dictatorship;2.43%;-2,215529;5,4;15;255-20-147
 DAR;Darfur;;fur;Fasher;2.25%;secularism;presidential_dictatorship;1.73%;-2,89062;2,7;2;
 DEN;Denmark;4271;danish;Copenhagen;20.75%;secularism;hms_government;14.73%;0,96246;3,4;74;
@@ -185,6 +186,7 @@ MRI;Mari El ;;mari,russian;Chistopol;14.75%;secularism;proletarian_dictatorship;
 MAR;Marshall Islands;11;micronesian;Marshall Islands;3.50%;secularism;democracy;5.93%;-1,5;0;18;
 MAT;Matabeleland;1156;nguni;Bulawayo;0%;secularism;democracy;0%;-0,531129;2,5;38,6;
 MAU;Mauritania;1006;sunni_arab;Nouakchott;0.50%;secularism;democracy;0.93%;-2,477348;5,1;7;
+MEL;Media Luna;6574;white_spanish;Santa Cruz;13.00%;secularism;democracy;16.20%;-0,718373;4,7;66,8;205-133-63
 MRT;Mauritius;481;indian,black_french;Mauritius;5.25%;secularism;democracy;2.85%;-2,437869;0;33;
 MEX;Mexico;28485;white_spanish,mestizo;Mexico City;11.00%;secularism;presidential_dictatorship;0.2%;-0,630343;2,5;51;0-100-0
 MIC;Micronesia;109;micronesian;Ponape;5.25%;secularism;democracy;5.50%;-1,5;0;22;135-206-250
@@ -256,7 +258,7 @@ SAA;Saudi Arabia;3860;sunni_arab;Riyadh;1.00%;secularism;absolute_monarchy;5.60%
 SAL;Saarland;812;german,french;Saarbrucken;62.00%;secularism;democracy;46.30%;2,55528;2,2;63;
 SCO;Scotland;;scottish,white_anglo;Edinburgh;11.25%;secularism;democracy;14.50%;-1,136524;7;42;
 SEN;Senegalia;2654;black_french,wolof;Dakar;0.75%;secularism;democracy;0.93%;-2,54957;1;23;
-CSM;Casamance;348;black_french,serer;Kaolack;3.00%;secularism;democracy;3.70%;-1,04957;1;42,5;
+CSM;Casamance;348;jola;Kaolack;3.00%;secularism;democracy;3.70%;-1,04957;1;42,5;
 SER;Serbia;5956;serb;Belgrade;11.25%;secularism;proletarian_dictatorship;9.50%;-1;3,8;26;119-136-153,  communist 153-50-204
 SEY;Seychelles;33;black_french;Seychelles;2.00%;secularism;democracy;2.45%;-1,5;2,3;28;
 SHA;Shan;;shan;Lashio;0.75%;secularism;presidential_dictatorship;0.68%;-2,5;8,4;3;
