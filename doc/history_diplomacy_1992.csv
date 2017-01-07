@@ -53,12 +53,12 @@ relation;GBR;BEU;5
 relation;GBR;CYI;5
 relation;GBR;TCI;5
 relation;GBR;Brunei;4
-relation;GBR;St Kits And Nevis;5
+relation;GBR;St Kits and Nevis;5
 relation;GBR;Maldives;4
-relation;GBR;Antigua And Barbuda;5
+relation;GBR;Antigua and Barbuda;5
 relation;GBR;Belize;5
 relation;GBR;Vanuatu;5
-relation;GBR;St Vincent And Grenadines;5
+relation;GBR;St Vincent and Grenadines;5
 relation;GBR;Kiribati;5
 relation;GBR;St Lucia;5
 relation;GBR;Dominica;5
@@ -82,7 +82,7 @@ relation;GBR;Botswana;4
 relation;GBR;Guyana;5
 relation;GBR;Zambia;4
 relation;GBR;Malta;4
-relation;GBR;Malawa;3
+relation;GBR;MLW;3
 relation;GBR;Kenya;4
 relation;GBR;Uganda;4
 relation;GBR;Trinidad and Tobago;4
@@ -107,17 +107,17 @@ relation;ITA;Slovenia;4
 relation;ITA;Libya;4
 relation;ITA;Somalia;4
 relation;FRA;Egypt;4
-relation;FRA;Rep Of The Congo;5
+relation;FRA;ROC;5
 relation;FRA;Algeria;5
 relation;FRA;Guinea;5
 relation;FRA;Morocco;5
 relation;FRA;St Lucia;5
 relation;FRA;Mauritania;5
 relation;FRA;Dominica;5
-relation;FRA;Guinea Bissau;5
+relation;FRA;Guinea-Bissau;5
 relation;FRA;Vanuatu;5
 relation;FRA;Comoros;5
-relation;FRA;Congo Free State;5
+relation;FRA;CNG;5
 relation;FRA;Djibouti;5
 relation;FRA;Seychelles;5
 relation;FRA;Central African Republic;5
@@ -130,27 +130,27 @@ relation;FRA;Chad;5
 relation;FRA;Ivory Coast;5
 relation;FRA;Gabon;5
 relation;FRA;Haiti;5
-relation;FRA;Luxemburg;5
+relation;FRA;LUX;5
 relation;FRA;Madagascar;5
 relation;FRA;Mali;5
 relation;FRA;Mauritius;5
 relation;FRA;Niger;5
 relation;FRA;Rwanda;5
-relation;FRA;Senegalia;5
+relation;FRA;Senegal;5
 relation;FRA;Togo;5
-relation;FRA;Tunis;5
-relation;FRA;Dai Viet;3
-relation;FRA;Luang Prabang;3
+relation;FRA;Tunisia;5
+relation;FRA;Viet Nam;3
+relation;FRA;LUA;3
 relation;FRA;Cameroon;5
 relation;GER;Austria;5
 relation;GER;Switzerland;5
-relation;GER;Luxemburg;4
-relation;GER;Bosnia;5
+relation;GER;LUX;4
+relation;GER;BOS;5
 relation;GER;Netherlands;5
 relation;GER;Denmark;5
 relation;GER;Slovenia;5
 relation;GER;Finland;4
-relation;GER;Ottoman Empire;3
+relation;GER;Turkey;3
 relation;GER;Croatia;5
 relation;GER;Sweden;3
 relation;GER;Czechoslovakia;5
@@ -164,7 +164,7 @@ relation;HND;Burma;4
 relation;HND;Nepal;4
 relation;CHI;Nepal;4
 relation;CHI;Pakistan;4
-relation;CHI;Dai Viet;1
+relation;CHI;Viet Nam;1
 relation;CHI;Mongolia;1
 relation;CHI;Burma;5
 relation;CHI;Cambodia;5
@@ -178,7 +178,7 @@ relation;JAP;Indonesia;5
 relation;JAP;Malaysia;4
 relation;JAP;Philippines;3
 relation;JAP;Thailand;4
-relation;JAP;Dai Viet;4
+relation;JAP;Viet Nam;4
 relation;JAP;India;4
 relation;JAP;China;2
 relation;SPA;Catalonia;5
@@ -201,9 +201,9 @@ relation;USA;Malaysia;4
 relation;USA;Kuwait;4
 relation;USA;United Arab Emirates;5
 relation;USA;Israel;5
-relation;USA;Congo Free State;4
+relation;USA;CNG;4
 relation;USA;Liberia;5
-relation;USA;Antigua And Barbuda;4
+relation;USA;Antigua and Barbuda;4
 relation;USA;Bahamas;4
 relation;USA;Barbados;4
 relation;USA;Belize;3
@@ -221,9 +221,9 @@ relation;USA;Jamaica;5
 relation;USA;Mexico;5
 relation;USA;Nicaragua;1
 relation;USA;Panama;5
-relation;USA;St Kits And Nevis;5
+relation;USA;St Kits and Nevis;5
 relation;USA;St Lucia;5
-relation;USA;St Vincent And Grenadines;5
+relation;USA;St Vincent and Grenadines;5
 relation;USA;Trinidad and Tobago;5
 relation;USA;Argentina;4
 relation;USA;Bolivia;5
@@ -272,7 +272,7 @@ relation;USA;New Zealand;5
 relation;USA;South Africa;4
 relation;USA;Iceland;4
 relation;RUS;Serbia;4
-relation;RUS;Dai Viet;5
+relation;RUS;Viet Nam;5
 relation;RUS;Belarus;5
 relation;RUS;Ukraine;5
 relation;RUS;Czechoslovakia;1
@@ -283,12 +283,12 @@ relation;RUS;Poland;1
 relation;RUS;Azerbaijan;4
 relation;RUS;Armenia;5
 relation;RUS;Kazakhstan;5
-relation;RUS;Turkestan;4
+relation;RUS;Turkmenistan;4
 relation;RUS;Uzbekistan;5
 relation;RUS;Mongolia;5
 relation;RUS;Transnistria;5
 relation;RUS;South Ossetia;5
 relation;RUS;Abkhazia;5
 relation;RUS;Syria;5
-relation;RUS;Luang Prabang;4
+relation;RUS;LUA;4
 relation;RUS;North Korea;4

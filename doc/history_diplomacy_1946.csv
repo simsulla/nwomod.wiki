@@ -105,7 +105,7 @@ relation;GBR;TIB;5
 relation;GBR;South Africa;5
 relation;FRA;TUN;5
 relation;FRA;MOR;5
-relation;FRA;Luang Prabang;5
+relation;FRA;LUA;5
 relation;SUN;SYR;4
 relation;FRA;LEB;5
 relation;FRA;CAM;5
@@ -120,7 +120,7 @@ relation;SUN;Mongolia;5
 relation;SUN;Azerbaijan;3
 relation;SUN;Kurdistan;3
 relation;SUN;East Turkestan;3
-relation;SUN;Dai Viet;3
+relation;SUN;Viet Nam;3
 relation;SUN;China;5
 relation;USA;Philippines;5
 relation;USA;Thailand;4
@@ -131,7 +131,7 @@ relation;USA;Kuwait;4
 relation;USA;Oman;4
 relation;USA;United Arab Emirates;4
 relation;USA;Liberia;5
-relation;USA;Antigua And Barbuda;4
+relation;USA;Antigua and Barbuda;4
 relation;USA;Bahamas;4
 relation;USA;Barbados;4
 relation;USA;Belize;5
@@ -149,9 +149,9 @@ relation;USA;Jamaica;5
 relation;USA;Mexico;5
 relation;USA;Nicaragua;5
 relation;USA;Panama;5
-relation;USA;St Kits And Nevis;5
+relation;USA;St Kits and Nevis;5
 relation;USA;St Lucia;5
-relation;USA;St Vincent And Grenadines;5
+relation;USA;St Vincent and Grenadines;5
 relation;USA;Trinidad and Tobago;5
 relation;USA;Argentina;5
 relation;USA;Bolivia;5
@@ -179,7 +179,7 @@ relation;USA;Solomon Islands;4
 relation;USA;Tonga;4
 relation;USA;Tuvalu;4
 relation;USA;Vanuatu;4
-relation;KMT;Dai Viet;4
+relation;KMT;Viet Nam;4
 relation;USA;BEL;5
 relation;USA;DEN;5
 relation;USA;ICL;5

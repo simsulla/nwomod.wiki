@@ -8,7 +8,7 @@ ALG;Algeria;25089;sunni_arab;Algiers;9.00%;secularism;presidential_dictatorship;
 ALT;Altai;;russian;Ulala;59.00%;secularism;democracy;25;0,828175;5,3;73,8;205-205-193
 ADL;Oromia;;oromo;Ankober;10.00%;secularism;presidential_dictatorship;25;-1,13063;2,6;77,4;
 ANG;Angola;9485;black_portuguese;Luanda;10.00%;secularism;democracy;9,06;-1,56387;8,4;59,2;
-AAB;Antigua And Barbuda;64;black_anglo;Antigua;4.00%;secularism;hms_government;25;0,8;2;29,8;
+AAB;Antigua and Barbuda;64;black_anglo;Antigua;4.00%;secularism;hms_government;25;0,8;2;29,8;
 AOS;Aosta;;french;Aosta;30.00%;secularism;democracy;25;1,47886;3;68,4;
 ARG;Argentina;33036;white_spanish;Buenos Aires;30.00%;secularism;democracy;20.00%;0,34191;1,8;92,5;
 ARM;Armenia;3377;armenian;Erivan;18.00%;secularism;democracy;30,8;0,6;16,5;64,1;0-0-205,communist255-0-0
@@ -33,10 +33,10 @@ BLZ;Belize;191;black_anglo;Belize;33.00%;secularism;democracy;25;-0,5;3,4;44,7;
 BEN;Benin;4705;black_french,fon;Cotonou;6.00%;secularism;democracy;2,18;-1,2;0,5;44,9;
 BEU;Bermuda;58;white_anglo;Bermuda;76.00%;secularism;hms_government;25;1,96008;3,1;79,6;
 BHU;Bhutan;615;ngalop;Thimpu;5.00%;buddhist;hms_government;25;-1,2;11,3;35,6;
-BOH;Bohemia;;czech;Prague;68.00%;secularism;democracy;25;1,57035;3,3;97,5;
+BOH;Czech Republic;;czech;Prague;68.00%;secularism;democracy;25;1,57035;3,3;97,5;
 BOL;Bolivia;6574;white_spanish;Chuquisaca;13.00%;secularism;democracy;12,16;-0,718373;4,7;66,8;205-133-63
 BOP;Bophuthatswana;;tswana;Klerksdorp;20.00%;secularism;populist_dictatorship;25;0,438638;1,3;62;106-90-205
-BOS;Bosnia;4424;bosniak;Sarajevo;38.00%;secularism;democracy;16,11;0,19964;2,1;48,3;154-205-50, communist 153-50-204
+BOS;Bosnia and Herzegovina;4424;bosniak;Sarajevo;38.00%;secularism;democracy;16,11;0,19964;2,1;48,3;154-205-50, communist 153-50-204
 BOT;Botswana;1265;tswana;Gaborone;16.00%;secularism;democracy;12,74;0,6;4,5;61,7;
 BOU;Bougainville;;polynesian;Bougainville;6.00%;secularism;presidential_dictatorship;25;-1,36825;0,5;12,5;
 BRZ;Brazil;151170;white_portuguese;Sao Joao del Rey;10.00%;secularism;democracy;17,41;-0,65;1,6;28,6;
@@ -65,7 +65,7 @@ CIR;Circassia;;circassians;Adygei;59.00%;secularism;democracy;25;0,828175;5,3;73
 CIS;Ciskei;;xhosa;Bisho;20.00%;secularism;populist_dictatorship;25;0,438638;1,3;62;
 CLM;Colombia;33147;white_spanish;Bogota;13.00%;secularism;democracy;19,93;0,285601;9,5;75,3;
 COM;Comoros;430;comore;Comoros;1.00%;secularism;populist_dictatorship;4,2;-1,5;0;28;
-CNG;Congo Free State;39151;black_french,lingala,bakongo,mongo;Kinshasa;5.00%;secularism;populist_dictatorship;4,69;-1;4,8;34,3;139-119-101
+CNG;Congo-Kinshasa;39151;black_french,lingala,bakongo,mongo;Kinshasa;5.00%;secularism;populist_dictatorship;4,69;-1;4,8;34,3;139-119-101
 COI;Cook Islands;18;polynesian;Rarotonga;67.00%;secularism;hms_government;25;0,5878;2,3;86,2;
 COR;Corsica;;corsican;Corsica;78.00%;secularism;democracy;25;2,25528;2,2;85,2;
 COS;Costa Rica;3023;white_spanish;San Jose;17.00%;secularism;democracy;11,56;-0,66427;4,1;64,7;
@@ -77,7 +77,7 @@ CYP;Cyprus;745;greek;Nicosia;26.00%;secularism;democracy;25;0,5;2,5;70,5;
 CZH;Czechoslovakia;10310;czech;Prague;62.00%;secularism;democracy;28,47;1,05234;0,8;63,4;
 DAG;Dagestan;;russian;Kizylyar;59.00%;secularism;theocracy;25;0,828175;5,3;73,8;176-224-230
 NCS;North Caucasus;;avar;Adygei;59.00%;secularism;theocracy;25;0,828175;5,3;73,8;176-224-230
-DAI;Dai Viet;67258;vietnamese;Hanoi;44.00%;secularism;proletarian_dictatorship;17,97;-0,715529;5,4;31;255-140-0,  communist 255-0-0
+DAI;Viet Nam;67258;vietnamese;Hanoi;44.00%;secularism;proletarian_dictatorship;17,97;-0,715529;5,4;31;255-140-0,  communist 255-0-0
 DAR;Darfur;;fur;Fasher;9.00%;secularism;presidential_dictatorship;25;-1,39062;2,7;33,2;
 DEN;Denmark;5141;danish;Copenhagen;83.00%;secularism;hms_government;25,7;1,56246;3,4;86,9;
 DJI;Djibouti;499;afar;Djibuti;3.00%;secularism;presidential_dictatorship;0,61;-1,5;11,3;77,1;
@@ -86,7 +86,7 @@ MTQ;Martinique;70;black_french;Martinique;10.00%;secularism;democracy;25;0,3;2;6
 DOM;Dominican Republic;7084;white_spanish;Santo Domingo;14.00%;secularism;democracy;15,67;-0,661183;2,5;69,7;255-222-173
 ECA;East Caprivi;;lozi;Linyati;20.00%;secularism;populist_dictatorship;25;0,438638;1,3;62;
 DDR;East Germany;;german;Berlin;62.00%;secularism;proletarian_dictatorship;25;2,25528;2,2;73,9;139-134-130,communist255-99-71
-TIM;East Timor;746;ambon_timor;Dili;4.00%;secularism;democracy;25;-1,5;1,3;28,3;
+TIM;Timor-Leste;746;ambon_timor;Dili;4.00%;secularism;democracy;25;-1,5;1,3;28,3;
 ETS;East Turkestan;21813;chinese;Urumqi;82.00%;secularism;democracy;25;0,26445;1,7;9;255-165-0,communist255-160-0
 EAI;Easter Island;;polynesian;Easter Island;54.00%;secularism;democracy;25;-0,105049;8,1;53,6;
 ECU;Ecuador;10318;white_spanish;Quito;2.00%;secularism;democracy;13,88;-0,737469;4;67,5;221-160-221
@@ -119,12 +119,12 @@ GRD;Grenada;94;black_anglo;Grenada;24.00%;secularism;democracy;25;0,5;2;39,1;
 GGX;Guangxi;;chinese;Nanning;82.00%;secularism;democracy;25;0,26445;1,7;9;153-50-204,communist255-160-0
 GUA;Guatemala;8966;white_spanish;Guatemala;10.00%;secularism;democracy;11,78;-0,985698;1,1;49,8;0-206-209
 GUI;Guinea;6118;black_french;Boffa;2.00%;secularism;democracy;11,26;-1,39932;1,2;35,4;
-GUB;Guinea Bissau;996;black_portuguese;Bissau;4.00%;secularism;presidential_dictatorship;11,64;-1,5;2,9;43,9;
+GUB;Guinea-Bissau;996;black_portuguese;Bissau;4.00%;secularism;presidential_dictatorship;11,64;-1,5;2,9;43,9;
 GUY;Guyana;772;black_anglo;Georgetown;11.00%;secularism;democracy;25;-1,5;1,5;28,4;
 HAI;Haiti;6798;black_french;Port Au Prince;8.00%;secularism;democracy;12,94;-1,5;2;53,4;
 HZB;Herceg-Bosa;;croat;Mostar;38.00%;secularism;presidential_dictatorship;25;0,19964;2,1;48,3;176-196-222 
 HON;Honduras;4794;white_spanish;Comayagua;13.00%;secularism;democracy;9,06;-1,21554;1,5;52,2;
-HKG;HongKong;5688;chinese;Hong Kong;74.00%;secularism;hms_government;23,15;0,565384;2;100;255-182-193, communist255-215-0
+HKG;Hong Kong;5688;chinese;Hong Kong;74.00%;secularism;hms_government;23,15;0,565384;2;100;255-182-193, communist255-215-0
 HUN;Hungary;10372;hungarian;Budapest;53.00%;secularism;democracy;30,64;0,808822;2,3;69,5;0-100-0
 ICL;Iceland;255;icelandic;Iceland;60.00%;secularism;democracy;25;0,5;2;93,7;
 HND;India;838159;indian;Delhi;9.00%;secularism;democracy;15,38;-1,11;1,1;9;
@@ -171,14 +171,14 @@ LBW;Lebowa;;sepedi;Mosega;20.00%;secularism;populist_dictatorship;25;0,438638;1,
 LES;Lesotho;1703;sotho;Thaba Bosiu;7.00%;secularism;democracy;20,65;-1;0,9;27,6;
 LIB;Liberia;2139;black_anglo;Monrovia;7.00%;secularism;presidential_dictatorship;2,09;-0,973432;0,7;48,2;
 LIT;Lithuania;3695;lithuanian;Vilnius;52.00%;secularism;democracy;31,05;0,143605;3;67,1;238-232-170, communist255-0-0
-LUA;Luang Prabang;4210;lao;Vientiane;3.00%;secularism;proletarian_dictatorship;8,33;-1,13154;4,3;34,3;238-238-224,communist255-105-180
-LUX;Luxemburg;383;german;Luxembourg;64.00%;secularism;hms_government;25;1,5;1,8;85,4;139-136-120
-MCA;Macau;352;white_portuguese;Macao;64.00%;secularism;hms_government;25;0,5;2;100;107-142-35, communist255-215-0
+LUA;Laos;4210;lao;Vientiane;3.00%;secularism;proletarian_dictatorship;8,33;-1,13154;4,3;34,3;238-238-224,communist255-105-180
+LUX;Luxembourg;383;german;Luxembourg;64.00%;secularism;hms_government;25;1,5;1,8;85,4;139-136-120
+MCA;Macao;352;white_portuguese;Macao;64.00%;secularism;hms_government;25;0,5;2;100;107-142-35, communist255-215-0
 MAC;Macedonia;1861;bulgarian;Skopje;23.00%;secularism;populist_dictatorship;26,12;-0,225418;3,9;59,3;220-220-220,  communist 153-50-204
 MAD;Madagascar;11633;merida;Tananarive;7.00%;secularism;proletarian_dictatorship;3,32;-1,39507;0,7;32,6;193-205-193
 MAE;Madeira;;portuguese;Madeira;33.00%;secularism;democracy;25;0,609316;4;61,1;
 MGY;Magyar Region;;hungarian;Targu Mures;17.00%;secularism;democracy;25;0,578479;3,3;52,8;
-MLW;Malawa;9546;chewa;Zomba;1.00%;secularism;presidential_dictatorship;4,17;-1,88357;0,4;15,7;
+MLW;Malawi;9546;chewa;Zomba;1.00%;secularism;presidential_dictatorship;4,17;-1,88357;0,4;15,7;
 MSY;Malaysia;17882;malay;Kuala Lumpur;10.00%;secularism;democracy;13,21;0,614031;4,2;72,8;95-15-160 
 MLD;Maldives;217;indian_muslim;Maldives;2.00%;sunni;presidential_dictatorship;25;-1;2;41,2;
 MLI;Mali;8327;black_french;Bamako;3.00%;secularism;democracy;1,52;-0,420333;0,5;34,9;
@@ -195,7 +195,7 @@ CIP;Chiapas;28485;mayan,mestizo;Tuxtla;11.00%;secularism;presidential_dictatorsh
 MIC;Micronesia;109;micronesian;Ponape;21.00%;secularism;democracy;25;0;2;22,6;135-206-250
 GUM;Guam;109;micronesian;Guam;21.00%;secularism;democracy;25;0;2;22,6;135-206-250
 MIN;Mindanao;;moro;Zamboanga;6.00%;sunni;democracy;25;-0,176072;1,3;48,8;
-MOL;Moldavia;4374;romanian;Chisinau;21.00%;secularism;democracy;29,99;0,167478;1,2;47,7;245-222-179, communist255-0-0
+MOL;Moldova;4374;romanian;Chisinau;21.00%;secularism;democracy;29,99;0,167478;1,2;47,7;245-222-179, communist255-0-0
 MOS;Mon State;;mon;Moulmein;3.00%;secularism;presidential_dictatorship;25;-1;8,4;33;255-228-196 
 MGL;Mongolia;2218;mongol;Urga;50.00%;secularism;democracy;16,23;-0,845786;3,3;68,5;
 MON;Montenegro;583;serb;Cetinje;38.00%;secularism;democracy;25;1,5;4,4;63,3;
@@ -226,7 +226,7 @@ NCY;Northern Cyprus;;turkish;Famagusta;21.00%;secularism;democracy;25;-1;2,3;70;
 NIR;Northern Ireland;;white_anglo,english;Belfast;82.00%;secularism;hms_government;25;0,363476;7;82,4;255-69-0
 NOR;Norway;4242;norwegian;Christiania;78.00%;secularism;hms_government;25,09;0,858657;5,2;79,4;
 OMA;Oman;1794;ibad_arab;Muscat;2.00%;secularism;absolute_monarchy;15,7;-0,208679;12,5;73,4;
-TUR;Ottoman Empire;56561;turkish;Ankara;13.00%;secularism;democracy;16,3;0,212341;8,7;71,5;
+TUR;Turkey;56561;turkish;Ankara;13.00%;secularism;democracy;16,3;0,212341;8,7;71,5;
 PAK;Pakistan;118816;indian_muslim;Attock;4.00%;secularism;democracy;12,19;-0,569923;3,7;10;0-100-0
 PAU;Palau;15;micronesian;Palau;15.00%;secularism;democracy;25;-1;0;84,2;
 PAL;Palestine;1253;sunni_arab;Jerusalem;5.00%;secularism;democracy;25;-1;0;74,3;
@@ -234,7 +234,7 @@ PNM;Panama;2393;white_spanish;Panama City;11.00%;secularism;democracy;14,84;-0,2
 PAP;Papal States;;italian;Rome;2.00%;secularism;absolute_monarchy;25;0;130,6;100;
 PPN;Papua New Guinea;3683;papua;Port Moresby;6.00%;secularism;hms_government;25;-1,36825;0,5;12,5;153-50-204
 PRG;Paraguay;4200;white_spanish;Asuncion;10.00%;secularism;democracy;17,59;-0,452485;1,5;61,9;
-PER;Persia;58100;persian;Tehran;8.00%;shiite;theocracy;23,99;-0,599349;7,9;69,1;189-183-107
+PER;Iran;58100;persian;Tehran;8.00%;shiite;theocracy;23,99;-0,599349;7,9;69,1;189-183-107
 PEU;Peru;21565;white_spanish;Lima;15.00%;secularism;democracy;16,96;-0,237957;3,9;77,3;244-164-96
 PHI;Philippines;65088;filipino;Manila;6.00%;secularism;democracy;11,12;-0,176072;1,3;48,8;25-25-112
 POL;Poland;38119;polish;Warsaw;44.00%;secularism;democracy;28,91;0,93185;3,1;40,9;255-69-0
@@ -247,7 +247,7 @@ QTI;Qatif;;shia_arab;Qatif;4.00%;secularism;theocracy;25;-1,905426;13,4;98,8;85-
 QUE;Quebec;;white_french;Quebec City;61.00%;secularism;democracy;25;1,11201;2;80,7;
 QWA;QwaQwa;;sotho;Winburg;20.00%;secularism;populist_dictatorship;25;0,438638;1,3;62;238-223-204
 RAK;Rakhine;;rakhine;Sittwe;3.00%;secularism;presidential_dictatorship;25;-1;8,4;33;188-143-143
-ROC;Rep Of The Congo;2266;black_french,bakongo;Nkuna;6.00%;secularism;presidential_dictatorship;25;-1,18153;2,5;63,7;238-221-130,communist250-128-114 
+ROC;Congo-Brazzaville;2266;black_french,bakongo;Nkuna;6.00%;secularism;presidential_dictatorship;25;-1,18153;2,5;63,7;238-221-130,communist250-128-114 
 RSR;Republica Srpska;;serb;Banja Luka;38.00%;secularism;populist_dictatorship;25;0,19964;2,1;48,3;
 ROM;Romania;22866;romanian;Bucharest;17.00%;secularism;democracy;29,48;0,578479;3,3;52,8;
 RUS;Russia;147973;russian;Moscow;59.00%;secularism;democracy;32,18;0,78175;5,3;45,8;176-196-222,communist255-0-0
@@ -256,12 +256,12 @@ RWA;Rwanda;6999;hutu;Kigali;5.00%;secularism;populist_dictatorship;4,131;-1,5;3,
 RYK;Ryukyu;;japanese;Okinawa;71.00%;secularism;hms_government;25;2,35193;1,9;91,3;
 SPM;Saint Pierre and Miquelon;6;white_french;St Pierre & Miquelon;74.00%;secularism;democracy;25;1,6592;3,4;85,8;
 SAM;Samoa;163;polynesian;Apia;8.00%;secularism;democracy;25;-1;2;19,9;
-STP;Sao Tome And Principe;116;black_portuguese;Sao Tome;19.00%;secularism;democracy;21,77;-1,5;1;63;
+STP;Sao Tome and Principe;116;black_portuguese;Sao Tome;19.00%;secularism;democracy;21,77;-1,5;1;63;
 SAR;Sardinia;;sardinian:italian;Cagliari;30.00%;secularism;democracy;25;1,47886;3;68,4;
 SAA;Saudi Arabia;16061;sunni_arab;Riyadh;4.00%;sunni;absolute_monarchy;8,61;0,242398;8,1;82,3;60-179-113
 SAL;Saarland;;german:french;Saarbrucken;62.00%;secularism;democracy;25;2,55528;2,2;73,9;
 SCO;Scotland;;scottish;Edinburgh;45.00%;secularism;democracy;25;0,363476;7;82,4;
-SEN;Senegalia;7348;black_french,wolof;Dakar;3.00%;secularism;democracy;25;-1,04957;1;42,5;
+SEN;Senegal;7348;black_french,wolof;Dakar;3.00%;secularism;democracy;25;-1,04957;1;42,5;
 CSM;Casamance;1348;jola;Kaolack;3.00%;secularism;democracy;25;-1,04957;1;42,5;
 SER;Serbia;7786;serb;Belgrade;45.00%;secularism;proletarian_dictatorship;26,37;0,5;3,8;56,4;119-136-153,  communist 153-50-204
 SEY;Seychelles;71;black_french;Seychelles;8.00%;secularism;democracy;19,74;0;2,3;53,6;
@@ -286,9 +286,9 @@ SYE;South Yemen;;sunni_arab;Aden;1.00%;secularism;presidential_dictatorship;25;-
 SPA;Spain;39351;spanish,catalan,basque;Madrid;65.00%;secularism;hms_government;27,33;1,47698;2,6;77,4;
 CNA;Canary Islands;39351;spanish;Canary Islands;65.00%;secularism;hms_government;25;1,47698;2,6;77,4;
 SRL;Sri Lanka;16862;sinhala;Colombo;2.00%;secularism;democracy;19,91;-0,686109;7,5;15,1;255-140-0
-SKN;St Kits And Nevis;42;black_anglo;Saint Kitts;19.00%;secularism;democracy;25;-1;2;32;
+SKN;St Kits and Nevis;42;black_anglo;Saint Kitts;19.00%;secularism;democracy;25;-1;2;32;
 STL;St Lucia;138;black_anglo;Saint Lucia;19.00%;secularism;democracy;25;-1;2;17,5;
-SVG;St Vincent And Grenadines;107;black_anglo;Saint Vincent;19.00%;secularism;democracy;25;-1;2;49,3;
+SVG;St Vincent and Grenadines;107;black_anglo;Saint Vincent;19.00%;secularism;democracy;25;-1;2;49,3;
 SUD;Sudan;25888;sunni_arab;Khartoum;9.00%;sunni;populist_dictatorship;11,48;-1,39062;2,7;33,2;
 SUR;Suriname;416;black_dutch;Paramaribo;19.00%;secularism;democracy;25;0;3,4;69,7;
 GUN;Guiana;416;black_french;Cayenne;19.00%;secularism;democracy;25;0;3,4;69,7;
@@ -312,8 +312,8 @@ TRD;Transnistria;;russian;Balti;21.00%;secularism;presidential_dictatorship;25;0
 TAT;Trinidad and Tobago;1255;black_anglo;Trinidad;8.00%;secularism;democracy;30,14;-0,0236306;3,3;13,7;
 LBY;Libya;4146;sunni_arab:berber;Tripoli;12.00%;secularism;nationalist_dictatorship;8,84;-0,62552;12;77,7;193-205-193,facist139-134-130
 CYR;Cyrenaica;561;sunni_arab;Benghazi;3.00%;secularism;absolute_monarchy;25;-2,12552;12;77,7;193-205-193,facist139-134-130
-TUN;Tunis;8207;sunni_arab;Tunis;7.00%;secularism;presidential_dictatorship;20,01;0,0161367;3,4;66,3;
-TKR;Turkestan;3658;turkmen;Ashkhabad;18.00%;secularism;presidential_dictatorship;25;-0,683509;4,5;48,7;222-184-135,communist240-0-0
+TUN;Tunisia;8207;sunni_arab;Tunis;7.00%;secularism;presidential_dictatorship;20,01;0,0161367;3,4;66,3;
+TKR;Turkmenistan;3658;turkmen;Ashkhabad;18.00%;secularism;presidential_dictatorship;25;-0,683509;4,5;48,7;222-184-135,communist240-0-0
 TCI;Turks and Caicos Islands;12;white_anglo;Turks And Caicos;76.00%;secularism;hms_government;25;1,96008;3,1;79,6;
 TNT;Tuva;;tuvans;Kyzyl;59.00%;secularism;democracy;25;0,828175;5,3;73,8;255-250-205, communist 255-0-0
 TUV;Tuvalu;9;polynesian;Ellice Islands;19.00%;secularism;hms_government;25;0;2;50,6;
@@ -323,7 +323,7 @@ UKR;Ukraine;51622;ukrainian:russian;Kiev;66.00%;secularism;democracy;34,96;-0,03
 UAE;United Arab Emirates;1826;sunni_arab;Abu Dhabi;4.00%;secularism;hms_government;3,03;-0,263693;10,6;84,4;131-139-131
 GBR;United Kingdom;57411;english,white_anglo,scottish,welsh;London;76.00%;secularism;hms_government;26,06;2,14;3,1;79,6;
 URU;Uruguay;3085;white_spanish;Montevideo;64.00%;secularism;democracy;23,99;0,363476;7;82,4;
-USA;USA;249623;white_anglo,black_anglo,mestizo,white_spanish,jewish;Washington;36.00%;secularism;democracy;20,64;2,14247;4,4;92,5;135-206-250
+USA;United States of America;249623;white_anglo,black_anglo,mestizo,white_spanish,jewish;Washington;36.00%;secularism;democracy;20,64;2,14247;4,4;92,5;135-206-250
 UZB;Uzbekistan;20530;uzbek;Tashkent;39.00%;secularism;presidential_dictatorship;19,47;-0,430372;2,4;36,2;221-160-221,communist255-0-0
 VAN;Vanuatu;154;melanesian;New Hebrides;19.00%;secularism;democracy;25;-1;2;24,9;
 VED;Venda;;venda;Mosega;20.00%;secularism;populist_dictatorship;25;0,438638;1,3;62;160-82-45 
@@ -331,7 +331,7 @@ VNZ;Venezuela;19325;white_spanish;Caracas;19.00%;secularism;democracy;16,25;0,08
 VIR;Virgin Islands;28;white_anglo;Tortola;76.00%;secularism;hms_government;25;1,96008;3,1;79,6;
 VOJ;Vojvodina;;serb;Novi Sad;45.00%;secularism;democracy;25;0,5;3,8;56,4;131-139-131,communist 153-50-204
 WAE;Wales;;welsh;Cardiff;82.00%;secularism;hms_government;25;0,363476;7;82,4;112-138-144
-WAF;Wallis And Futuna;13;white_french;Wallis And Futuna;74.00%;secularism;democracy;25;1,6592;3,4;85,8;
+WAF;Wallis and Futuna;13;white_french;Wallis And Futuna;74.00%;secularism;democracy;25;1,6592;3,4;85,8;
 WLL;Wallonia;;wallonian;Liege;68.00%;secularism;hms_government;25;1,57035;3,3;97,5;
 WPA;West Papua;;papua;Sorong;1.00%;secularism;democracy;25;-0,0465448;1,2;50,7;218-112-214
 WSA;Western Sahara;217;sunni_arab;Aaiun;1.00%;secularism;presidential_dictatorship;25;-1,5;2;82;222-184-135
@@ -421,7 +421,7 @@ MNP;Manipur;;manipuri;Imphal;9.00%;secularism;democracy;25;-0,114307;1,1;9;
 DYA;Dyak;;kalimatan;Sintang;1.00%;secularism;democracy;25;-0,583769;1,2;50,7;
 EID;East Indonesia;;bali,ambon_timor,moluccan;Makassar;1.00%;secularism;democracy;25;-0,583769;1,2;50,7;
 UGR;Provincial Democratic Greece;0;greek;Florina;24.00%;secularism;proletarian_dictatorship;25;0,352587;13,4;61,4;
-UCS;Congo Stanleyville;0;swahili,luba,african_minor;Kisangani;5.00%;secularism;proletarian_dictatorship;25;-1;4,8;34,3;139-119-101
+UCS;Congo-Stanleyville;0;swahili,luba,african_minor;Kisangani;5.00%;secularism;proletarian_dictatorship;25;-1;4,8;34,3;139-119-101
 IMP;Imperial Federation;;white_anglo,english;London;59.00%;secularism;democracy;25;0,44247;4,4;92,5;135-206-250
 ENG;England;57411;english;London;76.00%;secularism;hms_government;25;2,14;3,1;79,6;
 SWK;Sarawak;2646;kalimatan;Kuching;76.00%;secularism;hms_government;25;2,14;3,1;79,6;
