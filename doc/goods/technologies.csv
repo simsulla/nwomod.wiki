@@ -1,0 +1,607 @@
+LOCALISATION	
+
+army_navy_tech;Army & Navy
+
+port_consturction;Ports
+doctrine;Doctrine
+navy;Navy
+army;Army
+ballistics;Ballistics
+
+commerce_culture_tech;Commerce & Cuture
+
+geopolitics;Geopolitics
+education_policy;Education Policy
+economic_theory;Economic Theory
+financial_institutions;Financial Institutions
+social_culture;Social Culture;;;
+
+productivity_tech;Productivity
+
+work_practices;Work practices and processes
+automation;Automation, process control and servomechanisms
+infrastructure;Infrastructure
+communication;Communication
+energy_efficiency;Energy efficiency
+
+industry_tech;Industry
+
+healt_related;Healt Related
+machinery;Machinery
+electronics;Electronics
+construction;Construction
+chemicals;Chemicals
+
+rgo_tech;Recources
+
+food_plants;Food & Plants
+mining;Mining
+animal_products;Animal Products
+energy_resources;Energy Resources
+new_materials;New materials, processes and de-materialization
+
+
+army_navy_tech
+
+Level	port_consturction
+0	modern_shipyard
+1	artificial_island
+2	anti_ship_missiles
+3	submarine_base
+4	marine_radar
+5	anti_ship_balistic_missiles
+6	overseas_naval_base
+7	naval_warfare_center
+8	anti_ship_ballistic_missile
+9	mobile_offshore_base
+10	ww2_aircraft_carrier
+11	carrier_battle_group
+12	helicopter_carrier
+13	vertical_take_off_and_landing
+14	aircraft_carrier
+15	nuclear_reactors
+16	supercarriers
+17	electromagnetic_aircraft_launch
+18	higher_density_reactor
+19	nextgen_supercarriers
+
+Level	doctrine
+0	command_of_the_sea
+1	sea_denial_strategy
+2	power_projection
+3	green_blue_water_navies
+4	carrier_battle_groups
+5	salvo_combat_model
+6	supercarrier_battle_group
+7	fleet_in_being
+8	seabasing
+9	modern_battlespace
+10	cold_war_doctrine
+11	proxy_war
+12	mutual_assured_destruction
+13	assymetric_warfare
+14	arms_race_doctrine
+15	fourth_generation_warfare
+16	network_centric_warfare
+17	asymmetric_warfare
+18	full_spectrum_dominance
+19	fifth_generation_warfare
+
+Level	navy
+0	ww2_command_system
+1	anti_submarine_warfare
+2	missile_guidance_system
+3	naval_sea_systems_command
+4	cruise_missile
+5	aegis_combat
+6	aegis_defense
+7	aegis_combined
+8	ship_defense_system
+9	plasma_gasification
+10	modern_shipbuilding
+11	corvettes
+12	frigates
+13	destroyers
+14	nuclear_submarine
+15	vehicle_cargo_ship
+16	guided_missile_destroyers
+17	ballistic_missile_submarine
+18	sea_control_ships
+19	magnetohydrodynamic_propulsors
+
+Level	army
+0	infantry
+1	guerrilla
+2	mechanized_infantry
+3	special_forces
+4	modern_rifles
+5	precision_long_ranged_weapons
+6	spec_ops
+7	lightweight_small_arms
+8	adaptive_camouflage
+9	future_force_warrior
+10	heavy_tanks
+11	antitank_weapons
+12	main_battle_tank
+13	missile_armed_tanks
+14	second_generation_tanks
+15	anti_tank_missile
+16	attack_helicopter
+17	mounted_combat_system
+18	electric_gun_technology
+19	man_portable_uavs
+
+Level	ballistics
+0	post_war_radar
+1	strategic_bomber
+2	icbm
+3	submarine_launched_ballistic_missile
+4	military_gps_system
+5	missile_launch_facility
+6	ground_midcourse_defense
+7	gps_iii_system
+8	thaa_defense
+9	ascent_phase_defense
+10	first_generation_subsonic_jet_fighters
+11	second_generation_jet_fighters
+12	surface_to_air_missile
+13	third_generation_jet_fighters
+14	close_air_support
+15	fourth_generation_jets
+16	stealth_aircraft
+17	fifth_generation_jets
+18	sixth_generation_jets
+19	next_gen_bombers
+
+commerce_culture_tech
+
+Level	geopolitics
+0	containment
+1	cold_war
+2	detente
+3	second_cold_war
+4	colour_revolution
+5	globalization
+6	war_on_terror
+7	age_of_protests
+8	political_polarization
+9	new_world_order
+10	marshall_plan
+11	trust_busting
+12	third_way
+13	capitalism
+14	economic_globalization
+15	commodities_and_credit
+16	neoeconomic_responsibility
+17	neoglobal_market
+18	neoprotectionism
+19	global_governance
+
+Level	education_policy
+0	compulsory_primary_education
+1	compulsory_secondary_education
+2	tripartite_system
+3	comprehensive_education
+4	preschool_education
+5	global_enrollment
+6	informatization_education
+7	learning_management_systems
+8	blended_learning
+9	virtual_learning
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	economy
+0	keynesian_economics
+1	new_growth_theory
+2	new_synthesis
+3	austrian_school
+4	new_keynesian
+5	digitaleconomics_theory
+6	neoeconomics_theory
+7	economic_machine_theory
+8	liquidity_trap_theory
+9	quantitative_behavioural_finance
+10	international_financial_institutions
+11	multilateral_development_bank
+12	bank_for_international_settlements
+13	central_clearing
+14	credit_rating_institutions
+15	modern_stock_exchange
+16	online_banking
+17	quantitative_easing
+18	financial_stability_board
+19	neofinancial_system
+
+Level	financial_institutions
+0	gold_standard
+1	bretton_system
+2	dollar_standard
+3	flexible_exchange_rates
+4	washington_consensus
+5	managed_exchange_rates
+6	new_bretton
+7	delhi_declaration
+8	beijing_consensus
+9	end_of_money
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	social_culture
+0	decolonization
+1	wars_of_national_liberation
+2	seventies_subcultures
+3	neoliberalism
+4	market_communism
+5	cultural_imperialism
+6	digital_revolution
+7	social_networking
+8	hacktivism
+9	next_generation_subcultures
+10	
+11	
+12	
+13	animations
+14	
+15	
+16	The Mobile Revolution
+17	
+18	
+19	
+
+productivity_tech
+
+Level	work_practices
+0	late_fordism
+1	scientific_management
+2	toyotism
+3	vanguard_method
+4	lean_manufacturing
+5	post_fordism
+6	neodigital
+7	modern_workforce_management
+8	offshore_software_development
+9	service_revolution
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	automation
+0	quantum_physics
+1	programming_language
+2	information_theory
+3	medical_science
+4	big_science
+5	international_science
+6	contemporary_science
+7	distributed_computations
+8	virtual_science
+9	quantum_science
+10	radio_network
+11	public_switched_telephone_network
+12	pstn_network
+13	telephone_exchange
+14	early_networks
+15	strd_internet
+16	high_speed_uni_network
+17	uni_internet
+18	distributed_computing_research
+19	research_supercomputers
+
+Level	infrastructure
+0	modern_roads
+1	early_highway
+2	high_speed_rail
+3	interstate_highway_system
+4	early_backbone
+5	modern_backbone
+6	mobile_network
+7	dynamic_infrastructure
+8	universal_wireless_access
+9	future_data_centers
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	communication
+0	telegraphy;Telegraphic improvements;1870;Printing telegraph,Baudot code,
+1	telegraph_cables;telegraph cables;1870;Transatlantic telegraph cable,Gutta-percha Cable,
+2	telephone;Telephone;1878;telegraph exchanges,long distance calls,rotary dial
+3	radio;Radio;1900;Hertzian waves,Marconi,Telefunken,AM radio
+4	teleprinters;Teleprinters;1910;printing telegraph,teletypewriter,Telex
+5	radio_broadcasting;Audio broadcasting;1919;Crystal sets,vacuum tubes,commercial public radio,FM radio
+6	microwave_transmission;Microwave transmission;1931;microwave radio relay network,Microwave link,Tropospheric scatter
+7	radar;Radar;1940;Pulse-Doppler radar,Phased-array radar,Synthetic-aperture radar,Weather radar,Mapping radar
+8	television_broadcasting;Television Broadcasting;1960;Terrestrial television,Cable television,Satellite television
+9	mobile_phones_1g;mobile phones 1G;1970;Analogue cellular
+10	internet;Internet;1980;ARPANET,NSFNet,eMail
+11	fiber_optics;Fiber optics;1980;Optical telephone cables,optical amplifier,submarine branching units
+12	mobile_phones_2g;mobile phones 2G;1990;Digital cellular
+12	internet_television;Internet television;2000;iptv,pay_per_view
+13	mobile_broadband;Mobile broadband;2010;UMTS,EDGE,CDMA2000
+14	native_ip_networks;Native IP networks;2020;4G,TD-LTE
+15	internet_of_things,Internet of things;2030;5G,Digital control systems
+16	rfid;Radio-frequency identification;2040;Biometric passport,payment ids,Human identification
+17	immersive_virtual_reality;Immersive virtual reality;2055;Tactical immersion,Strategic immersion,Narrative immersion,Spatial immersion
+18	augmented_reality;Augmented reality;2070;Tracking,Head-mounted,Eyeglasses,HUD
+19	exocortex;Exocortex;2090;Cognitive science
+
+Level	energy_efficiency
+0	line_shaft;Line shaft;1870;Flat belt drive
+1	steam_turbine;steam turbine;1884;triple expansion engine,impulse turbine
+2	piston_engine;Piston engine;1893;diesel engine,boxer engine,Daimler-Mercedes
+3	lubrication;Lubrication;vacuum distillation
+4	Electric light
+5	gas_turbine;Gas Turbine;1934;free-piston engine,combined cycle,cogeneration
+6	starter motor;starter motor;1949;
+7	
+8	
+9	heat_exchanger;Heat exchanger;1970;Reuse of heat,HVAC air coils,Helical-coil heat exchangers,Spiral heat exchangers
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+	
+industry_tech
+
+Level	healt_related
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+9	
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	machinery
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+9	
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	electronics
+0	
+1	
+2	semiconductor
+3	microprocessor
+4	microcomputer
+5	personal_computer
+6	handheld_devices
+7	cloud_computing
+8	artificial_intelligence
+9	quantum_computer
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	construction
+0	electricity
+1	petrochemical_industry
+2	plastic_industry
+3	modern_medicine
+4	molecular_biology
+5	biotechnology
+6	clinical_pharmacology
+7	genomics
+8	pharmacogenomics
+9	evidence_based_medicine
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	chemicals
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+9	
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+rgo_tech
+
+Level	food_plants
+0	intensive_farming
+1	mineral_processing
+2	heavy_mining
+3	deep_mining
+4	green_revolution
+5	contemporary_agriculture
+6	automated_mining
+7	genetically_modified_organism
+8	new_green_revolution
+9	landfill_mining_and_recycling
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	mining
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+9	
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	animal_products
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+9	
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	energy_resources
+0	fossil_fuel_power
+1	oil_well
+2	nuclear_power
+3	liquefied_natural_gas
+4	offshore_drilling
+5	hydraulic_fracturing
+6	sustainable_energy
+7	microgeneration
+8	nuclear_renaissance
+9	micropower
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+Level	new_materials
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+9	
+10	
+11	
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+
+
+	
