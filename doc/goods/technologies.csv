@@ -30,7 +30,7 @@ healt_related;Healt Related
 machinery;Machinery
 electronics;Electronics
 construction;Construction
-chemicals;Chemicals
+petro_chemicals;Petro chemicals
 
 rgo_tech;Recources
 
@@ -361,7 +361,7 @@ Level	energy_efficiency
 1	steam_turbine;steam turbine;1884;triple expansion engine,impulse turbine
 2	piston_engine;Piston engine;1893;diesel engine,boxer engine,Daimler-Mercedes
 3	lubrication;Lubrication;vacuum distillation
-4	Electric light
+4	
 5	gas_turbine;Gas Turbine;1934;free-piston engine,combined cycle,cogeneration
 6	starter motor;starter motor;1949;
 7	
@@ -385,16 +385,20 @@ Level	healt_related
 0	
 1	
 2	
-3	
-4	
-5	
-6	
-7	
-8	
-9	
+3	modern_medicine
+4	molecular_biology
+5	biotechnology
+6	clinical_pharmacology
+7	genomics
+8	pharmacogenomics
+9	evidence_based_medicine
 10	
 11	
 12	
+Medical Instruments
+Chemical Products + Miscellaneous Polymerization Products
+Photographic Film
+
 13	
 14	
 15	
@@ -404,16 +408,16 @@ Level	healt_related
 19	
 
 Level	machinery
-0	
-1	
-2	
-3	
-4	
-5	
-6	
-7	
-8	
-9	
+0	electric_generator;Electric generator;1870;Gramme machine,DC electric motor
+1	electric_light;Electric light;1878;Arc lighting,Incandescent light bulbs 
+2	electric_power_stations;Electric Power stations;1900;Central power station, AC power stations
+3	machine_industry;Machine industry;1907;Machinery for Specialized Industries
+4	cars;Cars;1908;
+5	trucks;Trucks and Vans;1914;Diesel engine;Semi-trailer truck
+6	electric_grid;Electric Grid;1926;National Grid
+7	Circuit Breakers and Panels
+8	Motor Vehicles Piston Engines + Valves
+9	Miscellaneous Non-Electrical Machines + Construction Machinery
 10	
 11	
 12	
@@ -440,24 +444,40 @@ Level	electronics
 11	
 12	
 13	
+Toys and Games
+Electronic Microcircuits
+Color TVs
+Miscellaneous Electrical Machinery
+Telephone Line
+Telecom Parts and Accessories
+Computer Peripherals
+Sound Recording Media + Video and Sound Recorders
+CPUs
+
 14	
 15	
 16	
-17	
-18	
+17	oled;organic light-emitting diode;
+18	displays_3d;3D displays;2010
 19	
 
 Level	construction
-0	electricity
-1	petrochemical_industry
-2	plastic_industry
-3	modern_medicine
-4	molecular_biology
-5	biotechnology
-6	clinical_pharmacology
-7	genomics
-8	pharmacogenomics
-9	evidence_based_medicine
+0	
+1	
+2	
+3	
+4	
+5	
+6	
+7	
+8	
+Coniferous Wood
+Electric Wire
+Miscellaneous Furniture + Chairs and Couches
+Electric Current
+Processed Aluminium
+Thin Iron Sheets + Miscellaneous Processed Iron
+9	
 10	
 11	
 12	
@@ -469,19 +489,24 @@ Level	construction
 18	
 19	
 
-Level	chemicals
+Level	petro_chemicals
 0	
-1	
+1	petrochemical_industry;1898;Polyethylene, Rubber materials
 2	
-3	
-4	
+3	vulcanization;Vulcanization;1910;thiocarbanilide
+4	cellophane;Cellophane;1930;Cellulose film
 5	
-6	
+6	synthetic_rubber;Synthetic rubber;1930;neoprene,Buna rubbers,Isoprene
 7	
-8	
+8	plastic_industry
 9	
 10	
 11	
+
+Perfumery and Cosmetics
+Miscellaneous Articles of Plastic
+Medicaments
+
 12	
 13	
 14	
@@ -495,113 +520,114 @@ rgo_tech
 
 Level	food_plants
 0	intensive_farming
-1	mineral_processing
-2	heavy_mining
-3	deep_mining
+1	
+2	
+3	
 4	green_revolution
 5	contemporary_agriculture
-6	automated_mining
+6	
 7	genetically_modified_organism
 8	new_green_revolution
-9	landfill_mining_and_recycling
+9	
 10	
 11	
+Herbicides + Nitrogenous Fertilizers + Potassic Fertilizers
 12	
 13	
 14	
-15	
+15	fertilizers;fertilizers;1920;
 16	
 17	
-18	
-19	
+18	precision_agriculture;Precision agriculture;2050
+19	agricultural_robot;Agricultural robot;2050;
 
 Level	mining
-0	
-1	
-2	
-3	
-4	
-5	
-6	
-7	
-8	
-9	
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	surface_mining;surface mining;1850;
+1	open_pit_mining;Open-pit mining;1870
+2	vanning;Vanning;1874
+3	crusher;Crusher;1880;
+4	mining_hard_rock;Mining hard rock;1890;Declines,Shafts,Adits
+5	gold_dredging;Gold Dredging;1910
+6	froth_flotation;Froth flotation;1910
+7	modern_blast_furnaces;Modern Blast Furnaces;1920;
+8	mining_soft_rock;Mining soft rock;1940;Longwall mining,Room-and-pillar mining,Drilling and blasting
+9	heavy_mining;Heavy Mining;1950;Bucket-wheel excavator
+10	large_scale_surface_mining;Large scale surface mining;1950
+11	electrostatic_separation;Electrostatic separation;1960
+12	haul_truck;Haul trucks;1970;
+13	deep_mining;DeepMining;1990
+14	sensor_based_sorting;Sensor-based sorting;2000;
+15	mining_drones;Mining Drones;2030
+16	landfill_mining;Landfill mining;2040
+17	automated_mining;Automated mining;2060
+18	recycling;Recycling;2090
+19	robotized_mining;Robotized mining;2100;
 
 Level	animal_products
-0	
-1	
-2	
-3	
-4	
-5	
-6	
-7	
-8	
-9	
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	mechanical_cotton_grin;Mechanical Cotton Grin;1870;
+1	droving;Droving;1870;
+2	yarn;yarn;1870
+3	sheep_shearing;Sheep shearing;1890;modern shearing
+4	dairy_products;Dairy products;1890;milk ditribution
+5	cheese;Cheese;1890;mass produced cheese
+6	refrigeration;Refrigeration;1910
+7	intensive_animal_farming;Intensive animal farming;1920
+8	intensive_pig_farming;Intensive pig farming;1930;
+9	modern_trawling;Modern Trawling;1931;
+10	modern_chees_factory;chees factory;1940
+11	cotton_picker;Cotton Picker;1944
+11	livestock_transportation;Livestock transportation;1950;commodity trucking
+12	animal_antibiotics;Animal Antibiotics;1950
+14	animal_vaccines;Animal Vaccines;1965
+15	poultry_farming;Poultry farming farming;1975
+16	rotary_milking;Rotary milking;1980
+17	aquaculture;Aquaculture;1990
+18	gmo_meat;GMO meat;2000;
+19	cultured_meat;Cultured meat;2050;
 
 Level	energy_resources
-0	fossil_fuel_power
-1	oil_well
-2	nuclear_power
-3	liquefied_natural_gas
-4	offshore_drilling
-5	hydraulic_fracturing
-6	sustainable_energy
-7	microgeneration
-8	nuclear_renaissance
-9	micropower
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	coal_mining;Coal Mining 1870;
+1	fossil_fuel_power;Coal Power;1870;
+2	oil_well;Oil Well;1880;oil tanker,mobile steel barges
+3	hydroelectricity;Hydroelectricity;1920;water turbine
+4	oil_refinery;Oil refinery;1920;
+5	pipeline;Pipeline;1935;
+6	nuclear_power;Nuclear Power;1956;Pressurized water reactors,Liquid-metal fast-breeder reactor, Molten salt reactors
+7	offshore_drilling;Offshore Drilling;1961;Drillship,Oil platform
+8	oil_cartel;Oil cartel;1961;opec
+9	liquefied_natural_gas;liquefied_natural_gas;1964;LNG carrier,LNG train
+10	oil_tanker;Oil tanker;1970;Supertanker
+11	advanced_turbine;Advanced Turbines;1996;Refractory elements,Superalloys 
+12	renewable_energy;Renewable Energy;2000;Solar power,Wind Power
+13	hydraulic_fracturing;hydraulic_fracturing;2013;Shales;
+14	deepwater_drilling;Deepwater drilling;2030;
+15	oil_sands;Oil sands;2050;Oil sands tailings ponds,Cold Heavy Oil Production with Sand,Cyclic Steam Stimulation
+17	nuclear_gen_iv;Nuclear Generation IV;2050;Very-high-temperature reactor,Molten-salt reactor,Supercritical-water-cooled reactor,Gas-cooled fast reactor
+17	advanced_batteries;Advanced Batteries;2070:Electric double-layer capacitor
+18	advanced_photovoltaics;Advanced Photovoltaics;2080;
+19	advanced_fracking;Advanced Fracking;2100;
 
 Level	new_materials
-0	
-1	
-2	
+0	soda_ash;Soda Ash;1870;Leblanc Process,Solvay process 
+1	synthetic_dye;synthetic dye;1890;indigo dye
+2	explosives;Explosives;1954;C-4,PETN
 3	
-4	
+4
 5	
 6	
 7	
 8	
-9	
-10	
-11	
-12	
+9	composite_material;Composite material;1950
+10	synthetic_diamond;Synthetic diamond;1970;
+11	metal_foam;Metal foam;2010;
+12	printing_3d;3D printing;2020;Bio-printing
 13	
 14	
-15	
+15	high_temp_superconductivity;High-temperature superconductivity;2030;YBaCuO,Cuprates
 16	
-17	
-18	
-19	
+17	lab_on_a_chip;Lab-on-a-chip;2020
+18	Superplasticity;Superplasticity;2050
+19	quantum_dot;Quantum dot;2090
 
 
 	
