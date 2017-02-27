@@ -190,6 +190,26 @@ Level	education_policy
 9	virtual_learning
 10	
 11	
+quantum_physics
+programming_language
+information_theory
+medical_science
+big_science
+international_science
+contemporary_science
+distributed_computations
+virtual_science
+quantum_science
+radio_network
+public_switched_telephone_network
+pstn_network
+telephone_exchange
+early_networks
+strd_internet
+high_speed_uni_network
+uni_internet
+distributed_computing_research
+research_supercomputers
 12	
 13	
 14	
@@ -289,27 +309,27 @@ Level	work_practices
 18	
 19	
 
-Level	automation
-0	quantum_physics
-1	programming_language
-2	information_theory
-3	medical_science
-4	big_science
-5	international_science
-6	contemporary_science
-7	distributed_computations
-8	virtual_science
-9	quantum_science
-10	radio_network
-11	public_switched_telephone_network
-12	pstn_network
-13	telephone_exchange
-14	early_networks
-15	strd_internet
-16	high_speed_uni_network
-17	uni_internet
-18	distributed_computing_research
-19	research_supercomputers
+Level	architecture
+0	beaux_arts_architecture;Beaux-Arts architecture;1870
+1	suspension_bridge;Suspension bridge;1900
+2	art_nouveau;Art Nouveau;1900
+3	skyscraper;Skyscraper;1910
+4	expressionism;Expressionism;1930
+5	art_deco;Art Deco;1930
+6	postwar_modernism;Postwar modernism;1950
+7	modern_cable_stayed_bridge;modern cable-stayed bridge;1955
+8	international_style;International Style;1965
+9	modern_dam;Modern Dam;1970;
+10	postmodern_architecture;Postmodern architecture;1980
+11	neo_historism;Neo-Historism;1990
+12	hydraulic_engineering;Hydraulic engineering;1990
+13	high_tech_architecture;High-tech architecture;2000;
+14	contemporary_architecture;Contemporary architecture;2010
+15	new_urbanism;New Urbanism;2020
+16	sustainable_architecture;Sustainable architecture;2040
+17	eco_cities;Eco-cities;2060
+18	urban_renewal;Urban renewal;2080
+19	ai_city;AI City;2100
 
 Level	infrastructure
 0	modern_roads
@@ -462,32 +482,26 @@ CPUs
 19	
 
 Level	construction
-0	
-1	
-2	
-3	
-4	
-5	
-6	
-7	
-8	
-Coniferous Wood
-Electric Wire
-Miscellaneous Furniture + Chairs and Couches
-Electric Current
-Processed Aluminium
-Thin Iron Sheets + Miscellaneous Processed Iron
-9	
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	bessemer_process;Bessemer process;1860
+1	break_bulk_cargo;Break bulk cargo;1880
+2	electric_wire;Electric Wire;1890
+3	processed_aluminium;Processed Aluminium;1900
+4	open_hearth_furnace;Open hearth furnace;1900;Siemens-Martin process
+5	continuous_track;Continuous track;1910
+6	cranes;Cranes;1920
+7	reinforced_concrete;Reinforced concrete;1936;
+8	continuous_wide_strip_rolling;Continuous wide strip rolling mill;1930
+9	prestressed_concrete;Prestressed concrete;1940
+10	palletization;Palletization;1950
+11	basic_oxygen_steelmaking;basic oxygen steelmaking;1950;
+12	continuous_casting;Continuous casting;1950
+13	bulk_materials_handling;Bulk materials handling;1960
+14	modern_cranes;Modern Cranes;1962
+15	containerization;Containerization;1970
+16	piggyback_rail;Piggyback rail;1980
+17	intermodal_freight_transport;Intermodal freight transport;2010
+18	printing_3d;3D printing;2030;Bio-printing
+19	industrial_printing;Industrial 3D printing;2050
 
 Level	petro_chemicals
 0	
@@ -608,6 +622,7 @@ Level	energy_resources
 19	advanced_fracking;Advanced Fracking;2100;
 
 Level	new_materials
+Miscellaneous Furniture + Chairs and Couches
 0	soda_ash;Soda Ash;1870;Leblanc Process,Solvay process 
 1	synthetic_dye;synthetic dye;1890;indigo dye
 2	explosives;Explosives;1954;C-4,PETN
@@ -620,7 +635,7 @@ Level	new_materials
 9	composite_material;Composite material;1950
 10	synthetic_diamond;Synthetic diamond;1970;
 11	metal_foam;Metal foam;2010;
-12	printing_3d;3D printing;2020;Bio-printing
+12	
 13	
 14	
 15	high_temp_superconductivity;High-temperature superconductivity;2030;YBaCuO,Cuprates
