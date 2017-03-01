@@ -19,7 +19,7 @@ social_culture;Social Culture;;;
 productivity_tech;Productivity
 
 work_practices;Work practices and processes
-automation;Automation, process control and servomechanisms
+architecture;Architecture
 infrastructure;Infrastructure
 communication;Communication
 energy_efficiency;Energy efficiency
@@ -136,7 +136,7 @@ Level	ballistics
 1	strategic_bomber
 2	icbm
 3	submarine_launched_ballistic_missile
-4	military_gps_system
+4	military_gps_system global_positioning_system;Global Positioning System;1978
 5	missile_launch_facility
 6	ground_midcourse_defense
 7	gps_iii_system
@@ -156,26 +156,26 @@ Level	ballistics
 commerce_culture_tech
 
 Level	geopolitics
-0	containment
-1	cold_war
-2	detente
-3	second_cold_war
-4	colour_revolution
-5	globalization
-6	war_on_terror
-7	age_of_protests
-8	political_polarization
-9	new_world_order
-10	marshall_plan
-11	trust_busting
-12	third_way
-13	capitalism
-14	economic_globalization
-15	commodities_and_credit
-16	neoeconomic_responsibility
-17	neoglobal_market
-18	neoprotectionism
-19	global_governance
+0	imperialism;Imperialism;1830
+1	the_great_powers;Great Powers;1870
+2	eastern_question;The Eastern Question;1900
+3	league_of_nations;League of Nations;1920
+4	united_nations;United Nations;1940
+5	marshall_plan;marshall_plan;1946
+6	cold_war;Cold War;1950
+7	containment;Containment;1950
+8	liberation_wars;Liberation Wars;1950
+9	era_of_stagnation;Stagnation;1964
+10	detente;Detente;1969
+11	new_world_order;New World Order;1972
+12	globalization;Globalization;1995
+13	colour_revolution;Colour revolution;2000
+14	war_on_terror;War on Terror;2000
+15	neoprotectionism;Neoprotectionism;2015
+16	political_polarization;Political polarization;2030
+17	second_cold_war;Second Cold War;2049
+18	clash_of_civilizations;Clash of civilizations;2050
+19	global_governance;Global governance;2070
 
 Level	education_policy
 0	compulsory_primary_education
@@ -220,94 +220,95 @@ research_supercomputers
 19	
 
 Level	economy
-0	keynesian_economics
-1	new_growth_theory
-2	new_synthesis
-3	austrian_school
-4	new_keynesian
-5	digitaleconomics_theory
-6	neoeconomics_theory
-7	economic_machine_theory
-8	liquidity_trap_theory
-9	quantitative_behavioural_finance
-10	international_financial_institutions
-11	multilateral_development_bank
-12	bank_for_international_settlements
-13	central_clearing
-14	credit_rating_institutions
-15	modern_stock_exchange
-16	online_banking
-17	quantitative_easing
-18	financial_stability_board
-19	neofinancial_system
+0	classical_economics;Classical economics;1850
+1	marxian_economics;Marxian economics;1880
+2	neoclassical_economics;Neoclassical economics;1895
+3	mathematical_economics;Mathematical economics;1920
+4	keynesian_economics;Keynesian economics;1936 
+5	international_financial_institutions;International financial institutions;1941
+6	credit_rating_agency;Credit rating agency;1971
+7	new_institutional_economics;New institutional economics;1972
+8	new_keynesian;New Keynesian economics;1980
+9	basel_i;Basel I;1988
+10	new_synthesis;New Neoclassical synthesis;1990
+11	cross_listing;Cross listing;2000
+12	quantitative_easing;Quantitative easing;2010
+13	competitive_credit_rating;Competitive Credit Rating;2010
+14	basel_iii;Basel III;2020
+15	liquidity_trap_theory;Liquidity trap theory;2030
+16	quantitative_behavioural_finance;Quantitative behavioural finance;2030
+17	clearing_union;Competitive Clearing;2050
+18	financial_stability_board;Financial stability board;2060
+19	neofinancial_system;Neofinancial system;2090
 
 Level	financial_institutions
-0	gold_standard
-1	bretton_system
-2	dollar_standard
-3	flexible_exchange_rates
-4	washington_consensus
-5	managed_exchange_rates
-6	new_bretton
-7	delhi_declaration
-8	beijing_consensus
-9	end_of_money
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	gold_specie;Gold specie standard;1870
+1	fiat_money;Fiat Money;1910
+2	gold_bullion;Gold bullion standard;1920
+3	sterling_area;Sterling area;1930
+4	bank_for_international_settlements;Bank for International Settlements;1930
+5	bretton_system;Bretton Woods System;1944
+6	imf;International Monetary Fund;1946
+7	world_bank;World Bank;1946
+8	gatt;General Agreement on Tariffs and Trade;1962
+9	dollar_standard;dollar_standard;1971
+10	washington_consensus;Washington Consensus;1973;
+11	swift;SWIFT;1973
+12	flexible_exchange_rates;Flexible exchange rates;1973
+13	managed_exchange_rates;managed_exchange_rates;1985
+14	wto;World Trade Organization;1995
+15	new_bretton;Revived Bretton Woods system;2000
+16	cips;Cross-Border Interbank Payment System;2020
+17	delhi_declaration;Delhi Declaration;2030
+18	beijing_consensus;Beijing Consensus;2070
+19	end_of_money;End of Money;2100
 
 Level	social_culture
-0	decolonization
-1	wars_of_national_liberation
-2	seventies_subcultures
-3	neoliberalism
-4	market_communism
-5	cultural_imperialism
-6	digital_revolution
-7	social_networking
-8	hacktivism
-9	next_generation_subcultures
-10	
-11	
-12	
-13	animations
-14	
-15	
-16	The Mobile Revolution
-17	
-18	
-19	
+0	socialism;Socialism;1870	
+1	imperialism;Imperialism;1870
+2	marxism;Marxism;1880
+3	nationalism;Nationalism;1900
+4	geneva_conventions;Geneva Conventions;1910
+5	fascism;Fascism;1920
+6	decolonization;Decolonization;1930
+7	east_vs_west;East vs West;1940
+7	wars_of_national_liberation;Wars of national liberation;1945
+8	youth_subcultures;Youth Subcultures;1950
+9	civil_rights;Civil rights;1960
+10	market_socialism;Market socialism;1970
+11	neoliberalism;Neoliberalism;1980
+12	feminism;Feminism;1990
+13	islamism;Islamism;1990
+14	social_networking;social_networking;2000
+15	norm_breaking;Norm-breaking;2010
+16	new_populism;new_populism;2010
+17	new_progressive;Progressive;2020
+18	anti_globalism;Anti Globalism;2030
+19	domestisation;Domestisation;2050
 
 productivity_tech
 
 Level	work_practices
-0	late_fordism
-1	scientific_management
-2	toyotism
-3	vanguard_method
-4	lean_manufacturing
-5	post_fordism
-6	neodigital
-7	modern_workforce_management
-8	offshore_software_development
-9	service_revolution
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	division_of_labor;Division of labor;1850
+1	factory_system;Factory system;1870
+2	interchangeable_parts;Interchangeable parts;1890
+3	scientific_management;Scientific Management;1890
+4	standardization;Standardization;1920
+5	fordism;Fordism;1930
+6	rationalized_factory_layout;Rationalized factory layout;1940
+7	late_fordism;Late Fordism;1950
+8	continuous_production;Continuous production;1960
+9	toyotism;Toyota Production System;1970
+10	vanguard_method;Vanguard method;1970
+11	post_fordism;Post fordism;1980;
+12	lean_manufacturing;Lean manufacturing;1990
+13	offshore_software_development;Offshore software development;2000
+14	modern_workforce_management;Modern workforce management;2010
+15	open_office;Open office;2020
+16	robotization_industry;Robotization Industry;2035
+17	survillance_units;survillance_units;2050
+18	service_revolution;Service Revolution;2070
+19	deep_controll_center;Deep Controll Center;2100
 
 Level	architecture
 0	beaux_arts_architecture;Beaux-Arts architecture;1870
@@ -332,26 +333,26 @@ Level	architecture
 19	ai_city;AI City;2100
 
 Level	infrastructure
-0	modern_roads
-1	early_highway
-2	high_speed_rail
-3	interstate_highway_system
-4	early_backbone
-5	modern_backbone
-6	mobile_network
-7	dynamic_infrastructure
-8	universal_wireless_access
-9	future_data_centers
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	macadam;Macadam;1850
+1	steel_rails;Steel Rails;1870
+2	steam_locomotive;Steam locomotive;1870;Fire-tube boiler
+3	trams;Trams;1900
+4	underground_rail;Underground rail;1910
+5	motorways;Motorways;1920
+6	early_highway;Early highway;1930
+7	diesel_locomotive;Diesel locomotive;1930
+8	interstate_highway_system;Interstate highway system;1950
+9	early_satellites;Early Satellites;1950
+10	early_high_speed_rail;Early high speed rail;1960
+11	communications_satellite;Communications satellite;1963
+12	rapid_transit;rapid transit;1970
+13	early_backbone;Early backbone;1970
+14	modern_backbone;Modern backbone;1990
+15	high_speed_rail;High speed rail;2000
+16	dynamic_infrastructure;dynamic_infrastructure;2020
+17	industrial_data_centers;Industrial Data Centers;2040
+18	future_backbone;Future Backbone;2060
+19	future_data_centers;Future Data Centers;2070
 
 Level	communication
 0	telegraphy;Telegraphic improvements;1870;Printing telegraph,Baudot code,
@@ -373,7 +374,7 @@ Level	communication
 15	internet_of_things,Internet of things;2030;5G,Digital control systems
 16	rfid;Radio-frequency identification;2040;Biometric passport,payment ids,Human identification
 17	immersive_virtual_reality;Immersive virtual reality;2055;Tactical immersion,Strategic immersion,Narrative immersion,Spatial immersion
-18	augmented_reality;Augmented reality;2070;Tracking,Head-mounted,Eyeglasses,HUD
+18	argumented_reality;Argumented reality;2070;Tracking,Head-mounted,Eyeglasses,HUD
 19	exocortex;Exocortex;2090;Cognitive science
 
 Level	energy_efficiency
@@ -533,25 +534,24 @@ Medicaments
 rgo_tech
 
 Level	food_plants
-0	intensive_farming
-1	
-2	
-3	
-4	green_revolution
-5	contemporary_agriculture
-6	
-7	genetically_modified_organism
-8	new_green_revolution
-9	
-10	
-11	
-Herbicides + Nitrogenous Fertilizers + Potassic Fertilizers
-12	
-13	
-14	
-15	fertilizers;fertilizers;1920;
-16	
-17	
+0	grain_cradle;Grain cradle;1850
+1	combine_harvester;Combine harvester;1880
+2	fertilizers;fertilizers;1900;
+3	nitrogen_fertilize;Nitrogen fertilize;1920
+4	farm_machinery;Farm machinery;1930;
+5	early_plant_breeding;Early Plant breeding;1933
+6	intensive_farming;Intensive Farming;1940
+7	herbicides;Herbicides;1940
+8	insecticide;Insecticides;1945;
+9	pesticide;Pesticides;1950
+10	green_revolution;Green Revolution;1960
+11	fungicide;Fungicide;1960
+12	plant_breeding;Plant breeding;1960
+13	advanced_herbicides;Advanced Herbicides;1974
+14	high_yielding_grain;High-yielding grain;1980
+15	genetic_engineering;Genetic engineering;1990
+16	modern_plant_breeding;Modern plant breeding;2000
+17	genetically_modified_organism;genetically modified organism;2010
 18	precision_agriculture;Precision agriculture;2050
 19	agricultural_robot;Agricultural robot;2050;
 
@@ -582,7 +582,7 @@ Level	animal_products
 1	droving;Droving;1870;
 2	yarn;yarn;1870
 3	sheep_shearing;Sheep shearing;1890;modern shearing
-4	dairy_products;Dairy products;1890;milk ditribution
+4	dairy_products;Dairy products;1890;milk ditribution;Pasteurization 
 5	cheese;Cheese;1890;mass produced cheese
 6	refrigeration;Refrigeration;1910
 7	intensive_animal_farming;Intensive animal farming;1920
