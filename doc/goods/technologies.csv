@@ -403,30 +403,27 @@ Level	energy_efficiency
 industry_tech
 
 Level	healt_related
-0	
-1	
-2	
-3	modern_medicine
-4	molecular_biology
-5	biotechnology
-6	clinical_pharmacology
-7	genomics
-8	pharmacogenomics
-9	evidence_based_medicine
-10	
-11	
-12	
-Medical Instruments
-Chemical Products + Miscellaneous Polymerization Products
-Photographic Film
-
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	photography;Photography;1881
+1	film_base;Film;1889
+2	modern_medicine;Modern medicine;1908
+3	antibiotics;Antibiotics;1910
+4	motion_picture;Motion Picture;1912
+5	color_photography;Color photography;1920
+6	penicillin;Penicillin;1928 
+7	technicolor;Technicolor;1932
+8	molecular_biology;Molecular biology;1953
+9	biotechnology;Biotechnology;1971
+10	clinical_pharmacology;Clinical pharmacology;1980
+11	evidence_based_medicine;Evidence based medicine;1980
+12	digital_photography;Digital photography;1980
+13	medical_instruments;Medical Instruments;1990
+14	genetic_engineering;Genetic engineering;1990
+15	genomics;Genomics;2000;Human Proteome Project,PCR
+16	prosthesis;Prosthesis;2010
+16	pharmacogenomics;Pharmacogenomics;2020
+17	gene_therapy;Gene therapy;2040
+18	nanomedicine;Nanomedicine;2060
+19	stem_cell_therapy;Stem-cell therapy;2080
 
 Level	machinery
 0	electric_generator;Electric generator;1870;Gramme machine,DC electric motor
@@ -505,31 +502,27 @@ Level	construction
 19	industrial_printing;Industrial 3D printing;2050
 
 Level	petro_chemicals
-0	
+0	pvc;PVC;1872
 1	petrochemical_industry;1898;Polyethylene, Rubber materials
-2	
+2	synthetic_detergents;Synthetic detergents;1910
 3	vulcanization;Vulcanization;1910;thiocarbanilide
 4	cellophane;Cellophane;1930;Cellulose film
-5	
+5	polystyrene;Polystyrene;1931
+5	nylon;Nylon;1935
 6	synthetic_rubber;Synthetic rubber;1930;neoprene,Buna rubbers,Isoprene
-7	
-8	plastic_industry
-9	
-10	
-11	
-
-Perfumery and Cosmetics
-Miscellaneous Articles of Plastic
-Medicaments
-
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+7	perfumery_and_cosmetics;Perfumery and Cosmetics;1940
+8	styropor;Styropor;1951
+9	high_density_polyethylene;High-density polyethylene;1960
+10	polyurethanes;Polyurethanes;1969
+11	kevlar;Kevlar;1970
+12	foams;Foams;1972
+13	polyamide;Polyamide;1980
+14	polyester_film_stock;Polyester film stock;1980
+15	engineering_plastics;Engineering Plastics;1990
+16	silicon_carbide;Silicon carbide;2000
+17	biodegradable_plastics;Biodegradable plastics;2010
+18	carbon_fiber;Carbon fiber;2010
+19	neo_plastics;neo_plastics;2030
 
 rgo_tech
 
@@ -549,7 +542,7 @@ Level	food_plants
 12	plant_breeding;Plant breeding;1960
 13	advanced_herbicides;Advanced Herbicides;1974
 14	high_yielding_grain;High-yielding grain;1980
-15	genetic_engineering;Genetic engineering;1990
+15	industrial_fermentation;Industrial fermentation;1990
 16	modern_plant_breeding;Modern plant breeding;2000
 17	genetically_modified_organism;genetically modified organism;2010
 18	precision_agriculture;Precision agriculture;2050
@@ -635,7 +628,7 @@ Miscellaneous Furniture + Chairs and Couches
 9	composite_material;Composite material;1950
 10	synthetic_diamond;Synthetic diamond;1970;
 11	metal_foam;Metal foam;2010;
-12	
+12	cemented_carbide;Cemented carbide;2010
 13	
 14	
 15	high_temp_superconductivity;High-temperature superconductivity;2030;YBaCuO,Cuprates
