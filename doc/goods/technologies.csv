@@ -178,46 +178,27 @@ Level	geopolitics
 19	global_governance;Global governance;2070
 
 Level	education_policy
-0	compulsory_primary_education
-1	compulsory_secondary_education
-2	tripartite_system
-3	comprehensive_education
-4	preschool_education
-5	global_enrollment
-6	informatization_education
-7	learning_management_systems
-8	blended_learning
-9	virtual_learning
-10	
-11	
-quantum_physics
-programming_language
-information_theory
-medical_science
-big_science
-international_science
-contemporary_science
-distributed_computations
-virtual_science
-quantum_science
-radio_network
-public_switched_telephone_network
-pstn_network
-telephone_exchange
-early_networks
-strd_internet
-high_speed_uni_network
-uni_internet
-distributed_computing_research
-research_supercomputers
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+0	religous_education;Religous education;1870
+1	preschool_education;preschool_education;1885
+2	compulsory_primary_education;compulsory_primary_education;1900
+3	theory_of_relativity;Theory of relativity;1910
+4	quantum_physics;Quantum physics;1920
+5	nuclear_fission;Nuclear fission;1930
+6	atom_bomb;Atom Bomb;1940
+7	tripartite_system;Tripartite system;1940
+8	programming_language;Programming language;1950
+9	big_science;big_science;1960
+10	comprehensive_school;Comprehensive school;1970
+10	compulsory_secondary_education;Compulsory secondary education;1980
+11	international_science;International science;1990
+12	distributed_computations;distributed_computations;2010
+13	e_learning;e-learning;2020
+14	blended_learning;Blended learning;2030
+15	quantum_science;quantum_science;2040
+16	brain_computer_interface;Brain-computer interface;2050
+17	brain_reading;Brain-reading;2060
+18	virtual_science;virtual_science;2070
+19	immersion;Immersion;2080
 
 Level	economy
 0	classical_economics;Classical economics;1850
@@ -357,7 +338,7 @@ Level	infrastructure
 Level	communication
 0	telegraphy;Telegraphic improvements;1870;Printing telegraph,Baudot code,
 1	telegraph_cables;telegraph cables;1870;Transatlantic telegraph cable,Gutta-percha Cable,
-2	telephone;Telephone;1878;telegraph exchanges,long distance calls,rotary dial
+2	telephone;Telephone;1878;telegraph exchanges,long distance calls,rotary dial,Telephone Line
 3	radio;Radio;1900;Hertzian waves,Marconi,Telefunken,AM radio
 4	teleprinters;Teleprinters;1910;printing telegraph,teletypewriter,Telex
 5	radio_broadcasting;Audio broadcasting;1919;Crystal sets,vacuum tubes,commercial public radio,FM radio
@@ -379,26 +360,25 @@ Level	communication
 
 Level	energy_efficiency
 0	line_shaft;Line shaft;1870;Flat belt drive
-1	steam_turbine;steam turbine;1884;triple expansion engine,impulse turbine
-2	piston_engine;Piston engine;1893;diesel engine,boxer engine,Daimler-Mercedes
-3	lubrication;Lubrication;vacuum distillation
-4	
-5	gas_turbine;Gas Turbine;1934;free-piston engine,combined cycle,cogeneration
-6	starter motor;starter motor;1949;
-7	
-8	
-9	heat_exchanger;Heat exchanger;1970;Reuse of heat,HVAC air coils,Helical-coil heat exchangers,Spiral heat exchangers
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
-
+1	kraft_process;Kraft process;1879;Wood Pulp
+2	steam_turbine;steam turbine;1884;triple expansion engine,impulse turbine
+3	anti_friction_bearings;Anti-friction bearings;1890;Lubrication,vacuum distillation
+4	hydraulic_power_network;Hydraulic power network;1893
+5	electric_copper_motor;Electric Copper motor;1910
+6	evaporators;Evaporators;1928
+7	recovery_boiler;Recovery boiler;1930
+8	gas_turbine;Gas Turbine;1934;free-piston engine,combined cycle
+9	starter_motor;starter motor;1949;
+10	electric_aluminium_motor;Electric Aluminium diecast motor;1949;
+11	power_inverter;Power inverter;1955;Silicon controlled rectifier
+12	electric_ball_bearing_motor;Electric Ball Bearing motor;1955
+13	electric_motor_insulation;Electric motor insulation;
+14	heat_exchanger;Heat exchanger;1970;Reuse of heat,HVAC air coils,Helical-coil heat exchangers,Spiral heat exchangers
+15	electric_motor_steel_frame;Electric motor steel frame;1980
+16	cogeneration;Cogeneration;1990
+17	electric_motor_aluminium_frame;Electric motor aluminium frame;2000
+18	electric_car;Electric car;2020
+19	smart_grid;Smart grid;2030
 	
 industry_tech
 
@@ -428,56 +408,45 @@ Level	healt_related
 Level	machinery
 0	electric_generator;Electric generator;1870;Gramme machine,DC electric motor
 1	electric_light;Electric light;1878;Arc lighting,Incandescent light bulbs 
-2	electric_power_stations;Electric Power stations;1900;Central power station, AC power stations
-3	machine_industry;Machine industry;1907;Machinery for Specialized Industries
-4	cars;Cars;1908;
-5	trucks;Trucks and Vans;1914;Diesel engine;Semi-trailer truck
-6	electric_grid;Electric Grid;1926;National Grid
-7	Circuit Breakers and Panels
-8	Motor Vehicles Piston Engines + Valves
-9	Miscellaneous Non-Electrical Machines + Construction Machinery
-10	
-11	
-12	
-13	
-14	
-15	
-16	
-17	
-18	
-19	
+2	electrical_machines;Electrical Machines;1890;Miscellaneous Non-Electrical Machines + Construction Machinery
+3	sewing_machine;Sewing machine;1900;Miscellaneous Electrical Machinery
+4	electric_power_stations;Electric Power stations;1900;Central power station, AC power stations
+5	piston_engines;Piston Engines;1892;Motor Vehicles Piston Engines + Valves
+6	machine_industry;Machine industry;1907;Machinery for Specialized Industries
+7	cars;Cars;1908;
+8	trucks;Trucks and Vans;1914;Diesel engine;Semi-trailer truck
+9	electric_grid;Electric Grid;1926;National Grid
+10	circuit_breakers;Circuit Breakers and Panels;1935
+11	engine_power;Engine power;1950
+12	color_tvs;Color TVs;1955
+13	consolidation;Consolidation;1960
+14	platform_sharing;platform sharing;1970
+15	computer_aided_design;computer-aided design;1990
+16	led;light-emitting diode;2000
+17	displays_3d;3D displays;2010
+18	GPGPU;GPGPU;2020
+19	memristor;Memristor;2050
 
 Level	electronics
-0	
-1	
-2	semiconductor
-3	microprocessor
-4	microcomputer
-5	personal_computer
-6	handheld_devices
-7	cloud_computing
-8	artificial_intelligence
-9	quantum_computer
-10	
-11	
-12	
-13	
-Toys and Games
-Electronic Microcircuits
-Color TVs
-Miscellaneous Electrical Machinery
-Telephone Line
-Telecom Parts and Accessories
-Computer Peripherals
-Sound Recording Media + Video and Sound Recorders
-CPUs
-
-14	
-15	
-16	
-17	oled;organic light-emitting diode;
-18	displays_3d;3D displays;2010
-19	
+0	toys_mass_market;Toys Mass market;1900
+1	analog_computer;Analog Computer;1929;
+3	calculators;Calculators;1935
+4	electromechanical_computers;Electromechanical computers;1939
+5	electronic_circuit;Electronic circuit;1939;Electronic Microcircuits
+6	colossus_computer;Colossus computer;1946
+7	stored_program_computer;Stored-program computer;1950
+8	microprogramming;Microprogramming;1955;CPUs,Telecom Parts and Accessories
+9	magnetic_storage;Magnetic storage;1955;Sound Recording Media + Video and Sound Recorders
+10	transistor_computer;Transistor computer;1955
+11	computer_peripherals;Computer Peripherals;1960
+12	integrated_circuit;Integrated circuit;1960
+13	personal_computer;Personal computer;1970
+14	home_computers;Home computers;1980
+15	tablet_computer;Tablet computer;2000
+16	smart_phones;Smart Phones;2010
+17	cloud_computing;2020
+18	machine_learning;Machine Learning;2020
+19	artificial_intelligence;artificial_intelligence;2040
 
 Level	construction
 0	bessemer_process;Bessemer process;1860
@@ -616,24 +585,24 @@ Level	energy_resources
 
 Level	new_materials
 Miscellaneous Furniture + Chairs and Couches
-0	soda_ash;Soda Ash;1870;Leblanc Process,Solvay process 
-1	synthetic_dye;synthetic dye;1890;indigo dye
-2	explosives;Explosives;1954;C-4,PETN
-3	
-4
-5	
-6	
-7	
-8	
-9	composite_material;Composite material;1950
-10	synthetic_diamond;Synthetic diamond;1970;
-11	metal_foam;Metal foam;2010;
-12	cemented_carbide;Cemented carbide;2010
-13	
-14	
-15	high_temp_superconductivity;High-temperature superconductivity;2030;YBaCuO,Cuprates
-16	
-17	lab_on_a_chip;Lab-on-a-chip;2020
+0	mushet_steel;Mushet steel;1868
+1	soda_ash;Soda Ash;1870;Leblanc Process,Solvay process 
+2	synthetic_dye;synthetic dye;1890;indigo dye
+3	high_speed_steel;High speed steel;1910
+4	tungsten_carbide;Tungsten carbide;1930
+5	composite_material;Composite material;1950
+6	explosives;Explosives;1954;C-4,PETN
+7	float_glass;Float glass;1959
+8	liquid_crystal_display;Liquid-crystal display;1968
+9	synthetic_diamond;Synthetic diamond;1970;
+10	dematerialization;Dematerialization;1980
+11	stainless_steel;Stainless steel:1980
+12	fold_forming;Fold-forming;1984
+13	metal_foam;Metal foam;2010;
+14	cemented_carbide;Cemented carbide;2010
+15	nanomaterials;Nanomaterials;2020
+16	lab_on_a_chip;Lab-on-a-chip;2020
+17	high_temp_superconductivity;High-temperature superconductivity;2030;YBaCuO,Cuprates
 18	Superplasticity;Superplasticity;2050
 19	quantum_dot;Quantum dot;2090
 
