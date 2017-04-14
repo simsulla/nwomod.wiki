@@ -1,0 +1,64 @@
+<NotepadPlus>
+    <UserLang name="victoria2" ext="txt" udlVersion="2.1">
+        <Settings>
+            <Global caseIgnored="no" allowFoldOfComments="no" foldCompact="no" forcePureLC="0" decimalSeparator="0" />
+            <Prefix Keywords1="no" Keywords2="no" Keywords3="no" Keywords4="no" Keywords5="no" Keywords6="no" Keywords7="no" Keywords8="no" />
+        </Settings>
+        <KeywordLists>
+            <Keywords name="Comments">00# 01 02 03 04</Keywords>
+            <Keywords name="Numbers, prefix1"></Keywords>
+            <Keywords name="Numbers, prefix2"></Keywords>
+            <Keywords name="Numbers, extras1"></Keywords>
+            <Keywords name="Numbers, extras2"></Keywords>
+            <Keywords name="Numbers, suffix1"></Keywords>
+            <Keywords name="Numbers, suffix2"></Keywords>
+            <Keywords name="Numbers, range"></Keywords>
+            <Keywords name="Operators1"></Keywords>
+            <Keywords name="Operators2">FROM THIS check_variable which = NOT AND OR not and trigger mean_time_to_happen option country_event province_event limit ai_chance add_province_modifier&#x000D;&#x000A;</Keywords>
+            <Keywords name="Folders in code1, open">{</Keywords>
+            <Keywords name="Folders in code1, middle"></Keywords>
+            <Keywords name="Folders in code1, close">}</Keywords>
+            <Keywords name="Folders in code2, open"></Keywords>
+            <Keywords name="Folders in code2, middle"></Keywords>
+            <Keywords name="Folders in code2, close"></Keywords>
+            <Keywords name="Folders in comment, open"></Keywords>
+            <Keywords name="Folders in comment, middle"></Keywords>
+            <Keywords name="Folders in comment, close"></Keywords>
+            <Keywords name="Keywords1">SCOPES&#x000D;&#x000A;any_neighbor_country&#x000D;&#x000A;any_owned_province&#x000D;&#x000A;capital_scope&#x000D;&#x000A;any_neighbor_province&#x000D;&#x000A;any_pop&#x000D;&#x000A;controller&#x000D;&#x000A;owner&#x000D;&#x000A;any_country&#x000D;&#x000A;any_owned&#x000D;&#x000A;any_neighbor_country&#x000D;&#x000A;capital_scope&#x000D;&#x000A;from&#x000D;&#x000A;random_owned&#x000D;&#x000A;any_neighbor_province&#x000D;&#x000A;any_core&#x000D;&#x000A;random_neighbor_province&#x000D;&#x000A;random_empty_neighbor_province&#x000D;&#x000A;war&#x000D;&#x000A;attacker_goal&#x000D;&#x000A;defender_goal</Keywords>
+            <Keywords name="Keywords2">EFFECTS&#x000D;&#x000A;literacy&#x000D;&#x000A;manpower&#x000D;&#x000A;military_access&#x000D;&#x000A;nationalvalue&#x000D;&#x000A;neutrality&#x000D;&#x000A;non_aggression_pact&#x000D;&#x000A;plurality&#x000D;&#x000A;political_reform&#x000D;&#x000A;prestige&#x000D;&#x000A;random&#x000D;&#x000A;random_list&#x000D;&#x000A;relation&#x000D;&#x000A;release&#x000D;&#x000A;release_vassal&#x000D;&#x000A;religion&#x000D;&#x000A;remove_accepted_culture&#x000D;&#x000A;remove_core&#x000D;&#x000A;remove_country_modifier&#x000D;&#x000A;research_points&#x000D;&#x000A;secede_province&#x000D;&#x000A;set_country_flag&#x000D;&#x000A;set_global_flag&#x000D;&#x000A;set_variable&#x000D;&#x000A;social_reform&#x000D;&#x000A;split_troops&#x000D;&#x000A;treasury&#x000D;&#x000A;upper_house&#x000D;&#x000A;war&#x000D;&#x000A;war_exhaustion&#x000D;&#x000A;change_manpower&#x000D;&#x000A;change_province_name&#x000D;&#x000A;create_revolt&#x000D;&#x000A;infrastructure&#x000D;&#x000A;life_rating&#x000D;&#x000A;rebel_type&#x000D;&#x000A;remove_province_modifier&#x000D;&#x000A;state_scope&#x000D;&#x000A;trade_goods&#x000D;&#x000A;any_pop&#x000D;&#x000A;money&#x000D;&#x000A;move_pop&#x000D;&#x000A;pop_type&#x000D;&#x000A;reduce_pop&#x000D;&#x000A;name&#x000D;&#x000A;duration&#x000D;&#x000A;factor&#x000D;&#x000A;id&#x000D;&#x000A;title&#x000D;&#x000A;desc&#x000D;&#x000A;major&#x000D;&#x000A;change_tag_no_core_switch&#x000D;&#x000A;target&#x000D;&#x000A;casus_belli&#x000D;&#x000A;fire_only_once&#x000D;&#x000A;picture&#x000D;&#x000A;months</Keywords>
+            <Keywords name="Keywords3">TRIGGERS&#x000D;&#x000A;year&#x000D;&#x000A;month&#x000D;&#x000A;ai&#x000D;&#x000A;alliance_with&#x000D;&#x000A;average_consciousness&#x000D;&#x000A;average_militancy&#x000D;&#x000A;blockade&#x000D;&#x000A;can_create_vassals&#x000D;&#x000A;capital&#x000D;&#x000A;check_variable&#x000D;&#x000A;civilized&#x000D;&#x000A;colonial_nation&#x000D;&#x000A;controls&#x000D;&#x000A;crime_fighting&#x000D;&#x000A;education_spending&#x000D;&#x000A;election&#x000D;&#x000A;exists&#x000D;&#x000A;government&#x000D;&#x000A;guarantee&#x000D;&#x000A;has_country_flag&#x000D;&#x000A;has_country_modifier&#x000D;&#x000A;has_global_flag&#x000D;&#x000A;has_leader&#x000D;&#x000A;ideology&#x000D;&#x000A;industrial_score&#x000D;&#x000A;invention&#x000D;&#x000A;is_core&#x000D;&#x000A;is_greater_power&#x000D;&#x000A;is_ideology_enabled&#x000D;&#x000A;is_possible_vassal&#x000D;&#x000A;is_subject&#x000D;&#x000A;reform&#x000D;&#x000A;lost_national&#x000D;&#x000A;manpower&#x000D;&#x000A;manpower_percentage&#x000D;&#x000A;max_manpower&#x000D;&#x000A;max_manpower_greater_than&#x000D;&#x000A;middle_tax&#x000D;&#x000A;militancy&#x000D;&#x000A;military_access&#x000D;&#x000A;military_score&#x000D;&#x000A;military_spending&#x000D;&#x000A;money&#x000D;&#x000A;nationalvalue&#x000D;&#x000A;national_provinces_occupied&#x000D;&#x000A;neighbour&#x000D;&#x000A;non_aggression_pact&#x000D;&#x000A;num_of_allies&#x000D;&#x000A;num_of_cities&#x000D;&#x000A;num_of_ports&#x000D;&#x000A;num_of_revolts&#x000D;&#x000A;num_of_vassals&#x000D;&#x000A;owns&#x000D;&#x000A;political_reform&#x000D;&#x000A;political_reform_want&#x000D;&#x000A;poor_tax&#x000D;&#x000A;pop_militancy&#x000D;&#x000A;prestige&#x000D;&#x000A;produces&#x000D;&#x000A;relation&#x000D;&#x000A;revolt_percentage&#x000D;&#x000A;rich_tax&#x000D;&#x000A;ruling_party&#x000D;&#x000A;ruling_party_ideology&#x000D;&#x000A;slavery&#x000D;&#x000A;social_reform&#x000D;&#x000A;social_reform_want&#x000D;&#x000A;social_spending&#x000D;&#x000A;stronger_army_than&#x000D;&#x000A;tag&#x000D;&#x000A;technology&#x000D;&#x000A;total_amount_of_divisions&#x000D;&#x000A;total_amount_of_ships&#x000D;&#x000A;total_defensives&#x000D;&#x000A;total_num_of_ports&#x000D;&#x000A;total_offensives&#x000D;&#x000A;total_of_ours_sunk&#x000D;&#x000A;total_sea_battles&#x000D;&#x000A;total_sunk_by_us&#x000D;&#x000A;truce_with&#x000D;&#x000A;unemployment&#x000D;&#x000A;unit_has_leader&#x000D;&#x000A;unit_in_battle&#x000D;&#x000A;upper_house&#x000D;&#x000A;vassal_of&#x000D;&#x000A;war&#x000D;&#x000A;war_exhaustion&#x000D;&#x000A;war_with&#x000D;&#x000A;continent&#x000D;&#x000A;controlled_by&#x000D;&#x000A;country_units_in_province&#x000D;&#x000A;crime_fighting&#x000D;&#x000A;education_spending&#x000D;&#x000A;empty&#x000D;&#x000A;has_building&#x000D;&#x000A;has_empty_adjacent_province&#x000D;&#x000A;has_national_minority&#x000D;&#x000A;has_province_modifier&#x000D;&#x000A;has_recent_imigration&#x000D;&#x000A;is_blockaded&#x000D;&#x000A;is_capital&#x000D;&#x000A;is_colonial&#x000D;&#x000A;is_ ideology_enabled&#x000D;&#x000A;military_spending&#x000D;&#x000A;nationalism&#x000D;&#x000A;owner&#x000D;&#x000A;owned_by&#x000D;&#x000A;pop_militancy&#x000D;&#x000A;port&#x000D;&#x000A;province_id&#x000D;&#x000A;region&#x000D;&#x000A;state_id&#x000D;&#x000A;trade_goods&#x000D;&#x000A;unemployment&#x000D;&#x000A;units_in_province&#x000D;&#x000A;work_available&#x000D;&#x000A;cash_reserves&#x000D;&#x000A;consciousness&#x000D;&#x000A;culture&#x000D;&#x000A;everyday_needs&#x000D;&#x000A;life_needs&#x000D;&#x000A;literacy&#x000D;&#x000A;luxury_needs&#x000D;&#x000A;militancy&#x000D;&#x000A;religion&#x000D;&#x000A;type&#x000D;&#x000A;unemployment&#x000D;&#x000A;has_pop_culture&#x000D;&#x000A;has_pop_religion&#x000D;&#x000A;primary_culture&#x000D;&#x000A;is_primary_culture</Keywords>
+            <Keywords name="Keywords4"></Keywords>
+            <Keywords name="Keywords5"></Keywords>
+            <Keywords name="Keywords6"></Keywords>
+            <Keywords name="Keywords7"></Keywords>
+            <Keywords name="Keywords8"></Keywords>
+            <Keywords name="Delimiters">00&quot; 01 02&quot; 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23</Keywords>
+        </KeywordLists>
+        <Styles>
+            <WordsStyle name="DEFAULT" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="COMMENTS" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="LINE COMMENTS" fgColor="408080" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="NUMBERS" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS1" fgColor="800000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS2" fgColor="008000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS3" fgColor="0000A0" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS4" fgColor="008000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS5" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS6" fgColor="000080" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS7" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS8" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="OPERATORS" fgColor="800000" bgColor="FFFFFF" fontName="" fontStyle="1" nesting="0" />
+            <WordsStyle name="FOLDER IN CODE1" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN CODE2" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN COMMENT" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS1" fgColor="FF80FF" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS2" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS3" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS4" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS5" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS6" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS7" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS8" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" nesting="0" />
+        </Styles>
+    </UserLang>
+</NotepadPlus>
