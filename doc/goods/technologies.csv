@@ -1,61 +1,17 @@
-LOCALISATION	
+army_tech
 
-army_navy_tech;Army & Navy
-
-port_consturction;Ports
-doctrine;Doctrine
-navy;Navy
-army;Army
-ballistics;Ballistics
-
-commerce_culture_tech;Commerce & Cuture
-
-geopolitics;Geopolitics
-education_policy;Education Policy
-economic_theory;Economic Theory
-financial_institutions;Financial Institutions
-social_culture;Social Culture;;;
-
-productivity_tech;Productivity
-
-work_practices;Work practices and processes
-architecture;Architecture
-infrastructure;Infrastructure
-communication;Communication
-energy_efficiency;Energy efficiency
-
-industry_tech;Industry
-
-healt_related;Healt Related
-machinery;Machinery
-electronics;Electronics
-construction;Construction
-petro_chemicals;Petro chemicals
-
-rgo_tech;Recources
-
-food_plants;Food & Plants
-mining;Mining
-animal_products;Animal Products
-energy_resources;Energy Resources
-new_materials;New materials, processes and de-materialization
-
-
-army_navy_tech
-
-Level	port_consturction
+area	port_consturction_tech
+0	trench_warfare;Trench warfare;1890
 0	modern_shipyard
 1	artificial_island
 2	anti_ship_missiles
 3	submarine_base
-4	marine_radar
-5	anti_ship_balistic_missiles
+0	ww2_command_system
+modern_shipbuilding
 6	overseas_naval_base
 7	naval_warfare_center
 8	anti_ship_ballistic_missile
 9	mobile_offshore_base
-10	ww2_aircraft_carrier
-11	carrier_battle_group
 12	helicopter_carrier
 13	vertical_take_off_and_landing
 14	aircraft_carrier
@@ -65,7 +21,7 @@ Level	port_consturction
 18	higher_density_reactor
 19	nextgen_supercarriers
 
-Level	doctrine
+area	doctrine_tech
 0	command_of_the_sea
 1	sea_denial_strategy
 2	power_projection
@@ -87,9 +43,13 @@ Level	doctrine
 18	full_spectrum_dominance
 19	fifth_generation_warfare
 
-Level	navy
-0	ww2_command_system
-1	anti_submarine_warfare
+area	navy_area_tech
+0	dreadnought;Dreadnought;1906 
+1	submarines;Submarines;1910
+2	marine_radar;Marine radar;1920
+3	anti_submarine_warfare;Anti Submarine Warfare;1930
+4	ww2_aircraft_carrier;WW2 Aircraft Carrier;1940
+5	carrier_battle_group
 2	missile_guidance_system
 3	naval_sea_systems_command
 4	cruise_missile
@@ -98,7 +58,7 @@ Level	navy
 7	aegis_combined
 8	ship_defense_system
 9	plasma_gasification
-10	modern_shipbuilding
+5	anti_ship_balistic_missiles
 11	corvettes
 12	frigates
 13	destroyers
@@ -109,167 +69,56 @@ Level	navy
 18	sea_control_ships
 19	magnetohydrodynamic_propulsors
 
-Level	army
-0	infantry
-1	guerrilla
-2	mechanized_infantry
-3	special_forces
-4	modern_rifles
-5	precision_long_ranged_weapons
-6	spec_ops
-7	lightweight_small_arms
-8	adaptive_camouflage
-9	future_force_warrior
-10	heavy_tanks
-11	antitank_weapons
-12	main_battle_tank
-13	missile_armed_tanks
+area	army_area_tech
+0	machine_gun;Machine gun;1870
+1	guerrilla;Guerilla;1900
+2	artillery_barrage;Artillery barrage;1910
+2	early_tanks;Early Tanks;1915
+3	strom_troops;Strom troops;1915 
+4	mechanized_infantry;Mechanized infantry;1925
+5	tanks;Tanks;1930
+6	small_arms;Small arms;1940
+5	division_structure;Division Structure;1940
+7	main_battle_tank;Main battle tank;1955
+8	attack_helicopter;Attack helicopter;1960
+9	antitank_weapons;antitank_weapons;1965
+10	lightweight_small_arms;Lightweight small arms;1980
+11	special_forces;special_forces;2000
+12	
+13	mounted_combat_system
 14	second_generation_tanks
-15	anti_tank_missile
-16	attack_helicopter
-17	mounted_combat_system
-18	electric_gun_technology
+15	precision_long_ranged_weapons;Precision long ranged weapons;2030
+16	
+17	
+18	
 19	man_portable_uavs
 
-Level	ballistics
-0	post_war_radar
-1	strategic_bomber
-2	icbm
-3	submarine_launched_ballistic_missile
-4	military_gps_system global_positioning_system;Global Positioning System;1978
-5	missile_launch_facility
-6	ground_midcourse_defense
-7	gps_iii_system
-8	thaa_defense
-9	ascent_phase_defense
-10	first_generation_subsonic_jet_fighters
-11	second_generation_jet_fighters
-12	surface_to_air_missile
-13	third_generation_jet_fighters
-14	close_air_support
-15	fourth_generation_jets
-16	stealth_aircraft
-17	fifth_generation_jets
-18	sixth_generation_jets
-19	next_gen_bombers
+area	ballistics_tech
+0	heavy_artillery;Heavy Artillery;1880
+1	air_warfare;Air warfare;1914
+2	radar;Radar;1930
+3	jet_aircraft;Jet Aircraft;1945
+4	ballistic_missile;Ballistic missile;1945
+5	atomic_weapon;Atomic weapon;1945
+5	strategic_bomber;strategic_bomber;1940
+6	transonic_jet_fighter;Transonic jet fighter;1950
+7	icbm;ICMB;1955
+8	submarine_launched_ballistic_missile;Submarine launched ballistic missile;1960
+9	supersonic_jet_fighters;Supersonic jet fighters;1960
+10	global_positioning_system;Global Positioning System;1978
+11	missile_launch_facility;Missile launch facility;1990
+12	multirole_jet_fighter;Multirole jet fighter;1990
+13	ground_midcourse_defense;Ground midcourse defense;2000
+14	stealth_aircraft;Stealth aircraft;2000
+15	uavs;UAVs;2010
+16	surface_to_air_missile;surface_to_air_missile;2030
+17	hypersonic_glide_vehicle;Hypersonic glide vehicle;2040
+18	uav_close_air_support;UAV close air support;2050
+19	autonomous_uavs;Autonomous UAVs;2070
 
-commerce_culture_tech
+navy_tech
 
-Level	geopolitics
-0	imperialism;Imperialism;1830
-1	the_great_powers;Great Powers;1870
-2	eastern_question;The Eastern Question;1900
-3	league_of_nations;League of Nations;1920
-4	united_nations;United Nations;1940
-5	marshall_plan;marshall_plan;1946
-6	cold_war;Cold War;1950
-7	containment;Containment;1950
-8	liberation_wars;Liberation Wars;1950
-9	era_of_stagnation;Stagnation;1964
-10	detente;Detente;1969
-11	new_world_order;New World Order;1972
-12	globalization;Globalization;1995
-13	colour_revolution;Colour revolution;2000
-14	war_on_terror;War on Terror;2000
-15	neoprotectionism;Neoprotectionism;2015
-16	political_polarization;Political polarization;2030
-17	second_cold_war;Second Cold War;2049
-18	clash_of_civilizations;Clash of civilizations;2050
-19	global_governance;Global governance;2070
-
-Level	education_policy
-0	religous_education;Religous education;1870
-1	preschool_education;preschool_education;1885
-2	compulsory_primary_education;compulsory_primary_education;1900
-3	theory_of_relativity;Theory of relativity;1910
-4	quantum_physics;Quantum physics;1920
-5	nuclear_fission;Nuclear fission;1930
-6	atom_bomb;Atom Bomb;1940
-7	tripartite_system;Tripartite system;1940
-8	programming_language;Programming language;1950
-9	big_science;big_science;1960
-10	comprehensive_school;Comprehensive school;1970
-10	compulsory_secondary_education;Compulsory secondary education;1980
-11	international_science;International science;1990
-12	distributed_computations;distributed_computations;2010
-13	e_learning;e-learning;2020
-14	blended_learning;Blended learning;2030
-15	quantum_science;quantum_science;2040
-16	brain_computer_interface;Brain-computer interface;2050
-17	brain_reading;Brain-reading;2060
-18	virtual_science;virtual_science;2070
-19	immersion;Immersion;2080
-
-Level	economy
-0	classical_economics;Classical economics;1850
-1	marxian_economics;Marxian economics;1880
-2	neoclassical_economics;Neoclassical economics;1895
-3	mathematical_economics;Mathematical economics;1920
-4	keynesian_economics;Keynesian economics;1936 
-5	international_financial_institutions;International financial institutions;1941
-6	credit_rating_agency;Credit rating agency;1971
-7	new_institutional_economics;New institutional economics;1972
-8	new_keynesian;New Keynesian economics;1980
-9	basel_i;Basel I;1988
-10	new_synthesis;New Neoclassical synthesis;1990
-11	cross_listing;Cross listing;2000
-12	quantitative_easing;Quantitative easing;2010
-13	competitive_credit_rating;Competitive Credit Rating;2010
-14	basel_iii;Basel III;2020
-15	liquidity_trap_theory;Liquidity trap theory;2030
-16	quantitative_behavioural_finance;Quantitative behavioural finance;2030
-17	clearing_union;Competitive Clearing;2050
-18	financial_stability_board;Financial stability board;2060
-19	neofinancial_system;Neofinancial system;2090
-
-Level	financial_institutions
-0	gold_specie;Gold specie standard;1870
-1	fiat_money;Fiat Money;1910
-2	gold_bullion;Gold bullion standard;1920
-3	sterling_area;Sterling area;1930
-4	bank_for_international_settlements;Bank for International Settlements;1930
-5	bretton_system;Bretton Woods System;1944
-6	imf;International Monetary Fund;1946
-7	world_bank;World Bank;1946
-8	gatt;General Agreement on Tariffs and Trade;1962
-9	dollar_standard;dollar_standard;1971
-10	washington_consensus;Washington Consensus;1973;
-11	swift;SWIFT;1973
-12	flexible_exchange_rates;Flexible exchange rates;1973
-13	managed_exchange_rates;managed_exchange_rates;1985
-14	wto;World Trade Organization;1995
-15	new_bretton;Revived Bretton Woods system;2000
-16	cips;Cross-Border Interbank Payment System;2020
-17	delhi_declaration;Delhi Declaration;2030
-18	beijing_consensus;Beijing Consensus;2070
-19	end_of_money;End of Money;2100
-
-Level	social_culture
-0	socialism;Socialism;1870	
-1	imperialism;Imperialism;1870
-2	marxism;Marxism;1880
-3	nationalism;Nationalism;1900
-4	geneva_conventions;Geneva Conventions;1910
-5	fascism;Fascism;1920
-6	decolonization;Decolonization;1930
-7	east_vs_west;East vs West;1940
-7	wars_of_national_liberation;Wars of national liberation;1945
-8	youth_subcultures;Youth Subcultures;1950
-9	civil_rights;Civil rights;1960
-10	market_socialism;Market socialism;1970
-11	neoliberalism;Neoliberalism;1980
-12	feminism;Feminism;1990
-13	islamism;Islamism;1990
-14	social_networking;social_networking;2000
-15	norm_breaking;Norm-breaking;2010
-16	new_populism;new_populism;2010
-17	new_progressive;Progressive;2020
-18	anti_globalism;Anti Globalism;2030
-19	domestisation;Domestisation;2050
-
-productivity_tech
-
-Level	work_practices
+area	work_practices_tech
 0	division_of_labor;Division of labor;1850
 1	factory_system;Factory system;1870
 2	interchangeable_parts;Interchangeable parts;1890
@@ -291,7 +140,7 @@ Level	work_practices
 18	service_revolution;Service Revolution;2070
 19	deep_controll_center;Deep Controll Center;2100
 
-Level	architecture
+area	architecture_tech
 0	beaux_arts_architecture;Beaux-Arts architecture;1870
 1	suspension_bridge;Suspension bridge;1900
 2	art_nouveau;Art Nouveau;1900
@@ -313,7 +162,7 @@ Level	architecture
 18	urban_renewal;Urban renewal;2080
 19	ai_city;AI City;2100
 
-Level	infrastructure
+area	infrastructure_tech
 0	macadam;Macadam;1850
 1	steel_rails;Steel Rails;1870
 2	steam_locomotive;Steam locomotive;1870;Fire-tube boiler
@@ -335,7 +184,7 @@ Level	infrastructure
 18	future_backbone;Future Backbone;2060
 19	future_data_centers;Future Data Centers;2070
 
-Level	communication
+area	communication_tech
 0	telegraphy;Telegraphic improvements;1870;Printing telegraph,Baudot code,
 1	telegraph_cables;telegraph cables;1870;Transatlantic telegraph cable,Gutta-percha Cable,
 2	telephone;Telephone;1878;telegraph exchanges,long distance calls,rotary dial,Telephone Line
@@ -358,7 +207,7 @@ Level	communication
 18	argumented_reality;Argumented reality;2070;Tracking,Head-mounted,Eyeglasses,HUD
 19	exocortex;Exocortex;2090;Cognitive science
 
-Level	energy_efficiency
+area	energy_efficiency_tech
 0	line_shaft;Line shaft;1870;Flat belt drive
 1	kraft_process;Kraft process;1879;Wood Pulp
 2	steam_turbine;steam turbine;1884;triple expansion engine,impulse turbine
@@ -379,123 +228,10 @@ Level	energy_efficiency
 17	electric_motor_aluminium_frame;Electric motor aluminium frame;2000
 18	electric_car;Electric car;2020
 19	smart_grid;Smart grid;2030
-	
-industry_tech
 
-Level	healt_related
-0	photography;Photography;1881
-1	film_base;Film;1889
-2	modern_medicine;Modern medicine;1908
-3	antibiotics;Antibiotics;1910
-4	motion_picture;Motion Picture;1912
-5	color_photography;Color photography;1920
-6	penicillin;Penicillin;1928 
-7	technicolor;Technicolor;1932
-8	molecular_biology;Molecular biology;1953
-9	biotechnology;Biotechnology;1971
-10	clinical_pharmacology;Clinical pharmacology;1980
-11	evidence_based_medicine;Evidence based medicine;1980
-12	digital_photography;Digital photography;1980
-13	medical_instruments;Medical Instruments;1990
-14	genetic_engineering;Genetic engineering;1990
-15	genomics;Genomics;2000;Human Proteome Project,PCR
-16	prosthesis;Prosthesis;2010
-16	pharmacogenomics;Pharmacogenomics;2020
-17	gene_therapy;Gene therapy;2040
-18	nanomedicine;Nanomedicine;2060
-19	stem_cell_therapy;Stem-cell therapy;2080
+commerce_tech
 
-Level	machinery
-0	electric_generator;Electric generator;1870;Gramme machine,DC electric motor
-1	electric_light;Electric light;1878;Arc lighting,Incandescent light bulbs 
-2	electrical_machines;Electrical Machines;1890;Miscellaneous Non-Electrical Machines + Construction Machinery
-3	sewing_machine;Sewing machine;1900;Miscellaneous Electrical Machinery
-4	electric_power_stations;Electric Power stations;1900;Central power station, AC power stations
-5	piston_engines;Piston Engines;1892;Motor Vehicles Piston Engines + Valves
-6	machine_industry;Machine industry;1907;Machinery for Specialized Industries
-7	cars;Cars;1908;
-8	trucks;Trucks and Vans;1914;Diesel engine;Semi-trailer truck
-9	electric_grid;Electric Grid;1926;National Grid
-10	circuit_breakers;Circuit Breakers and Panels;1935
-11	engine_power;Engine power;1950
-12	color_tvs;Color TVs;1955
-13	consolidation;Consolidation;1960
-14	platform_sharing;platform sharing;1970
-15	computer_aided_design;computer-aided design;1990
-16	led;light-emitting diode;2000
-17	displays_3d;3D displays;2010
-18	GPGPU;GPGPU;2020
-19	memristor;Memristor;2050
-
-Level	electronics
-0	toys_mass_market;Toys Mass market;1900
-1	analog_computer;Analog Computer;1929;
-3	calculators;Calculators;1935
-4	electromechanical_computers;Electromechanical computers;1939
-5	electronic_circuit;Electronic circuit;1939;Electronic Microcircuits
-6	colossus_computer;Colossus computer;1946
-7	stored_program_computer;Stored-program computer;1950
-8	microprogramming;Microprogramming;1955;CPUs,Telecom Parts and Accessories
-9	magnetic_storage;Magnetic storage;1955;Sound Recording Media + Video and Sound Recorders
-10	transistor_computer;Transistor computer;1955
-11	computer_peripherals;Computer Peripherals;1960
-12	integrated_circuit;Integrated circuit;1960
-13	personal_computer;Personal computer;1970
-14	home_computers;Home computers;1980
-15	tablet_computer;Tablet computer;2000
-16	smart_phones;Smart Phones;2010
-17	cloud_computing;2020
-18	machine_learning;Machine Learning;2020
-19	artificial_intelligence;artificial_intelligence;2040
-
-Level	construction
-0	bessemer_process;Bessemer process;1860
-1	break_bulk_cargo;Break bulk cargo;1880
-2	electric_wire;Electric Wire;1890
-3	processed_aluminium;Processed Aluminium;1900
-4	open_hearth_furnace;Open hearth furnace;1900;Siemens-Martin process
-5	continuous_track;Continuous track;1910
-6	cranes;Cranes;1920
-7	reinforced_concrete;Reinforced concrete;1936;
-8	continuous_wide_strip_rolling;Continuous wide strip rolling mill;1930
-9	prestressed_concrete;Prestressed concrete;1940
-10	palletization;Palletization;1950
-11	basic_oxygen_steelmaking;basic oxygen steelmaking;1950;
-12	continuous_casting;Continuous casting;1950
-13	bulk_materials_handling;Bulk materials handling;1960
-14	modern_cranes;Modern Cranes;1962
-15	containerization;Containerization;1970
-16	piggyback_rail;Piggyback rail;1980
-17	intermodal_freight_transport;Intermodal freight transport;2010
-18	printing_3d;3D printing;2030;Bio-printing
-19	industrial_printing;Industrial 3D printing;2050
-
-Level	petro_chemicals
-0	pvc;PVC;1872
-1	petrochemical_industry;1898;Polyethylene, Rubber materials
-2	synthetic_detergents;Synthetic detergents;1910
-3	vulcanization;Vulcanization;1910;thiocarbanilide
-4	cellophane;Cellophane;1930;Cellulose film
-5	polystyrene;Polystyrene;1931
-5	nylon;Nylon;1935
-6	synthetic_rubber;Synthetic rubber;1930;neoprene,Buna rubbers,Isoprene
-7	perfumery_and_cosmetics;Perfumery and Cosmetics;1940
-8	styropor;Styropor;1951
-9	high_density_polyethylene;High-density polyethylene;1960
-10	polyurethanes;Polyurethanes;1969
-11	kevlar;Kevlar;1970
-12	foams;Foams;1972
-13	polyamide;Polyamide;1980
-14	polyester_film_stock;Polyester film stock;1980
-15	engineering_plastics;Engineering Plastics;1990
-16	silicon_carbide;Silicon carbide;2000
-17	biodegradable_plastics;Biodegradable plastics;2010
-18	carbon_fiber;Carbon fiber;2010
-19	neo_plastics;neo_plastics;2030
-
-rgo_tech
-
-Level	food_plants
+area	food_plants_tech
 0	grain_cradle;Grain cradle;1850
 1	combine_harvester;Combine harvester;1880
 2	fertilizers;fertilizers;1900;
@@ -517,7 +253,7 @@ Level	food_plants
 18	precision_agriculture;Precision agriculture;2050
 19	agricultural_robot;Agricultural robot;2050;
 
-Level	mining
+area	mining_tech
 0	surface_mining;surface mining;1850;
 1	open_pit_mining;Open-pit mining;1870
 2	vanning;Vanning;1874
@@ -539,7 +275,7 @@ Level	mining
 18	recycling;Recycling;2090
 19	robotized_mining;Robotized mining;2100;
 
-Level	animal_products
+area	animal_products_tech
 0	mechanical_cotton_grin;Mechanical Cotton Grin;1870;
 1	droving;Droving;1870;
 2	yarn;yarn;1870
@@ -561,7 +297,7 @@ Level	animal_products
 18	gmo_meat;GMO meat;2000;
 19	cultured_meat;Cultured meat;2050;
 
-Level	energy_resources
+area	energy_resources_tech
 0	coal_mining;Coal Mining 1870;
 1	fossil_fuel_power;Coal Power;1870;
 2	oil_well;Oil Well;1880;oil tanker,mobile steel barges
@@ -583,7 +319,7 @@ Level	energy_resources
 18	advanced_photovoltaics;Advanced Photovoltaics;2080;
 19	advanced_fracking;Advanced Fracking;2100;
 
-Level	new_materials
+area	new_materials_tech
 Miscellaneous Furniture + Chairs and Couches
 0	mushet_steel;Mushet steel;1868
 1	soda_ash;Soda Ash;1870;Leblanc Process,Solvay process 
@@ -606,5 +342,274 @@ Miscellaneous Furniture + Chairs and Couches
 18	Superplasticity;Superplasticity;2050
 19	quantum_dot;Quantum dot;2090
 
+culture_tech
 
-	
+area	geopolitics_tech
+0	imperialism;Imperialism;1830
+1	the_great_powers;Great Powers;1870
+2	eastern_question;The Eastern Question;1900
+3	league_of_nations;League of Nations;1920
+4	united_nations;United Nations;1940
+5	marshall_plan;marshall_plan;1946
+6	cold_war;Cold War;1950
+7	containment;Containment;1950
+8	liberation_wars;Liberation Wars;1950
+9	era_of_stagnation;Stagnation;1964
+10	detente;Detente;1969
+11	new_world_order;New World Order;1972
+12	globalization;Globalization;1995
+13	colour_revolution;Colour revolution;2000
+14	war_on_terror;War on Terror;2000
+15	neoprotectionism;Neoprotectionism;2015
+16	political_polarization;Political polarization;2030
+17	second_cold_war;Second Cold War;2049
+18	clash_of_civilizations;Clash of civilizations;2050
+19	global_governance;Global governance;2070
+
+area	education_policy_tech
+0	religous_education;Religous education;1870
+1	preschool_education;preschool_education;1885
+2	compulsory_primary_education;compulsory_primary_education;1900
+3	theory_of_relativity;Theory of relativity;1910
+4	quantum_physics;Quantum physics;1920
+5	nuclear_fission;Nuclear fission;1930
+6	atom_bomb;Atom Bomb;1940
+7	tripartite_system;Tripartite system;1940
+8	programming_language;Programming language;1950
+9	big_science;big_science;1960
+10	comprehensive_school;Comprehensive school;1970
+10	compulsory_secondary_education;Compulsory secondary education;1980
+11	international_science;International science;1990
+12	distributed_computations;distributed_computations;2010
+13	e_learning;e-learning;2020
+14	blended_learning;Blended learning;2030
+15	quantum_science;quantum_science;2040
+16	brain_computer_interface;Brain-computer interface;2050
+17	brain_reading;Brain-reading;2060
+18	virtual_science;virtual_science;2070
+19	immersion;Immersion;2080
+
+area	economy_tech
+0	classical_economics;Classical economics;1850
+1	marxian_economics;Marxian economics;1880
+2	neoclassical_economics;Neoclassical economics;1895
+3	mathematical_economics;Mathematical economics;1920
+4	keynesian_economics;Keynesian economics;1936 
+5	international_financial_institutions;International financial institutions;1941
+6	credit_rating_agency;Credit rating agency;1971
+7	new_institutional_economics;New institutional economics;1972
+8	new_keynesian;New Keynesian economics;1980
+9	basel_i;Basel I;1988
+10	new_synthesis;New Neoclassical synthesis;1990
+11	cross_listing;Cross listing;2000
+12	quantitative_easing;Quantitative easing;2010
+13	competitive_credit_rating;Competitive Credit Rating;2010
+14	basel_iii;Basel III;2020
+15	liquidity_trap_theory;Liquidity trap theory;2030
+16	quantitative_behavioural_finance;Quantitative behavioural finance;2030
+17	clearing_union;Competitive Clearing;2050
+18	financial_stability_board;Financial stability board;2060
+19	neofinancial_system;Neofinancial system;2090
+
+area	financial_institutions_tech
+0	gold_specie;Gold specie standard;1870
+1	fiat_money;Fiat Money;1910
+2	gold_bullion;Gold bullion standard;1920
+3	sterling_area;Sterling area;1930
+4	bank_for_international_settlements;Bank for International Settlements;1930
+5	bretton_system;Bretton Woods System;1944
+6	imf;International Monetary Fund;1946
+7	world_bank;World Bank;1946
+8	gatt;General Agreement on Tariffs and Trade;1962
+9	dollar_standard;dollar_standard;1971
+10	washington_consensus;Washington Consensus;1973;
+11	swift;SWIFT;1973
+12	flexible_exchange_rates;Flexible exchange rates;1973
+13	managed_exchange_rates;managed_exchange_rates;1985
+14	wto;World Trade Organization;1995
+15	new_bretton;Revived Bretton Woods system;2000
+16	cips;Cross-Border Interbank Payment System;2020
+17	delhi_declaration;Delhi Declaration;2030
+18	beijing_consensus;Beijing Consensus;2070
+19	end_of_money;End of Money;2100
+
+area	social_culture_tech
+0	socialism;Socialism;1870	
+1	imperialism;Imperialism;1870
+2	marxism;Marxism;1880
+3	nationalism;Nationalism;1900
+4	geneva_conventions;Geneva Conventions;1910
+5	fascism;Fascism;1920
+6	decolonization;Decolonization;1930
+7	east_vs_west;East vs West;1940
+7	wars_of_national_liberation;Wars of national liberation;1945
+8	youth_subcultures;Youth Subcultures;1950
+9	civil_rights;Civil rights;1960
+10	market_socialism;Market socialism;1970
+11	neoliberalism;Neoliberalism;1980
+12	feminism;Feminism;1990
+13	islamism;Islamism;1990
+14	social_networking;social_networking;2000
+15	norm_breaking;Norm-breaking;2010
+16	new_populism;new_populism;2010
+17	new_progressive;Progressive;2020
+18	anti_globalism;Anti Globalism;2030
+19	domestisation;Domestisation;2050
+
+industry_tech
+
+area	healt_related_tech
+0	photography;Photography;1881
+1	film_base;Film;1889
+2	modern_medicine;Modern medicine;1908
+3	antibiotics;Antibiotics;1910
+4	motion_picture;Motion Picture;1912
+5	color_photography;Color photography;1920
+6	penicillin;Penicillin;1928 
+7	technicolor;Technicolor;1932
+8	molecular_biology;Molecular biology;1953
+9	biotechnology;Biotechnology;1971
+10	clinical_pharmacology;Clinical pharmacology;1980
+11	evidence_based_medicine;Evidence based medicine;1980
+12	digital_photography;Digital photography;1980
+13	medical_instruments;Medical Instruments;1990
+14	genetic_engineering;Genetic engineering;1990
+15	genomics;Genomics;2000;Human Proteome Project,PCR
+16	prosthesis;Prosthesis;2010
+16	pharmacogenomics;Pharmacogenomics;2020
+17	gene_therapy;Gene therapy;2040
+18	nanomedicine;Nanomedicine;2060
+19	stem_cell_therapy;Stem-cell therapy;2080
+
+area	machinery_tech
+0	electric_generator;Electric generator;1870;Gramme machine,DC electric motor
+1	electric_light;Electric light;1878;Arc lighting,Incandescent light bulbs 
+2	electrical_machines;Electrical Machines;1890;Miscellaneous Non-Electrical Machines + Construction Machinery
+3	sewing_machine;Sewing machine;1900;Miscellaneous Electrical Machinery
+4	electric_power_stations;Electric Power stations;1900;Central power station, AC power stations
+5	piston_engines;Piston Engines;1892;Motor Vehicles Piston Engines + Valves
+6	machine_industry;Machine industry;1907;Machinery for Specialized Industries
+7	cars;Cars;1908;
+8	trucks;Trucks and Vans;1914;Diesel engine;Semi-trailer truck
+9	electric_grid;Electric Grid;1926;National Grid
+10	circuit_breakers;Circuit Breakers and Panels;1935
+11	engine_power;Engine power;1950
+12	color_tvs;Color TVs;1955
+13	consolidation;Consolidation;1960
+14	platform_sharing;platform sharing;1970
+15	computer_aided_design;computer-aided design;1990
+16	led;light-emitting diode;2000
+17	displays_3d;3D displays;2010
+18	GPGPU;GPGPU;2020
+19	memristor;Memristor;2050
+
+area	electronics_tech
+0	toys_mass_market;Toys Mass market;1900
+1	analog_computer;Analog Computer;1929;
+3	calculators;Calculators;1935
+4	electromechanical_computers;Electromechanical computers;1939
+5	electronic_circuit;Electronic circuit;1939;Electronic Microcircuits
+6	colossus_computer;Colossus computer;1946
+7	stored_program_computer;Stored-program computer;1950
+8	microprogramming;Microprogramming;1955;CPUs,Telecom Parts and Accessories
+9	magnetic_storage;Magnetic storage;1955;Sound Recording Media + Video and Sound Recorders
+10	transistor_computer;Transistor computer;1955
+11	computer_peripherals;Computer Peripherals;1960
+12	integrated_circuit;Integrated circuit;1960
+13	personal_computer;Personal computer;1970
+14	home_computers;Home computers;1980
+15	tablet_computer;Tablet computer;2000
+16	smart_phones;Smart Phones;2010
+17	cloud_computing;2020
+18	machine_learning;Machine Learning;2020
+19	artificial_intelligence;artificial_intelligence;2040
+
+area	construction_tech
+0	bessemer_process;Bessemer process;1860
+1	break_bulk_cargo;Break bulk cargo;1880
+2	electric_wire;Electric Wire;1890
+3	processed_aluminium;Processed Aluminium;1900
+4	open_hearth_furnace;Open hearth furnace;1900;Siemens-Martin process
+5	continuous_track;Continuous track;1910
+6	cranes;Cranes;1920
+7	reinforced_concrete;Reinforced concrete;1936;
+8	continuous_wide_strip_rolling;Continuous wide strip rolling mill;1930
+9	prestressed_concrete;Prestressed concrete;1940
+10	palletization;Palletization;1950
+11	basic_oxygen_steelmaking;basic oxygen steelmaking;1950;
+12	continuous_casting;Continuous casting;1950
+13	bulk_materials_handling;Bulk materials handling;1960
+14	modern_cranes;Modern Cranes;1962
+15	containerization;Containerization;1970
+16	piggyback_rail;Piggyback rail;1980
+17	intermodal_freight_transport;Intermodal freight transport;2010
+18	printing_3d;3D printing;2030;Bio-printing
+19	industrial_printing;Industrial 3D printing;2050
+
+area	petro_chemicals_tech
+0	pvc;PVC;1872
+1	petrochemical_industry;1898;Polyethylene, Rubber materials
+2	synthetic_detergents;Synthetic detergents;1910
+3	vulcanization;Vulcanization;1910;thiocarbanilide
+4	cellophane;Cellophane;1930;Cellulose film
+5	polystyrene;Polystyrene;1931
+5	nylon;Nylon;1935
+6	synthetic_rubber;Synthetic rubber;1930;neoprene,Buna rubbers,Isoprene
+7	perfumery_and_cosmetics;Perfumery and Cosmetics;1940
+8	styropor;Styropor;1951
+9	high_density_polyethylene;High-density polyethylene;1960
+10	polyurethanes;Polyurethanes;1969
+11	kevlar;Kevlar;1970
+12	foams;Foams;1972
+13	polyamide;Polyamide;1980
+14	polyester_film_stock;Polyester film stock;1980
+15	engineering_plastics;Engineering Plastics;1990
+16	silicon_carbide;Silicon carbide;2000
+17	biodegradable_plastics;Biodegradable plastics;2010
+18	carbon_fiber;Carbon fiber;2010
+19	neo_plastics;neo_plastics;2030
+
+======================= DONE ========================================
+
+LOCALISATION	
+
+army_tech;Army & Navy
+
+port_consturction_tech;Ports
+doctrine_tech;Doctrine
+navy_area_tech;Navy
+army_area_tech;Army
+ballistics_tech;Ballistics
+
+culture_tech;Commerce & Cuture
+
+geopolitics_tech;Geopolitics
+education_policy_tech;Education Policy
+economic_theory_tech;Economic Theory
+financial_institutions_tech;Financial Institutions
+social_culture_tech;Social Culture;;;
+
+navy_tech;Productivity
+
+work_practices_tech;Work practices and processes
+architecture_tech;Architecture
+infrastructure_tech;Infrastructure
+communication_tech;Communication
+energy_efficiency_tech;Energy efficiency
+
+industry_tech;Industry
+
+healt_related_tech;Healt Related
+machinery_tech;Machinery
+electronics_tech;Electronics
+construction_tech;Construction
+petro_chemicals_tech;Petro chemicals
+
+commerce_tech;Recources
+
+food_plants_tech;Food & Plants
+mining_tech;Mining
+animal_products_tech;Animal Products
+energy_resources_tech;Energy Resources
+new_materials_tech;New materials, processes and de-materialization
+
