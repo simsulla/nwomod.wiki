@@ -45,35 +45,35 @@ area;doctrine_tech
 19;full_spectrum_dominance;Full spectrum dominance;2070
 
 area;navy_area_tech
-0;torpedo_boat_destroyer;Torpedo boat destroyer;1890
-1;dreadnought;Dreadnought;1906 
-2;submarines;Submarines;1910
+0;torpedo_boat_destroyer;Torpedo boat destroyer;1890;;destroyer.txt
+1;dreadnought;Dreadnought;1906;;cruiser.txt stronger
+2;submarines;Submarines;1910;;submarine.txt
 3;marine_radar;Marine radar;1920
-4;anti_submarine_warfare;Anti Submarine Warfare;1930
+4;anti_submarine_warfare;Anti Submarine Warfare;1930;;frigatte.txt
 5;modern_corvette;Modern corvette;1935
-6;ww2_aircraft_carrier;WW2 Aircraft Carrier;1940
+6;ww2_aircraft_carrier;WW2 Aircraft Carrier;1940;;carrier.txt
 7;carrier_battle_group;Carrier battle group;1945
 8;anti_submarine_escort_frigates;Anit Submarine Escort Frigates;1945
 9;ballistic_missile_submarine;Ballistic missile submarine;1955
 10;multipurpose_destroyer;Multipurpose destroyer;1960
-11;guided_missile_frigates;guided_missile_frigates;1960
+11;guided_missile_frigates;guided_missile_frigates;1960;;modern_frigate.txt
 12;nuclear_submarine;Nuclear submarine;1970
 13;anti_ship_missiles;Anti-ship missiles;1970
 14;ship_defense_system;Ship defense system;1990
 15;vehicle_cargo_ship;Vehicle cargo ships;2000
-16;mutlirole_corvettes;Multirole corvettes;2010
+16;mutlirole_corvettes;Multirole corvettes;2010;;patrolboat.txt stronger
 17;anti_ship_balistic_missiles;anti_ship_balistic_missiles;2020
-18;modern_guided_missile_destroyers;Modern guided missile destroyer;2030
-19;sea_control_ships;Sea control ships;2050
+18;modern_guided_missile_destroyers;Modern guided missile destroyer;2030;;modern_destroyer.txt
+19;sea_control_ships;Sea control ships;2050;;modern_cruiser.txt
 
 area;army_area_tech
-0;machine_gun;Machine gun;1870
-1;guerrilla;Guerilla;1900
-2;artillery_barrage;Artillery barrage;1910
-3;early_tanks;Early Tanks;1915
-4;strom_troops;Strom troops;1915 
-5;mechanized_infantry;Mechanized infantry;1925
-6;tanks;Tanks;1930
+0;machine_gun;Machine gun;1870;;infantry.txt
+1;guerrilla;Guerilla;1900;;irregular.txt stronger
+2;artillery_barrage;Artillery barrage;1910;;artillery.txt stronger
+3;early_tanks;Early Tanks;1915;;tank.txt
+4;strom_troops;Strom troops;1915;;infantry.txt stronger
+5;mechanized_infantry;Mechanized infantry;1925;;mechanized_infantry.txt
+6;tanks;Tanks;1930;;tank.txt stronger
 7;division_structure;Division Structure;1940
 8;rocket_propelled_grenade;Rocket-propelled grenade;1950
 9;main_battle_tank;Main battle tank;1955
@@ -89,13 +89,13 @@ area;army_area_tech
 19;powered_exoskeleton;Powered exoskeleton;2070
 
 area;ballistics_tech
-0;heavy_artillery;Heavy Artillery;1880
-1;air_warfare;Air warfare;1914
+0;heavy_artillery;Heavy Artillery;1880;;artillery.txt stronger
+1;air_warfare;Air warfare;1914;;cavalry.txt
 2;radar;Radar;1930
-3;jet_aircraft;Jet Aircraft;1945
-4;ballistic_missile;Ballistic missile;1945
+3;jet_aircraft;Jet Aircraft;1945;;modern_fighter.txt
+4;ballistic_missile;Ballistic missile;1945;;missile.txt
 5;atomic_weapon;Atomic weapon;1945
-6;strategic_bomber;strategic_bomber;1940
+6;strategic_bomber;strategic_bomber;1940;;bomber.txt
 7;transonic_jet_fighter;Transonic jet fighter;1950
 8;icbm;ICMB;1955
 9;submarine_launched_ballistic_missile;Submarine launched ballistic missile;1960
@@ -135,7 +135,7 @@ area;work_practices_tech
 19;deep_controll_center;Deep Controll Center;2100
 
 area;architecture_tech
-0;beaux_arts_architecture;Beaux-Arts architecture;1870
+0;beaux_arts_architecture;Beaux-Arts architecture;1870;;prestige = 0.05
 1;suspension_bridge;Suspension bridge;1900
 2;art_nouveau;Art Nouveau;1900
 3;skyscraper;Skyscraper;1910
@@ -179,7 +179,7 @@ area;infrastructure_tech
 19;future_data_centers;Future Data Centers;2070
 
 area;communication_tech
-0;telegraphy;Telegraphic improvements;1870;Printing telegraph,Baudot code,
+0;telegraphy;Telegraphic improvements;1870;Printing telegraph,Baudot code;increase_research = 0.50
 1;telegraph_cables;telegraph cables;1870;Transatlantic telegraph cable,Gutta-percha Cable,
 2;telephone;Telephone;1878;telegraph exchanges,long distance calls,rotary dial,Telephone Line
 3;radio;Radio;1900;Hertzian waves,Marconi,Telefunken,AM radio
@@ -337,7 +337,7 @@ area;new_materials_tech
 culture_tech
 
 area;geopolitics_tech
-0;imperialism;Imperialism;1830
+0;imperialism;Imperialism;1830;;
 1;the_great_powers;Great Powers;1870
 2;eastern_question;The Eastern Question;1900
 3;league_of_nations;League of Nations;1920
@@ -359,7 +359,7 @@ area;geopolitics_tech
 19;global_governance;Global governance;2070
 
 area;education_policy_tech
-0;religous_education;Religous education;1870
+0;religous_education;Religous education;1870;;education_efficiency = 0.1
 1;preschool_education;preschool_education;1885
 2;compulsory_primary_education;compulsory_primary_education;1900
 3;theory_of_relativity;Theory of relativity;1910
